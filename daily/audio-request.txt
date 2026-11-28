@@ -1,3 +1,2 @@
-2026-11-27
+2026-11-28
 global
-# Remove November 26 Thanksgiving opening from November 27 global audio; retain all latest news, selected artwork and advertisements.

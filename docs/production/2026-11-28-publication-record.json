@@ -1,0 +1,134 @@
+{
+  "edition_date": "2026-11-28",
+  "timezone": "America/New_York",
+  "issue_number": "044",
+  "scope": "global_only_per_editor_instruction",
+  "news_window": {
+    "start": "2026-11-27T06:00:00-05:00",
+    "end": "2026-11-28T06:00:00-05:00"
+  },
+  "audit": {
+    "reviewer": "Claude",
+    "conversation": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+    "status": "PUBLICATION PASS｜FINAL LOCKED",
+    "final_message": 40,
+    "complete_draft_revision": "V4",
+    "images_actually_downloaded_and_seen": true,
+    "limitations": "Claude could not directly open multiple media pages; it disclosed this and cross-checked accessible background. GPT read the quoted reporting through available full text/results and licensed syndications; no claim that Claude independently opened every source."
+  },
+  "website": {
+    "global": "https://www.impactone.news/daily/2026-11-28.html",
+    "verified_live": false,
+    "ny": "deferred_by_editor"
+  },
+  "social": {
+    "x": "deferred_until_New_York_edition_per_editor_sequence",
+    "facebook": "deferred_until_New_York_edition_per_editor_sequence"
+  },
+  "artwork": {
+    "left": "images/daily/2026-11-28-global-focus1-left.jpg",
+    "right": "images/daily/2026-11-28-global-focus1-right.jpg",
+    "dimensions_each": [
+      1000,
+      1000
+    ],
+    "gap_px": 6,
+    "share": "images/daily/share-2026-11-28.jpg",
+    "share_dimensions": [
+      600,
+      600
+    ],
+    "caption": "图｜标普单周涨5.6%示意｜Impact One编辑部",
+    "generation_mode": "built-in image_gen",
+    "prompts": {
+      "left": "Use case: stylized-concept. Create ONE square 1024x1024 premium financial newspaper editorial illustration for Impact One daily global news, dated Nov 28 2026. Subject: the S&P 500 gained 5.6% in the completed trading week, biggest weekly rise since April 2025. LEFT IMAGE in a two-square editorial pair; also must work as a WeChat share-card thumbnail. A powerful bronze Wall Street charging bull prominently fills the lower foreground, recognizable New York Stock Exchange neoclassical facade behind, crisp green completed-week candlestick traces reflected in glass, bold large elegant gold typography reading exactly '+5.6%' and small legible English label 'WEEKLY S&P 500'. Navy blue, vivid emerald, metallic gold; bright punchy daylight and cinematic contrast, beautifully detailed premium editorial composite, sophisticated and immediately arresting at small size. Present clearly as designed editorial artwork, not a documentary photograph or actual screenshot. No human politicians, no flags, no logo watermarks, no promises of future returns, no other numbers or text. A clean single square image, no split screen and no margins.",
+      "right": "Use case: stylized-concept. ONE square 1024x1024 premium Impact One financial newspaper editorial conceptual illustration, RIGHT image of a pair on the completed Nov 27, 2026 US stock rally. A magnificent giant luminous silicon semiconductor chip in the foreground, intricate realistic metallic circuitry and iridescent silicon wafer patterns, behind it monumental server racks and an energetic but elegant emerald green financial market screen integrated into a contemporary trading floor. Bright vivid deep navy and emerald with warm golden highlights, visually arresting, polished cinematic 3D editorial composite. No people, no politicians, no flags, no bull, no company logos, no numbers, no words, no watermark. Match a companion image with a bronze Wall Street bull and gold +5.6% typography but create a distinctly different complementary subject. Clearly designed conceptual editorial artwork, not a real data screenshot or documentary news photograph. Single square with full bleed, no split screen, no border.",
+      "right_revision": "Removed duplicate +5.6% text from right illustration."
+    }
+  },
+  "advertisement": {
+    "image": "images/daily/faef-christmas-2026-20261127-global-drama.png",
+    "policy": "Use latest Nov27 selected ad for this new issue; preserve previous issues and assets.",
+    "header_preserved": true
+  },
+  "opening_message": false,
+  "audio": {
+    "requested_scope": "global",
+    "status": "queued_by_publication_commit",
+    "starts_with": "今日焦点",
+    "includes_opening": false,
+    "includes_advertisement": false
+  },
+  "sources": [
+    {
+      "slot": "F1",
+      "title": "标普创去年4月来最大周涨幅",
+      "media": "美联社",
+      "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2",
+      "time_evidence": "2026-11-27 13:45 EST；当天收盘和本周完整涨幅是窗口内新事实。"
+    },
+    {
+      "slot": "F2",
+      "title": "美10月货物逆差1495亿美元",
+      "media": "彭博社",
+      "url": "https://www.moneycontrol.com/world/us-goods-trade-deficit-widens-for-fourth-straight-month-article-14090524.html",
+      "time_evidence": "2026-11-27 08:30 EST政府首发，彭博转载2026-11-27 20:35 IST。"
+    },
+    {
+      "slot": "F3",
+      "title": "黑五网购初值增12.8%",
+      "media": "路透社",
+      "url": "https://www.marketscreener.com/news/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite-ce7851d9d88ff02d",
+      "time_evidence": "2026-11-27 18:30 EST统计，19:17 EST稿件更新；未用26日旧预测冒充新数据。"
+    },
+    {
+      "slot": "F4",
+      "title": "北欧大西洋航司子公司申请破产",
+      "media": "美联社",
+      "url": "https://abcnews.com/Business/wireStory/norwegian-budget-airline-norse-atlantic-files-bankruptcy-after-138484676",
+      "time_evidence": "2026-11-27 约08:00 EST宣布申请，AP13:32 EST；破产申请是相对26日停航的实质新进展。"
+    },
+    {
+      "slot": "S1",
+      "title": "布油跌至每桶95.44美元",
+      "media": "彭博社",
+      "url": "https://www.rigzone.com/news/wire/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article/",
+      "time_evidence": "11/27 16:16 EST，当天结算价。"
+    },
+    {
+      "slot": "S2",
+      "title": "美军云平台据报遭入侵",
+      "media": "路透社",
+      "url": "https://new.streetinsider.com/Reuters/Hackers%2Bbreach%2BUS%2BAir%2BForce%2Bflagship%2BCloud%2BOne%2Bcomputing%2Bplatform/27405284.html",
+      "time_evidence": "11/27 06:01 EST首次公开报道；明确入侵发现时间是近月，不冒称当天发生。"
+    },
+    {
+      "slot": "S3",
+      "title": "波兰签3亿美元军用AI合同",
+      "media": "波兰通讯社",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261127/mon-podpisal-z-palantir-technologies-umowe-na-5-lat-za-ok-300-mln-usd-opis",
+      "time_evidence": "波兰国防部事前公告明确仪式11/27 12:00 CET=06:00 EST。PAP Biznes原稿转载15:26 CET，报道实际签署及部长首次披露五年约3亿美元。"
+    },
+    {
+      "slot": "S4",
+      "title": "加最高法院维持魁省宗教标志禁令",
+      "media": "加拿大通讯社",
+      "url": "https://lethbridgeherald.com/news/national-news/2026/11/27/cp-newsalert-supreme-court-upholds-most-portions-of-quebec-secularism-law/",
+      "time_evidence": "加拿大最高法院11/27 09:45 EST发布；CP同日。"
+    },
+    {
+      "slot": "S5",
+      "title": "pCloud确认密码管理器遇袭",
+      "media": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "time_evidence": "11/27 14:26 EST报道含公司当日确认；需Claude独立复核首次确认在窗口内。"
+    },
+    {
+      "slot": "S6",
+      "title": "OpenAI就商业秘密反诉苹果",
+      "media": "法新社",
+      "url": "https://www.arabnews.com/world/openai-countersues-apple-in-row-over-trade-secrets-suppliers-3014328",
+      "time_evidence": "AFP独立读取法院周五新反诉文件，Arab News11/27 23:19，AFP22:26UTC版本17:26EST入窗。新撤回dismiss动议也是周五明确新事实。"
+    }
+  ]
+}
