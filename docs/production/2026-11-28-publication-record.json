@@ -18,8 +18,9 @@
   },
   "website": {
     "global": "https://www.impactone.news/daily/2026-11-28.html",
-    "verified_live": false,
-    "ny": "deferred_by_editor"
+    "verified_live": true,
+    "ny": "deferred_by_editor",
+    "verified_page_commit": "30522c1005811db2178dcacd0a0628cfd4dd6f15"
   },
   "social": {
     "x": "deferred_until_New_York_edition_per_editor_sequence",
@@ -44,6 +45,16 @@
       "left": "Use case: stylized-concept. Create ONE square 1024x1024 premium financial newspaper editorial illustration for Impact One daily global news, dated Nov 28 2026. Subject: the S&P 500 gained 5.6% in the completed trading week, biggest weekly rise since April 2025. LEFT IMAGE in a two-square editorial pair; also must work as a WeChat share-card thumbnail. A powerful bronze Wall Street charging bull prominently fills the lower foreground, recognizable New York Stock Exchange neoclassical facade behind, crisp green completed-week candlestick traces reflected in glass, bold large elegant gold typography reading exactly '+5.6%' and small legible English label 'WEEKLY S&P 500'. Navy blue, vivid emerald, metallic gold; bright punchy daylight and cinematic contrast, beautifully detailed premium editorial composite, sophisticated and immediately arresting at small size. Present clearly as designed editorial artwork, not a documentary photograph or actual screenshot. No human politicians, no flags, no logo watermarks, no promises of future returns, no other numbers or text. A clean single square image, no split screen and no margins.",
       "right": "Use case: stylized-concept. ONE square 1024x1024 premium Impact One financial newspaper editorial conceptual illustration, RIGHT image of a pair on the completed Nov 27, 2026 US stock rally. A magnificent giant luminous silicon semiconductor chip in the foreground, intricate realistic metallic circuitry and iridescent silicon wafer patterns, behind it monumental server racks and an energetic but elegant emerald green financial market screen integrated into a contemporary trading floor. Bright vivid deep navy and emerald with warm golden highlights, visually arresting, polished cinematic 3D editorial composite. No people, no politicians, no flags, no bull, no company logos, no numbers, no words, no watermark. Match a companion image with a bronze Wall Street bull and gold +5.6% typography but create a distinctly different complementary subject. Clearly designed conceptual editorial artwork, not a real data screenshot or documentary news photograph. Single square with full bleed, no split screen, no border.",
       "right_revision": "Removed duplicate +5.6% text from right illustration."
+    },
+    "equal_dimensions_verified": {
+      "left": [
+        325.013,
+        325.013
+      ],
+      "right": [
+        325.013,
+        325.013
+      ]
     }
   },
   "advertisement": {
@@ -54,10 +65,16 @@
   "opening_message": false,
   "audio": {
     "requested_scope": "global",
-    "status": "queued_by_publication_commit",
+    "status": "published_and_playback_verified",
     "starts_with": "今日焦点",
     "includes_opening": false,
-    "includes_advertisement": false
+    "includes_advertisement": false,
+    "workflow_run": 46151191818,
+    "workflow_result": "success",
+    "path": "daily/audio/2026-11-28.mp3",
+    "duration_seconds": 347.952,
+    "playback_advanced_to_seconds": 10.521352,
+    "error": null
   },
   "sources": [
     {
