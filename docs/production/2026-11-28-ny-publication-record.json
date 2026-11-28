@@ -1,0 +1,131 @@
+{
+  "edition_date": "2026-11-28",
+  "timezone": "America/New_York",
+  "issue_number": "044",
+  "scope": "ny",
+  "news_window": {
+    "start": "2026-11-27T06:00:00-05:00",
+    "end": "2026-11-28T06:00:00-05:00"
+  },
+  "audit": {
+    "reviewer": "Claude",
+    "conversation": "https://claude.ai/chat/e51c280e-365a-45f1-b030-ed816af08782",
+    "status": "PUBLICATION PASS｜FINAL LOCKED（2026年11月28日纽约版）",
+    "final_message": 36,
+    "photo_visually_inspected": true,
+    "revision": "V2 with typographical Whole Foods→全食超市 in S4 to keep summary strictly under 50 characters; no factual changes",
+    "limitations": "Claude disclosed inability to independently open F2 details, F3, F4 and S2–S6 original details; GPT read accessible media text/results and licensed syndications. No claim of every source independently opened by Claude."
+  },
+  "website": {
+    "ny": "https://www.impactone.news/daily/2026-11-28-ny.html",
+    "verified_live": false
+  },
+  "audio": {
+    "status": "requested",
+    "starts_with": "今日焦点",
+    "includes_opening": false,
+    "includes_advertisement": false
+  },
+  "photo": {
+    "url": "https://images.wral.com/923b4948-9b53-5e34-b45a-ba93587534ff?w=1200&h=675&f=jpg",
+    "source": "Associated Press via WRAL",
+    "date_taken": "2022-07-01",
+    "caption": "图｜斯图尔特－库辛斯2022年在州议会辩论。图片来源｜美联社",
+    "author_omitted_per_editor": true,
+    "full_original_caption": "FILE - Senate Majority Leader, Andrea Stewart-Cousins, D-Yonkers, debates legislation to consider new firearms regulations for concealed-carry permits during a special legislative session in the Senate Chamber at the state Capitol in Albany, N.Y., on July 1, 2022. (AP Photo/Hans Pennink, File)",
+    "hosting": "Original media JPEG URL, browser-verified actual DOM src; metadata uses same image."
+  },
+  "advertisement": {
+    "image": "images/daily/faef-christmas-2026-20261127-global-drama.png",
+    "preserve_history": true,
+    "frame_removed": true,
+    "header_preserved": true
+  },
+  "opening_message": false,
+  "sources": [
+    {
+      "slot": "F1",
+      "title": "纽约州参院领袖去世享年76岁",
+      "media": "美联社",
+      "url": "https://apnews.com/article/f5086f189aa76eb32e175cad1f28ecb2",
+      "time_evidence": "Nov27 17:02 EST AP; office announcement Friday; WRAL licensed full text read."
+    },
+    {
+      "slot": "F2",
+      "title": "梅西游行周六8时30分举行",
+      "media": "美联社",
+      "url": "https://apnews.com/article/ba6b05f16873b2b8966de38d5be8444d",
+      "time_evidence": "Nov27 20:28 EST; producer Friday evening interview and actual balloon re-inflation, not the Nov25 postponement alone."
+    },
+    {
+      "slot": "F3",
+      "title": "纽约公校升学差距调查出炉",
+      "media": "Gothamist",
+      "url": "https://tollbit.gothamist.com/news/the-achievement-gaps-in-nycs-public-schools-stat-by-stat",
+      "time_evidence": "Nov27 06:30 EST original new data analysis, not claiming admissions data newly measured that day."
+    },
+    {
+      "slot": "F4",
+      "title": "纽约风暴后展开清理",
+      "media": "NBC纽约",
+      "url": "https://www.nbcnewyork.com/news/local/cleanup-begins-after-powerful-thanksgiving-day-storm-slams-tri-state-area/6576764/",
+      "time_evidence": "Nov27 reporting on Friday cleanup. Do not present Thursday tree falls as Friday occurrences."
+    },
+    {
+      "slot": "S1",
+      "title": "《胡桃夹子》本季开演",
+      "media": "CBS纽约",
+      "url": "https://www.cbsnews.com/newyork/video/the-nutcracker-returns-to-nycs-lincoln-center-for-the-holiday-season/",
+      "time_evidence": "Nov27 09:39EST report; actual season opening Nov27 20:00EST in window. NYCB/ Lincoln Center official schedules crosscheck."
+    },
+    {
+      "slot": "S2",
+      "title": "新泽西周五仍约13万户停电",
+      "media": "New Jersey 101.5",
+      "url": "https://nj1015.com/nj-noreaster-power-outages-2/",
+      "time_evidence": "Nov27 09:00 EST specific snapshot; Friday restoration new progress. Explicit historical timestamp."
+    },
+    {
+      "slot": "S3",
+      "title": "皇后区黑五商店再现长队",
+      "media": "路透社",
+      "url": "https://www.marketscreener.com/news/bargain-hunters-beat-the-sunrise-to-black-friday-deals-ce7851d9d18ef621",
+      "time_evidence": "Nov27 17:25 EST original Reuters field video."
+    },
+    {
+      "slot": "S4",
+      "title": "纽约圣诞树部分商家提价",
+      "media": "Gothamist",
+      "url": "https://tollbit.gothamist.com/news/its-officially-christmas-season-in-nyc-can-you-afford-a-tree",
+      "time_evidence": "Nov27 06:00 EST fresh seasonal price reporting, no claim of citywide mean or a newly announced Nov27 hike."
+    },
+    {
+      "slot": "S5",
+      "title": "曼达尼术后回官邸休养",
+      "media": "《华盛顿观察家报》",
+      "url": "https://www.washingtonexaminer.com/news/4816785/mamdani-successful-surgery-skip-macys-thanksgiving-day-parade/",
+      "time_evidence": "Nov27 22:21 EST; Friday procedure/new statement. NBC crosscheck deputy duties explicitly Friday not continuing indefinite."
+    },
+    {
+      "slot": "S6",
+      "title": "尼克斯止步NBA杯小组赛",
+      "media": "《纽约邮报》",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-no-game-magic-eliminated-030855840.html",
+      "time_evidence": "Nov27 22:08 EST original NYPost on Yahoo licensed full text."
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Amtrak Philadelphia-Harrisburg restoration",
+      "reason": "Only secondary excerpts found; original URL unresolved; insufficient direct NYC relevance; removed after audit."
+    },
+    {
+      "topic": "Mistaken Identity Prevention Act",
+      "reason": "Original proposal already announced Oct28; Nov27 TV report without verified new progress; excluded."
+    },
+    {
+      "topic": "NYC rent freeze ruling",
+      "reason": "Ruling Nov25, outside window; Nov27 republication excluded."
+    }
+  ]
+}
