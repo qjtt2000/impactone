@@ -58,7 +58,11 @@
         item.href = RAW + issue.name;
         item.innerHTML = `
           <span class="archive-date">${issue.m}.${issue.d}</span>
-          <div class="archive-content"><span>${issue.y}</span><h3>${label}</h3></div>
+          <div class="archive-content">
+            <span class="archive-year">${issue.y}</span>
+            <time class="archive-mobile-date" datetime="${issue.name.slice(0, 10)}">${dot(issue)}</time>
+            <h3>${label}</h3>
+          </div>
           <span class="archive-arrow" aria-hidden="true">→</span>`;
         archive.appendChild(item);
         return item;
