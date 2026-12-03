@@ -163,20 +163,19 @@
     const [latest, ...backIssues] = list;
     const link = card.querySelector('[data-latest-link]');
     const date = card.querySelector('[data-latest-date]');
-    const thumb = card.querySelector('.latest-thumb');
+    const focusLine = card.querySelector('[data-latest-focus]');
     const more = document.querySelector('[data-more-editions]');
     const latestHref = RAW + latest.name;
     if (link.getAttribute('href') !== latestHref) {
       link.href = latestHref;
       date.dateTime = latest.name.slice(0, 10);
       date.textContent = dot(latest);
-      thumb.hidden = true;
+      focusLine.hidden = true;
     }
-    thumb.addEventListener('error', () => { thumb.hidden = true; });
     const latestPreview = focusPreview(latest).then(preview => {
-      if (preview.photo) {
-        thumb.src = preview.photo;
-        thumb.hidden = false;
+      if (preview.title) {
+        focusLine.textContent = '本期焦点 · ' + preview.title;
+        focusLine.hidden = false;
       }
     }).catch(() => {});
 
