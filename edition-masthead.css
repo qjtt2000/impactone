@@ -156,7 +156,7 @@
   .edition-discovery .daily-masthead h1 { font-size: clamp(25px, 7.1vw, 42px); letter-spacing: .015em; }
   .edition-discovery .daily-masthead-brand { margin-bottom: 9px; }
   .edition-discovery .daily-masthead-tagline { margin-top: 9px; font-size: 12px; letter-spacing: .04em; }
-  .edition-discovery .latest-launch { padding-block: 22px; }
+  .edition-discovery .latest-launch { padding-block: 32px 22px; }
   .edition-discovery .latest-launch [data-daily-latest] { gap: 7px; }
   .edition-discovery .latest-launch .latest-read { min-height: 48px; min-width: min(100%, 208px); font-size: 17px; }
   .edition-discovery .latest-focus-line { font-size: 13px; }
