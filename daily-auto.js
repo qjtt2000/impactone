@@ -163,8 +163,6 @@
     const [latest, ...backIssues] = list;
     const link = card.querySelector('[data-latest-link]');
     const date = card.querySelector('[data-latest-date]');
-    const headline = card.querySelector('[data-latest-headline]');
-    const summary = card.querySelector('[data-latest-summary]');
     const thumb = card.querySelector('.latest-thumb');
     const more = document.querySelector('[data-more-editions]');
     const latestHref = RAW + latest.name;
@@ -172,14 +170,10 @@
       link.href = latestHref;
       date.dateTime = latest.name.slice(0, 10);
       date.textContent = dot(latest);
-      headline.textContent = '影响力·每日必读·国际';
-      summary.textContent = '';
       thumb.hidden = true;
     }
     thumb.addEventListener('error', () => { thumb.hidden = true; });
     const latestPreview = focusPreview(latest).then(preview => {
-      if (preview.title) headline.textContent = preview.title;
-      if (preview.summary) summary.textContent = preview.summary;
       if (preview.photo) {
         thumb.src = preview.photo;
         thumb.hidden = false;
