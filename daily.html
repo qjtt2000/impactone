@@ -26,48 +26,48 @@
 
   <link rel="stylesheet" href="styles.css?v=20261111-brand-header">
   <style>
-    [data-daily-latest] {
-      padding: clamp(20px, 4vw, 34px);
-      background: #fff9eb;
-      border: 1px solid #dbc28a;
-      border-top: 4px solid #b78b36;
-      border-radius: 12px;
+    .daily-masthead {
+      margin: 0;
+      background: #011b40;
     }
-    [data-daily-latest]:has(.latest-focus:not([hidden])) {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
-      align-items: center;
-      gap: clamp(18px, 4vw, 32px);
+    .daily-masthead img {
+      display: block;
+      width: min(100%, 760px);
+      height: auto;
+      margin-inline: auto;
     }
+    .latest-entry { padding: clamp(14px, 3vw, 24px) 0; }
+    [data-daily-latest] { position: relative; }
     [data-daily-latest] .latest-read {
-      display: inline-flex;
-      justify-content: center;
+      display: flex;
       align-items: center;
-      min-height: 54px;
-      padding: 12px 20px;
+      min-height: 70px;
+      box-sizing: border-box;
+      padding: 12px 86px 12px clamp(14px, 4vw, 26px);
       background: #dbb658;
-      color: #001b40;
       border: 1px solid #a77b29;
-      border-radius: 6px;
-      text-align: center;
-      font-size: 1.075rem;
+      border-radius: 8px;
+      color: #001b40;
+      font-size: clamp(16px, 2.5vw, 21px);
       font-weight: 750;
+      line-height: 1.35;
+      text-decoration: none;
     }
     [data-daily-latest] .latest-read:hover { background: #e9c877; }
-    [data-daily-latest] a:focus-visible { outline: 2px solid #001b40; outline-offset: 4px; }
-    .latest-masthead {
-      display: block;
-      width: 100%;
-      height: auto;
-      margin: 0 auto clamp(16px, 3vw, 26px);
+    [data-daily-latest] .latest-read:focus-visible {
+      outline: 2px solid #001b40;
+      outline-offset: 4px;
     }
-    .latest-focus { margin: 0; min-width: 0; }
-    .latest-focus a { display: block; color: #001b40; }
-    .latest-focus img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
-    .latest-focus figcaption { margin-top: 9px; font-size: .95rem; font-weight: 700; line-height: 1.45; }
-    @media (max-width: 680px) {
-      [data-daily-latest]:has(.latest-focus:not([hidden])) { grid-template-columns: minmax(0, 1fr); }
-      [data-daily-latest] .latest-read { width: 100%; box-sizing: border-box; }
+    .latest-thumb {
+      position: absolute;
+      inset-inline-end: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 52px;
+      height: 52px;
+      object-fit: cover;
+      border-radius: 5px;
+      pointer-events: none;
     }
   </style>
 </head>
@@ -194,119 +194,20 @@
 
 <main>
 
-
-<!-- =========================
-     DAILY INTRO
-========================= -->
-
-<section class="section paper">
-
-  <div class="wrap narrow">
-
-    <div class="eyebrow">
-      DAILY BRIEF
-    </div>
-
-    <h1>影响力·每日必读·国际</h1>
-
-    <p class="lead">
-      筛选全球资讯，
-      把握天下大势。
-    </p>
-
-    <p>
-      每个工作日，
-      IMPACTONE 为企业家、
-      投资人及决策者筛选
-      真正值得关注的全球变化。
-    </p>
-
-  </div>
-
+<section class="daily-masthead" aria-label="影响力·每日必读·国际">
+  <img src="images/daily/impactone-masthead-fixed.png?v=20260918-2" width="1983" height="793"
+       alt="IMPACTONE 影响力·每日必读" fetchpriority="high">
 </section>
 
-
-
-<!-- =========================
-     LATEST ISSUE
-========================= -->
-
-<section class="section">
-
+<section class="latest-entry">
   <div class="wrap narrow">
-
-    <img class="latest-masthead" src="images/daily/impactone-masthead-fixed.png?v=20260918-2" width="1983" height="793"
-         alt="IMPACTONE 影响力·每日必读" decoding="async">
-
-    <div class="eyebrow">
-      LATEST ISSUE
+    <div data-daily-latest>
+      <span data-latest-date hidden>2026.12.02</span>
+      <a class="latest-read" href="daily/2026-12-02.html" data-latest-link>最新一期 · 2026.12.02 →</a>
+      <img class="latest-thumb" src="images/daily/2026-12-02-global-focus1-left.jpg" width="52" height="52" alt="" decoding="async">
     </div>
-
-    <h2>
-      最新一期
-    </h2>
-
-
-    <article
-      class="daily-current-card"
-      data-daily-latest
-    >
-
-      <div class="latest-copy">
-      <div
-        class="daily-current-date"
-        data-latest-date
-      >
-        正在读取最新一期…
-      </div>
-
-
-      <h3>影响力·每日必读·国际</h3>
-
-
-      <p>
-        全球经济、商业、资本、
-        科技与政策，
-        今天有哪些变化值得真正关注？
-      </p>
-
-
-      <div class="why-box">
-
-        <span>
-          WHY IT MATTERS
-        </span>
-
-        <p>
-          我们不只告诉你发生了什么，
-          更重要的是告诉你：
-          为什么值得关注。
-        </p>
-
-      </div>
-
-
-      <a
-        class="btn gold latest-read"
-        href="#"
-        data-latest-link
-      >
-        阅读最新一期完整每日必读 →
-      </a>
-      </div>
-
-      <figure class="latest-focus" hidden>
-        <a href="#" aria-label="阅读焦点一及完整国际日报"></a>
-        <figcaption></figcaption>
-      </figure>
-
-    </article>
-
   </div>
-
 </section>
-
-
 
 <!-- =========================
      ARCHIVE
@@ -505,15 +406,16 @@
   (() => {
     const card = document.querySelector('[data-daily-latest]');
     const issueLink = card.querySelector('[data-latest-link]');
-    const figure = card.querySelector('.latest-focus');
-    const imageLink = figure.querySelector('a');
-    const caption = figure.querySelector('figcaption');
-    let issue;
+    const thumbnail = card.querySelector('.latest-thumb');
+    let issue = issueLink.getAttribute('href');
     async function updateFocus() {
       const href = issueLink.getAttribute('href');
-      if (!/^daily\/\d{4}-\d{2}-\d{2}\.html$/.test(href) || issue === href) return;
+      const match = /^daily\/(\d{4})-(\d{2})-(\d{2})\.html$/.exec(href);
+      if (!match) return;
+      issueLink.textContent = `最新一期 · ${match.slice(1).join('.')} →`;
+      if (issue === href) return;
       issue = href;
-      figure.hidden = true;
+      thumbnail.hidden = true;
       const issueUrl = issueLink.href;
       try {
         const response = await fetch(issueUrl, { cache: 'no-store' });
@@ -521,19 +423,14 @@
         const edition = new DOMParser().parseFromString(await response.text(), 'text/html');
         const lead = edition.querySelector('article.story');
         const photo = lead?.querySelector('figure img');
-        const title = lead?.querySelector('h3')?.textContent.trim();
-        if (!photo?.getAttribute('src') || !title || issue !== href) return;
+        if (!photo?.getAttribute('src') || issue !== href) return;
         const photoUrl = new URL(photo.getAttribute('src'), issueUrl);
         if (!['https:', 'http:'].includes(photoUrl.protocol)) return;
         const image = new Image();
-        image.alt = photo.getAttribute('alt') || title;
-        image.decoding = 'async';
         image.onload = () => {
           if (issue !== href) return;
-          caption.textContent = title;
-          imageLink.href = issueUrl;
-          imageLink.replaceChildren(image);
-          figure.hidden = false;
+          thumbnail.src = photoUrl.href;
+          thumbnail.hidden = false;
         };
         image.src = photoUrl.href;
       } catch (error) {
