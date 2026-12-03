@@ -28,7 +28,7 @@ def poster_spacing_style(version):
     return (f'<style id="{SPACING_STYLE_ID}">\n'
             f'.issue-ad.issue-ad-fullbleed>figure{{overflow:hidden!important;margin-top:{gap:g}rem!important}}\n'
             f'.issue-ad.issue-ad-fullbleed>figure>img{{margin-bottom:-{crop:.9f}%!important}}\n'
-            f'.issue-ad.issue-ad-fullbleed+.issue-navigation{{padding-top:{gap:g}rem!important}}\n'
+            f'.issue-ad.issue-ad-fullbleed+nav[aria-label="刊期导航"]{{padding-top:{gap:g}rem!important}}\n'
             '</style>')
 
 AD_SECTION = re.compile(r'<section\b(?=[^>]*\bclass=["\'][^"\']*\bissue-ad\b)[^>]*>.*?</section>', re.S)
