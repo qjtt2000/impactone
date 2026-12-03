@@ -180,3 +180,20 @@
     grid-column: 2; grid-row: 1; width: clamp(50px, 15vw, 64px); height: auto; aspect-ratio: 1;
   }
 }
+
+@media (min-width: 400px) and (max-width: 600px) {
+  .edition-page .site-header .brand-home { font-size: 16px; }
+  .edition-page .brand-home img { width: 47px; }
+  .edition-discovery .daily-masthead h1 { font-size: 26px; font-weight: 750; }
+  .edition-discovery .daily-masthead-brand { font-size: 10px; }
+  .edition-discovery .daily-masthead-tagline { font-weight: 550; }
+
+  .edition-discovery .latest-launch .latest-read { min-width: 190px; font-size: 16px; }
+  .edition-discovery .latest-focus-line { max-width: 34ch; }
+  .edition-discovery .edition-archive .wrap { width: calc(100% - 44px); }
+  .edition-discovery .edition-archive h2 { font-size: 21px; font-weight: 650; margin-bottom: 8px; }
+  .edition-discovery .daily-archive-item { gap: 0 14px; padding-inline: 0; }
+  .edition-discovery .archive-content h3 { font-size: 15px; font-weight: 650; }
+  .edition-discovery .archive-content p { line-height: 1.5; color: #4c5869; }
+  .edition-discovery .archive-thumb { width: 54px; }
+}
