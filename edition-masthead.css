@@ -114,3 +114,15 @@
   .latest-thumb { width:58px; height:58px; inset-inline-end:10px; }
   .edition-archive .daily-archive-item { grid-template-columns:3rem minmax(0,1fr) auto; gap:0 .55rem; }
 }
+
+  .edition-discovery .latest-launch { padding-block:clamp(30px,3.6vw,52px); background:#fff; }
+  .edition-discovery .latest-launch [data-daily-latest] { display:grid; justify-items:center; gap:10px; text-align:center; }
+  .edition-discovery .latest-launch .latest-read {
+    display:inline-flex; align-items:center; justify-content:center; gap:12px;
+    min-height:58px; min-width:min(100%,248px); max-width:100%; padding:10px 25px;
+    border:0; border-radius:30px; background:#174cb4; color:#fff;
+    font-size:clamp(17px,2.2vw,21px); font-weight:750; box-shadow:none;
+  }
+  .edition-discovery .latest-launch .latest-read:hover { background:#103888; }
+  .edition-discovery .latest-focus-line { margin:0; font-size:clamp(13px,1.6vw,16px); color:#505e72; line-height:1.45; }
+  .edition-discovery .latest-launch time { font-size:13px; color:#505e72; }

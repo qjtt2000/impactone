@@ -247,7 +247,7 @@
    * +
    * 往期纽约日报
    */
-  function renderDaily(list) {
+  async function renderDaily(list) {
     const card =
       document.querySelector(
         '[data-daily-latest]'
@@ -295,13 +295,21 @@
       );
 
 
+    const focusLine = card.querySelector('[data-latest-focus]');
+    const latestHref = RAW + latest.name;
     if (latestLink) {
-      latestLink.href =
-        `daily/${latest.name}`;
-
-      latestLink.textContent =
-        `阅读 ${dot(latest)} 完整纽约日报 →`;
+      if (focusLine && latestLink.getAttribute('href') !== latestHref) focusLine.hidden = true;
+      latestLink.href = latestHref;
     }
+    if (latestDate?.tagName === 'TIME') latestDate.dateTime = latest.name.slice(0, 10);
+    const preview = focusLine && issueDoc(latest).then(doc => {
+      const title = doc.querySelector('article.story h3, article.focus-item h3, .focus-item h3, .story h3')
+        ?.textContent.trim();
+      if (title) {
+        focusLine.textContent = '本期焦点 · ' + title;
+        focusLine.hidden = false;
+      }
+    }).catch(() => {});
 
 
     /*
@@ -360,6 +368,7 @@
 
         archive.appendChild(a);
       });
+    await preview;
   }
 
 
@@ -383,7 +392,7 @@
       /*
        * 渲染 daily-ny.html
        */
-      renderDaily(list);
+      await renderDaily(list);
 
     } catch (err) {
 
