@@ -27,14 +27,70 @@
   <link rel="stylesheet" href="styles.css?v=20261111-brand-header">
   <style>
     .daily-masthead {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      place-items: center;
+      min-height: clamp(210px, 26vw, 360px);
+      overflow: hidden;
       margin: 0;
-      background: #011b40;
+      padding: clamp(30px, 5vw, 58px) 12px;
+      background: radial-gradient(ellipse at 50% 9%, #16365f 0%, #071f42 58%, #01162f 100%);
+      border-bottom: 2px solid #b78b36;
+      color: #fff;
+      text-align: center;
     }
-    .daily-masthead img {
-      display: block;
-      width: min(100%, 760px);
-      height: auto;
-      margin-inline: auto;
+    .daily-masthead::before,
+    .daily-masthead::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      width: clamp(290px, 48vw, 940px);
+      height: 100%;
+      bottom: 0;
+      background: url("images/daily/impactone-skyline-20260906.png") right bottom / contain no-repeat;
+    }
+    .daily-masthead::before {
+      inset-inline-start: -2%;
+      transform: scaleX(-1) translateY(8%);
+      opacity: .62;
+    }
+    .daily-masthead::after {
+      inset-inline-end: -2%;
+      opacity: .85;
+    }
+    .daily-masthead-copy {
+      max-width: 100%;
+      text-shadow: 0 2px 20px #01132b, 0 2px 6px #01132b;
+    }
+    .daily-masthead-brand {
+      margin: 0 0 clamp(10px, 1.5vw, 19px);
+      color: #efd18d;
+      font: 700 clamp(11px, 1.5vw, 19px)/1.2 Arial, sans-serif;
+      letter-spacing: .32em;
+    }
+    .daily-masthead h1 {
+      margin: 0;
+      color: #fff;
+      font-family: "Noto Serif SC", "Songti SC", "SimSun", "Noto Sans CJK SC", serif;
+      font-size: clamp(32px, 6.5vw, 112px);
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: .035em;
+      white-space: nowrap;
+    }
+    .daily-masthead-tagline {
+      margin: clamp(12px, 2vw, 23px) 0 0;
+      color: #efd18d;
+      font-size: clamp(13px, 1.6vw, 21px);
+      font-weight: 650;
+      letter-spacing: .08em;
+    }
+    @media (max-width: 600px) {
+      .daily-masthead { min-height: 0; }
+      .daily-masthead::before { inset-inline-start: -20%; opacity: .34; }
+      .daily-masthead::after { inset-inline-end: -20%; opacity: .48; }
     }
     .latest-entry { padding: clamp(14px, 3vw, 24px) 0; }
     [data-daily-latest] { position: relative; }
@@ -194,9 +250,12 @@
 
 <main>
 
-<section class="daily-masthead" aria-label="影响力·每日必读·国际">
-  <img src="images/daily/impactone-masthead-fixed.png?v=20260918-2" width="1983" height="793"
-       alt="IMPACTONE 影响力·每日必读" fetchpriority="high">
+<section class="daily-masthead" aria-label="每日必读国际版">
+  <div class="daily-masthead-copy">
+    <p class="daily-masthead-brand">IMPACTONE</p>
+    <h1>影响力·每日必读</h1>
+    <p class="daily-masthead-tagline">筛选全球资讯，把握天下大势。</p>
+  </div>
 </section>
 
 <section class="latest-entry">
