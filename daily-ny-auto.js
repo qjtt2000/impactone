@@ -247,131 +247,6 @@
    * +
    * 往期纽约日报
    */
-  async function renderDaily(list) {
-    const card =
-      document.querySelector(
-        '[data-daily-latest]'
-      );
-
-
-    const archive =
-      document.querySelector(
-        '[data-daily-archive]'
-      );
-
-
-    if (
-      !card ||
-      !archive ||
-      !list.length
-    ) {
-      return;
-    }
-
-
-    /*
-     * 排序后的第一条
-     * 自动作为最新一期。
-     */
-    const latest =
-      list[0];
-
-
-    const latestDate =
-      card.querySelector(
-        '[data-latest-date]'
-      );
-
-
-    if (latestDate) {
-      latestDate.textContent =
-        dot(latest);
-    }
-
-
-    const latestLink =
-      card.querySelector(
-        '[data-latest-link]'
-      );
-
-
-    const focusLine = card.querySelector('[data-latest-focus]');
-    const latestHref = RAW + latest.name;
-    if (latestLink) {
-      if (focusLine && latestLink.getAttribute('href') !== latestHref) focusLine.hidden = true;
-      latestLink.href = latestHref;
-    }
-    if (latestDate?.tagName === 'TIME') latestDate.dateTime = latest.name.slice(0, 10);
-    const preview = focusLine && issueDoc(latest).then(doc => {
-      const title = doc.querySelector('article.story h3, article.focus-item h3, .focus-item h3, .story h3')
-        ?.textContent.trim();
-      if (title) {
-        focusLine.textContent = '本期焦点 · ' + title;
-        focusLine.hidden = false;
-      }
-    }).catch(() => {});
-
-
-    /*
-     * 其余全部自动进入往期。
-     */
-    archive.innerHTML = '';
-
-
-    list
-      .slice(1)
-      .forEach(i => {
-
-        const a =
-          document.createElement(
-            'a'
-          );
-
-
-        a.className =
-          'daily-archive-item';
-
-
-        a.href =
-          `daily/${i.name}`;
-
-
-        a.innerHTML = `
-
-          <div class="archive-date">
-            ${i.m}.${i.d}
-          </div>
-
-          <div class="archive-content">
-
-            <span>
-              ${i.y}
-            </span>
-
-            <h3>
-              影响力·纽约·每日必读
-            </h3>
-
-            <p>
-              筛选纽约资讯，
-              把握城市脉动。
-            </p>
-
-          </div>
-
-          <div class="archive-arrow">
-            →
-          </div>
-
-        `;
-
-
-        archive.appendChild(a);
-      });
-    await preview;
-  }
-
-
   /*
    * 初始化
    */
@@ -392,7 +267,7 @@
       /*
        * 渲染 daily-ny.html
        */
-      await renderDaily(list);
+      await window.impactoneRenderEditionIndex?.(list, issueDoc, '影响力·每日必读·纽约');
 
     } catch (err) {
 
