@@ -10,5 +10,6 @@
     "deploymentEnabled": {
       "reader-comments": false
     }
-  }
+  },
+  "buildCommand": "node scripts/link-daily-issues.mjs"
 }

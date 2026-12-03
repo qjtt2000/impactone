@@ -1106,3 +1106,14 @@ body{background:#e8e6e0;color:var(--ink);font-family:Arial,"PingFang SC","Micros
     white-space: nowrap !important;
   }
 }
+
+.issue-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px clamp(24px, 5vw, 52px) 4px;
+  background: #fff;
+}
+.issue-links a { min-height: 44px; align-items: center; font-size: 14px; }
+.issue-links .next-issue { margin-inline-start: auto; }
