@@ -50,24 +50,9 @@
   }
 
   const homeBriefPhotos = [
-    {
-      title: /巴菲特/,
-      url: 'https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg',
-      page: 'https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg',
-      credit: '美国国际贸易管理局，2015 年资料照'
-    },
-    {
-      title: /(?:黄仁勋|英伟达).*芯片|芯片.*(?:黄仁勋|英伟达)/,
-      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/NVIDIA_GPU.jpg/330px-NVIDIA_GPU.jpg',
-      page: 'https://commons.wikimedia.org/wiki/File:NVIDIA_GPU.jpg',
-      credit: '英伟达 GPU 资料照，Mickael Courtiade，CC BY 2.0，裁切显示'
-    },
-    {
-      title: /美股|纽约证券交易所/,
-      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg/330px-Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg',
-      page: 'https://commons.wikimedia.org/wiki/File:Sign_of_the_New_York_Stock_Exchange,_Broad_Street.jpg',
-      credit: '纽约证券交易所资料照，Billie Grace Ward，CC0'
-    }
+    { title: /巴菲特/, url: '/images/daily/2026-12-01-buffett-left.jpg' },
+    { title: /(?:黄仁勋|英伟达).*芯片|芯片.*(?:黄仁勋|英伟达)/, url: '/images/insights/ai-chip.webp' },
+    { title: /美股|纽约证券交易所/, url: '/images/insights/us-stocks.webp' }
   ];
 
   async function renderHome(list) {
@@ -145,7 +130,15 @@
         `;
 
         const issueUrl = new URL(RAW + latest.name, document.baseURI);
-        const source = story.querySelector('figure img, img')?.getAttribute('src');
+        const storyImages = [...story.querySelectorAll('img[src]')];
+        const leftImage = storyImages.find(img =>
+          /(?:^|[-_/])(?:left|share)(?=[-_.\/]|$)/i.test(img.getAttribute('src'))
+        );
+        const shareImage = idx === 0
+          ? doc.querySelector('meta[property="og:image"]')?.getAttribute('content')
+          : null;
+        const source = leftImage?.getAttribute('src') || shareImage ||
+          storyImages[0]?.getAttribute('src');
         const relatedPhoto = homeBriefPhotos.find(photo => photo.title.test(title));
         const fallback = 'images/brand/impactone-navy-logo.png';
 
@@ -165,17 +158,6 @@
         const usePhoto = photo => {
           image.src = photo?.url || fallback;
           image.classList.toggle('brief-image-fallback', !photo);
-          figure.querySelector('figcaption')?.remove();
-          if (photo?.credit) {
-            const caption = document.createElement('figcaption');
-            const credit = document.createElement('a');
-            credit.href = photo.page;
-            credit.textContent = '配图来源';
-            credit.setAttribute('aria-label', photo.credit);
-            credit.title = photo.credit;
-            caption.append(credit);
-            figure.append(caption);
-          }
         };
 
         let issueImage;
