@@ -123,6 +123,29 @@
           </div>
         `;
 
+        const source = story.querySelector('figure img, img')?.getAttribute('src');
+        if (source) {
+          try {
+            const issueUrl = new URL(RAW + latest.name, document.baseURI);
+            const imageUrl = new URL(source, issueUrl);
+            if (['http:', 'https:'].includes(imageUrl.protocol)) {
+              const anchor = document.createElement('a');
+              anchor.href = issueUrl.href;
+              anchor.setAttribute('aria-label', '阅读：' + title);
+              const image = document.createElement('img');
+              image.className = 'brief-image';
+              image.alt = '';
+              image.loading = 'lazy';
+              image.decoding = 'async';
+              image.addEventListener('error', () => anchor.remove(), { once: true });
+              image.src = imageUrl.href;
+              anchor.append(image);
+              article.querySelector('div').prepend(anchor);
+            }
+          } catch (error) {
+            console.warn('Invalid focus image URL', error);
+          }
+        }
         target.appendChild(article);
       });
 

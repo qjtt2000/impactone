@@ -123,6 +123,22 @@
     }
   </style>
   <link rel="stylesheet" href="edition-masthead.css?v=20261203">
+<style>
+  #daily .brief-image {
+    float: right; display: block; width: clamp(72px, 13vw, 144px);
+    aspect-ratio: 1; object-fit: cover; border-radius: 7px;
+    margin: 0 0 10px 15px;
+  }
+  #daily .brief > div { display: flow-root; min-width: 0; }
+  .home-editorial-image { display:block; margin:0 0 14px; }
+  .home-editorial-image img {
+    display:block; width:100%; height:auto; aspect-ratio:16 / 9;
+    object-fit:cover; border-radius:6px;
+  }
+  .home-editorial-credit { margin:6px 0 0; font-size:.7rem; line-height:1.35; color:#596172; }
+  .home-editorial-image a:focus-visible { outline:2px solid #001b40; outline-offset:3px; }
+  .home-people .home-editorial-image img { aspect-ratio:4 / 3; }
+</style>
 </head>
 
 <body>
@@ -392,14 +408,26 @@
 
     <div class="cards-grid">
       <article class="content-card">
+        <figure class="home-editorial-image">
+          <a href="daily/2026-11-12.html#daily-insight" aria-label="把关键人物风险写进扩张预算"><img src="https://s3.amazonaws.com/cms.ipressroom.com/219/files/202601/202601301946/697d0a8c3d6332dfae26f7cb_jensen-huang-headshot-gray-background/jensen-huang-headshot-gray-background_ac76293d-6329-4fe0-b0e3-4256d2448eba-prv.jpg" alt="英伟达首席执行官黄仁勋" width="640" height="360" loading="lazy" decoding="async" style="object-position:50% 18%"></a>
+          <figcaption class="home-editorial-credit"><a href="https://nvidianews.nvidia.com/bios/jensen-huang">NVIDIA Newsroom</a> · 裁切显示</figcaption>
+        </figure>
         <h3><a class="homepage-card-link" href="daily/2026-11-12.html#daily-insight">把关键人物风险写进扩张预算</a></h3>
         <p>从英伟达治理和美联储加息压力，看企业如何同时评估供应商与融资风险。</p>
       </article>
       <article class="content-card">
+        <figure class="home-editorial-image">
+          <a href="daily/2026-11-12-ny.html#daily-insight" aria-label="把安全预案做到日常"><img src="images/daily/focus-ny-20261112.webp" alt="当期纽约日报的楼宇安全报道配图" width="640" height="360" loading="lazy" decoding="async" style="object-position:50% 50%"></a>
+          
+        </figure>
         <h3><a class="homepage-card-link" href="daily/2026-11-12-ny.html#daily-insight">把安全预案做到日常</a></h3>
         <p>从楼宇坍塌与持续降雨，看纽约商户如何检查建筑安全、排水和应急联络。</p>
       </article>
       <article class="content-card">
+        <figure class="home-editorial-image">
+          <a href="daily/2026-10-06.html#daily-insight" aria-label="AI争夺电力"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Dcentre_racks.jpg" alt="数据中心的服务器机架" width="640" height="360" loading="lazy" decoding="async" style="object-position:50% 48%"></a>
+          <figcaption class="home-editorial-credit"><a href="https://commons.wikimedia.org/wiki/File:Dcentre_racks.jpg">Lgate74</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 裁切显示</figcaption>
+        </figure>
         <h3><a class="homepage-card-link" href="daily/2026-10-06.html#daily-insight">AI争夺电力</a></h3>
         <p>从 Google 锁定长期电力，看 AI 基础设施扩张的能源约束。</p>
       </article>
@@ -452,14 +480,26 @@
 
     <div class="cards-grid">
       <article class="content-card">
+        <figure class="home-editorial-image">
+          <a href="people.html#jensen-huang" aria-label="黄仁勋"><img src="https://s3.amazonaws.com/cms.ipressroom.com/219/files/202601/202601301946/697d0a8c3d6332dfae26f7cb_jensen-huang-headshot-gray-background/jensen-huang-headshot-gray-background_ac76293d-6329-4fe0-b0e3-4256d2448eba-prv.jpg" alt="黄仁勋照片" width="640" height="360" loading="lazy" decoding="async" style="object-position:50% 17%"></a>
+          <figcaption class="home-editorial-credit"><a href="https://nvidianews.nvidia.com/bios/jensen-huang">NVIDIA Newsroom</a></figcaption>
+        </figure>
         <h3><a class="homepage-card-link" href="people.html#jensen-huang">黄仁勋</a></h3>
         <p>NVIDIA 联合创始人兼首席执行官</p>
       </article>
       <article class="content-card">
+        <figure class="home-editorial-image">
+          <a href="people.html#morris-chang" aria-label="张忠谋"><img src="https://engineering.stanford.edu/sites/default/files/styles/card_1192x596/public/images/news/MorrisChang_033_680x320_0.jpg?h=2c72b628&amp;itok=TXN5AzW6" alt="张忠谋照片" width="640" height="360" loading="lazy" decoding="async" style="object-position:45% 48%"></a>
+          <figcaption class="home-editorial-credit"><a href="https://engineering.stanford.edu/news/stanford-engineering-hero-morris-chang-honored-revolutionizing-chip-making">斯坦福大学工程学院</a></figcaption>
+        </figure>
         <h3><a class="homepage-card-link" href="people.html#morris-chang">张忠谋</a></h3>
         <p>台积电创始人</p>
       </article>
       <article class="content-card">
+        <figure class="home-editorial-image">
+          <a href="people.html#ren-zhengfei" aria-label="任正非"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ren_Zhengfei_%282010%29.jpg/960px-Ren_Zhengfei_%282010%29.jpg" alt="任正非照片" width="640" height="360" loading="lazy" decoding="async" style="object-position:50% 24%"></a>
+          <figcaption class="home-editorial-credit"><a href="https://commons.wikimedia.org/wiki/File:Ren_Zhengfei_(2010).jpg">Etienne Ansotte／欧盟委员会</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 裁切显示</figcaption>
+        </figure>
         <h3><a class="homepage-card-link" href="people.html#ren-zhengfei">任正非</a></h3>
         <p>华为创始人</p>
       </article>
@@ -839,7 +879,7 @@
 
 
 <script src="script.js"></script>
-<script src="daily-auto.js?v=20261203-compact" defer></script>
+<script src="daily-auto.js?v=20261203-home-images" defer></script>
 <script>
   (() => {
     const primary = document.querySelector('[data-home-latest]');
