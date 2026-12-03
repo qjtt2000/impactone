@@ -1,0 +1,108 @@
+{
+  "audit_date": "2026-12-02",
+  "scope": "Workflow audit and advertisement scheduling; no production or replacement of already-published Dec 2 editions.",
+  "base_commit": "93630352d8241a8ede876f651c5fc4884a11905d",
+  "advertising_commit": "708a6266bcee5d30b4182630f5892397fda7c692",
+  "automation": {
+    "id": "7-claude",
+    "status": "ACTIVE",
+    "start_time": "07:00",
+    "timezone": "America/New_York",
+    "next_production_date": "2026-12-03",
+    "prompt_updated": true
+  },
+  "editions": {
+    "global": {
+      "url": "https://www.impactone.news/daily/2026-12-02.html",
+      "html_blob_sha": "a8dd33cf19bc938d77fb6af62d2e5bc7206bfdba",
+      "focus": 4,
+      "scan": 6,
+      "audio_duration_seconds": 316.296,
+      "observed_playback_time_seconds": 5.237032,
+      "audio_error": null,
+      "focus_pair_display_sizes": [
+        [
+          325,
+          325
+        ],
+        [
+          325,
+          325
+        ]
+      ],
+      "first_img_is_left_focus_image": true
+    },
+    "ny": {
+      "url": "https://www.impactone.news/daily/2026-12-02-ny.html",
+      "html_blob_sha": "3873b316bddaa44b2ac9b65b58c81a8ffef4ac51",
+      "focus": 4,
+      "scan": 6,
+      "audio_duration_seconds": 338.28,
+      "observed_playback_time_seconds": 27.835189,
+      "audio_error": null,
+      "focus_pair_display_sizes": [
+        [
+          325,
+          325
+        ],
+        [
+          325,
+          325
+        ]
+      ],
+      "first_img_is_left_focus_image": true,
+      "scan_expansion_test": true
+    }
+  },
+  "audio_runs": [
+    {
+      "id": 46885755269,
+      "scope": "both",
+      "conclusion": "success"
+    },
+    {
+      "id": 46886388225,
+      "scope": "global",
+      "conclusion": "success"
+    }
+  ],
+  "poster": {
+    "effective_from": "2026-12-03",
+    "asset": "images/daily/faef-ny-dialogue-live-20261203-v1.png",
+    "width": 900,
+    "height": 1900,
+    "git_blob_sha": "22738b8e775fde6cff7a09fc7999d99b1d620f73",
+    "sha256": "96b73ee9fc2862ae00f177a72ba70bc7d0fc23430fe825c8cfa1236c5f23878c",
+    "source_bytes_preserved": true,
+    "public_asset_opened": true,
+    "layout": "full-bleed within publication width; preserve advertising header",
+    "historical_pages_modified": false
+  },
+  "checks": {
+    "date_boundaries": true,
+    "ad_only_edit_test": true,
+    "idempotency": true,
+    "historical_write_guard": true,
+    "live_web_pages": true,
+    "live_audio_playback": true,
+    "wechat_client_verified": false,
+    "claude_final_lock_for_current_issue_verified": false,
+    "x_published_permalink_verified": false,
+    "facebook_published_permalink_verified": false
+  },
+  "remaining": [
+    {
+      "item": "Claude audit",
+      "state": "No current issue lock record found in repository; signed-in Chrome session read timed out. Do not infer failure or success."
+    },
+    {
+      "item": "Social publication",
+      "state": "No current day X/Facebook permanent link record found; signed-in session unavailable for verification. Do not infer failure or success."
+    },
+    {
+      "item": "Sharing standard",
+      "state": "Dec 2 descriptions contain 3 focus titles and OG image size 1000x1000. Saved rule is 4 titles and 600x600. Existing issue left unchanged; next issue must follow latest explicit publisher instruction and record any exception."
+    }
+  ],
+  "verification_environment": "Independent in-app browser for public pages and audio. Does not establish WeChat client or signed-in social session verification."
+}
