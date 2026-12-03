@@ -251,7 +251,7 @@
     <h1>看见趋势 · 理解变化 · 影响未来</h1>
     <p class="daily-masthead-tagline">聚焦全球经济、商业、资本、科技与政策变化。</p>
     <div class="masthead-actions">
-      <a class="btn gold" href="daily-ny.html">阅读每日必读</a>
+      <a class="btn gold" href="daily.html" data-home-latest>阅读最新一期</a>
       <a class="btn outline" href="#insights">查看洞见</a>
     </div>
   </div>
@@ -270,7 +270,7 @@
 
   <div
     class="wrap"
-    id="daily-ny-auto"
+    id="daily-auto"
   >
 
     <div class="section-title">
@@ -286,7 +286,7 @@
         </h2>
 
         <p>
-          筛选纽约资讯，把握城市脉动。
+          筛选全球资讯，把握天下大势。
         </p>
 
       </div>
@@ -317,10 +317,10 @@
 
         <a
           class="btn outline"
-          href="daily-ny.html"
+          href="daily.html"
           data-latest-link
         >
-          阅读最新一期完整每日必读 →
+          阅读最新一期完整国际日报 →
         </a>
 
       </div>
@@ -340,10 +340,10 @@
         </h3>
 
         <p>
-          筛选纽约资讯，把握城市脉动。
+          筛选全球资讯，把握天下大势。
         </p>
 
-        <a class="btn gold" href="daily-ny.html">
+        <a class="btn gold" href="daily.html">
           阅读每日必读
         </a>
 
@@ -839,7 +839,16 @@
 
 
 <script src="script.js"></script>
-<script src="daily-ny-auto.js?v=20261130"></script>
+<script src="daily-auto.js?v=20261203-compact" defer></script>
+<script>
+  (() => {
+    const primary = document.querySelector('[data-home-latest]');
+    const edition = document.querySelector('#daily-auto [data-latest-link]');
+    const sync = () => { primary.href = edition.href; };
+    new MutationObserver(sync).observe(edition, { attributes: true, attributeFilter: ['href'] });
+    sync();
+  })();
+</script>
 
 </body>
 
