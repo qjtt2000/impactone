@@ -138,84 +138,98 @@
       `阅读${Number(latest.m)}月${Number(latest.d)}日完整国际日报 →`;
   }
 
-  function renderDaily(list) {
-    const card =
-      document.querySelector(
-        '[data-daily-latest]'
-      );
+  async function focusPreview(issue) {
+    const doc = await issueDoc(issue);
+    const story = doc.querySelector('article.story, article.focus-item, .focus-item, .story');
+    const title = clean(story?.querySelector('h3, h2')?.textContent);
+    const summary = clean([...story?.querySelectorAll('p') || []].find(p =>
+      !p.classList.contains('analysis') && !/^来源[｜|：:]/.test(clean(p.textContent))
+    )?.textContent);
+    const firstSentence = summary.match(/^[^。！？]+[。！？]/)?.[0] || summary;
+    const source = story?.querySelector('figure img, img')?.getAttribute('src');
+    const photo = source && new URL(source, new URL(RAW + issue.name, document.baseURI));
+    return {
+      title,
+      summary: firstSentence.length > 84 ? firstSentence.slice(0, 83) + '…' : firstSentence,
+      photo: photo && /^https?:$/.test(photo.protocol) ? photo.href : null
+    };
+  }
 
-    const archive =
-      document.querySelector(
-        '[data-daily-archive]'
-      );
+  async function renderDaily(list) {
+    const card = document.querySelector('[data-daily-latest]');
+    const archive = document.querySelector('[data-daily-archive]');
+    if (!card || !archive || !list.length) return;
 
-    if (
-      !card ||
-      !archive ||
-      !list.length
-    ) return;
+    const [latest, ...backIssues] = list;
+    const link = card.querySelector('[data-latest-link]');
+    const date = card.querySelector('[data-latest-date]');
+    const headline = card.querySelector('[data-latest-headline]');
+    const summary = card.querySelector('[data-latest-summary]');
+    const thumb = card.querySelector('.latest-thumb');
+    const more = document.querySelector('[data-more-editions]');
+    const latestHref = RAW + latest.name;
+    if (link.getAttribute('href') !== latestHref) {
+      link.href = latestHref;
+      date.dateTime = latest.name.slice(0, 10);
+      date.textContent = dot(latest);
+      headline.textContent = '影响力·每日必读·国际';
+      summary.textContent = '';
+      thumb.hidden = true;
+    }
+    thumb.addEventListener('error', () => { thumb.hidden = true; });
+    const latestPreview = focusPreview(latest).then(preview => {
+      if (preview.title) headline.textContent = preview.title;
+      if (preview.summary) summary.textContent = preview.summary;
+      if (preview.photo) {
+        thumb.src = preview.photo;
+        thumb.hidden = false;
+      }
+    }).catch(() => {});
 
-    const latest = list[0];
-
-    card
-      .querySelector(
-        '[data-latest-date]'
-      )
-      .textContent = dot(latest);
-
-    const latestLink =
-      card.querySelector(
-        '[data-latest-link]'
-      );
-
-    latestLink.href =
-      `daily/${latest.name}`;
-
-    latestLink.textContent =
-      `阅读 ${dot(latest)} 完整国际日报 →`;
-
-    archive.innerHTML = '';
-
-    list.slice(1).forEach(i => {
-
-      const a =
-        document.createElement('a');
-
-      a.className =
-        'daily-archive-item';
-
-      a.href =
-        `daily/${i.name}`;
-
-      a.innerHTML = `
-        <div class="archive-date">
-          ${i.m}.${i.d}
-        </div>
-
-        <div class="archive-content">
-
-          <span>
-            ${i.y}
-          </span>
-
-          <h3>
-            影响力·每日必读·国际
-          </h3>
-
-          <p>
-            全球经济、商业、资本、
-            科技与政策重要变化。
-          </p>
-
-        </div>
-
-        <div class="archive-arrow">
-          →
-        </div>
-      `;
-
-      archive.appendChild(a);
-    });
+    archive.replaceChildren();
+    let shown = 0;
+    async function showMore() {
+      const batch = backIssues.slice(shown, shown + 6);
+      shown += batch.length;
+      more.hidden = shown >= backIssues.length;
+      if (!batch.length) return;
+      more.disabled = true;
+      const entries = batch.map(issue => {
+        const item = document.createElement('a');
+        item.className = 'daily-archive-item';
+        item.href = RAW + issue.name;
+        item.innerHTML = `
+          <span class="archive-date">${issue.m}.${issue.d}</span>
+          <div class="archive-content"><span>${issue.y}</span><h3>影响力·每日必读·国际</h3></div>
+          <span class="archive-arrow" aria-hidden="true">→</span>`;
+        archive.appendChild(item);
+        return item;
+      });
+      await Promise.allSettled(batch.map(async (issue, index) => {
+        const preview = await focusPreview(issue);
+        const item = entries[index];
+        const copy = item.querySelector('.archive-content');
+        if (preview.title) copy.querySelector('h3').textContent = preview.title;
+        if (preview.summary) {
+          const p = document.createElement('p');
+          p.textContent = preview.summary;
+          copy.append(p);
+        }
+        if (preview.photo) {
+          const img = document.createElement('img');
+          img.className = 'archive-thumb';
+          img.alt = '';
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          img.addEventListener('error', () => img.remove(), { once: true });
+          img.src = preview.photo;
+          item.append(img);
+        }
+      }));
+      more.disabled = false;
+    }
+    more.addEventListener('click', showMore);
+    await Promise.all([latestPreview, showMore()]);
   }
 
   async function init() {
@@ -224,7 +238,7 @@
 
       await renderHome(list);
 
-      renderDaily(list);
+      await renderDaily(list);
 
     } catch (err) {
       console.error(
