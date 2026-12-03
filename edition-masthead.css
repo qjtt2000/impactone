@@ -1,0 +1,116 @@
+.daily-masthead {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      place-items: center;
+      min-height: clamp(210px, 26vw, 360px);
+      overflow: hidden;
+      margin: 0;
+      padding: clamp(30px, 5vw, 58px) 12px;
+      background: radial-gradient(ellipse at 50% 9%, #16365f 0%, #071f42 58%, #01162f 100%);
+      border-bottom: 2px solid #b78b36;
+      color: #fff;
+      text-align: center;
+    }
+    .daily-masthead::before,
+    .daily-masthead::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      width: clamp(290px, 48vw, 940px);
+      height: 100%;
+      bottom: 0;
+      background: url("images/daily/impactone-skyline-20260906.png") right bottom / contain no-repeat;
+    }
+    .daily-masthead::before {
+      inset-inline-start: -2%;
+      transform: scaleX(-1) translateY(8%);
+      opacity: .62;
+    }
+    .daily-masthead::after {
+      inset-inline-end: -2%;
+      opacity: .85;
+    }
+    .daily-masthead-copy {
+      max-width: 100%;
+      text-shadow: 0 2px 20px #01132b, 0 2px 6px #01132b;
+    }
+    .daily-masthead-brand {
+      margin: 0 0 clamp(10px, 1.5vw, 19px);
+      color: #efd18d;
+      font: 700 clamp(11px, 1.5vw, 19px)/1.2 Arial, sans-serif;
+      letter-spacing: .32em;
+    }
+    .daily-masthead h1 {
+      margin: 0;
+      color: #fff;
+      font-family: "Noto Serif SC", "Songti SC", "SimSun", "Noto Sans CJK SC", serif;
+      font-size: clamp(32px, 6.5vw, 112px);
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: .035em;
+      white-space: nowrap;
+    }
+    .daily-masthead-tagline {
+      margin: clamp(12px, 2vw, 23px) 0 0;
+      color: #efd18d;
+      font-size: clamp(13px, 1.6vw, 21px);
+      font-weight: 650;
+      letter-spacing: .08em;
+    }
+    @media (max-width: 600px) {
+      .daily-masthead { min-height: 0; }
+      .daily-masthead::before { inset-inline-start: -20%; opacity: .34; }
+      .daily-masthead::after { inset-inline-end: -20%; opacity: .48; }
+    }
+
+.daily-masthead .masthead-actions {
+  display:flex; justify-content:center; flex-wrap:wrap; gap:10px;
+  margin-top: clamp(15px, 2.2vw, 28px);
+}
+.daily-masthead .masthead-actions .btn { border:1px solid #c8a84b; }
+.daily-masthead .masthead-actions .btn.outline { color:#fff; }
+.daily-masthead--home h1 { font-size:clamp(27px,5.1vw,86px); white-space:normal; }
+.daily-masthead--home .daily-masthead-tagline { max-width:52ch; margin-inline:auto; }
+.daily-masthead--ny h1 { font-size:clamp(28px,5.6vw,100px); }
+
+.latest-entry { background:#faf8f3; padding:clamp(34px,4vw,64px) 0 clamp(28px,3.3vw,52px); }
+[data-daily-latest] { position:relative; }
+[data-daily-latest] .latest-read {
+  box-sizing:border-box; display:flex; align-items:center; min-height:96px;
+  padding:14px 112px 14px clamp(17px,4vw,31px); border:1px solid #b99a58;
+  border-radius:10px; color:#001b40; background:#eee0b9;
+  font-size:clamp(17px,2.3vw,23px); font-weight:750; line-height:1.34;
+  text-decoration:none; box-shadow:0 5px 15px #001b400b;
+}
+[data-daily-latest] .latest-read:hover { background:#e9d5a2; }
+[data-daily-latest] .latest-read:focus-visible { outline:2px solid #001b40; outline-offset:4px; }
+.latest-thumb {
+  position:absolute; inset-inline-end:11px; top:50%; transform:translateY(-50%);
+  display:block; width:74px; height:74px; object-fit:cover; border-radius:6px;
+  box-shadow:0 0 0 1px #001b4027; pointer-events:none;
+}
+.latest-thumb[hidden] { display:none; }
+.section.edition-archive {
+  padding-block:clamp(36px,4.5vw,66px); border-top:1px solid #e5ddcd; background:#f7f7f5;
+}
+.edition-archive h2 { margin:0 0 clamp(14px,2.5vw,24px); }
+.edition-archive .daily-archive-item {
+  display:grid; grid-template-columns:4.4rem minmax(0,1fr) auto; align-items:center;
+  gap:0 1rem; color:#001b40; padding:13px 5px; border-bottom:1px solid #e1d8c7;
+  text-decoration:none;
+}
+.edition-archive .daily-archive-item:hover { background:#f1eee5; }
+.edition-archive .archive-date { grid-column:1; grid-row:1 / span 2; font-size:1.25rem; font-weight:750; }
+.edition-archive .archive-content { grid-column:2; grid-row:1 / span 2; }
+.edition-archive .archive-content span { display:block; font-size:.75rem; color:#625941; }
+.edition-archive .archive-content h3 { font-size:clamp(15px,2.1vw,20px); margin:2px 0 0; }
+.edition-archive .archive-content p { display:none; }
+.edition-archive .archive-arrow { grid-column:3; grid-row:1 / span 2; color:#795914; font-weight:700; }
+@media (max-width:480px) {
+  .latest-entry { padding-block:30px; }
+  [data-daily-latest] .latest-read { min-height:80px; padding-inline-end:78px; }
+  .latest-thumb { width:58px; height:58px; inset-inline-end:10px; }
+  .edition-archive .daily-archive-item { grid-template-columns:3rem minmax(0,1fr) auto; gap:0 .55rem; }
+}
