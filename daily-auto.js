@@ -58,13 +58,13 @@
     },
     {
       title: /(?:黄仁勋|英伟达).*芯片|芯片.*(?:黄仁勋|英伟达)/,
-      url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/NVIDIA_GPU.jpg/330px-NVIDIA_GPU.jpg',
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/NVIDIA_GPU.jpg/330px-NVIDIA_GPU.jpg',
       page: 'https://commons.wikimedia.org/wiki/File:NVIDIA_GPU.jpg',
       credit: '英伟达 GPU 资料照，Mickael Courtiade，CC BY 2.0，裁切显示'
     },
     {
       title: /美股|纽约证券交易所/,
-      url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg/330px-Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg',
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg/330px-Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg',
       page: 'https://commons.wikimedia.org/wiki/File:Sign_of_the_New_York_Stock_Exchange,_Broad_Street.jpg',
       credit: '纽约证券交易所资料照，Billie Grace Ward，CC0'
     }
