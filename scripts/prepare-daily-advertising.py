@@ -14,6 +14,23 @@ FULL_BLEED_STYLE = """<style id="daily-ad-fullbleed-20261203">
 .issue-ad.issue-ad-fullbleed>figure{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;border-radius:0!important;line-height:0!important}
 .issue-ad.issue-ad-fullbleed>figure>img{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important}
 </style>"""
+SPACING_STYLE_ID = "daily-ad-two-lines-20261203"
+
+def poster_spacing_style(version):
+    blank = int(version.get("trim_bottom_blank_px", 0))
+    lines = int(version.get("vertical_gap_lines", 0))
+    if blank == 0 and lines == 0:
+        return ""
+    if not 0 <= blank < int(version["height"]) or lines < 0:
+        raise ValueError("Invalid advertisement spacing metadata")
+    gap = lines * 1.2
+    crop = blank / int(version["width"]) * 100
+    return (f'<style id="{SPACING_STYLE_ID}">\n'
+            f'.issue-ad.issue-ad-fullbleed>figure{{overflow:hidden!important;margin-top:{gap:g}rem!important}}\n'
+            f'.issue-ad.issue-ad-fullbleed>figure>img{{margin-bottom:-{crop:.9f}%!important}}\n'
+            f'.issue-ad.issue-ad-fullbleed+.issue-navigation{{padding-top:{gap:g}rem!important}}\n'
+            '</style>')
+
 AD_SECTION = re.compile(r'<section\b(?=[^>]*\bclass=["\'][^"\']*\bissue-ad\b)[^>]*>.*?</section>', re.S)
 
 def select_version(issue_date, manifest):
@@ -46,10 +63,11 @@ def prepare_advertisement(page, issue_date, manifest):
     replacement = f'<section class="{classes}" aria-label="特别刊登">{header[0]}{figure}</section>'
     result = page[:block.start()] + replacement + page[block.end():]
     result = re.sub(r'<style\b[^>]*\bid=["\']' + STYLE_ID + r'["\'][^>]*>.*?</style>\s*', "", result, flags=re.S)
+    result = re.sub(r'<style\b[^>]*\bid=["\']' + SPACING_STYLE_ID + r'["\'][^>]*>.*?</style>\s*', "", result, flags=re.S)
     if full_bleed:
         if "</head>" not in result:
             raise ValueError("Missing head closing tag")
-        result = result.replace("</head>", FULL_BLEED_STYLE + "\n</head>", 1)
+        result = result.replace("</head>", FULL_BLEED_STYLE + "\n" + poster_spacing_style(version) + "\n</head>", 1)
     return result
 
 def assert_not_historical(issue_date, today):
