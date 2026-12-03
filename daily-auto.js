@@ -49,6 +49,27 @@
     );
   }
 
+  const homeBriefPhotos = [
+    {
+      title: /巴菲特/,
+      url: 'https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg',
+      page: 'https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg',
+      credit: '美国国际贸易管理局，2015 年资料照'
+    },
+    {
+      title: /(?:黄仁勋|英伟达).*芯片|芯片.*(?:黄仁勋|英伟达)/,
+      url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/NVIDIA_GPU.jpg/330px-NVIDIA_GPU.jpg',
+      page: 'https://commons.wikimedia.org/wiki/File:NVIDIA_GPU.jpg',
+      credit: '英伟达 GPU 资料照，Mickael Courtiade，CC BY 2.0，裁切显示'
+    },
+    {
+      title: /美股|纽约证券交易所/,
+      url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg/330px-Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg',
+      page: 'https://commons.wikimedia.org/wiki/File:Sign_of_the_New_York_Stock_Exchange,_Broad_Street.jpg',
+      credit: '纽约证券交易所资料照，Billie Grace Ward，CC0'
+    }
+  ];
+
   async function renderHome(list) {
     const root =
       document.querySelector('#daily-auto');
@@ -123,29 +144,60 @@
           </div>
         `;
 
+        const issueUrl = new URL(RAW + latest.name, document.baseURI);
         const source = story.querySelector('figure img, img')?.getAttribute('src');
+        const relatedPhoto = homeBriefPhotos.find(photo => photo.title.test(title));
+        const fallback = 'images/brand/impactone-navy-logo.png';
+
+        const figure = document.createElement('figure');
+        figure.className = 'brief-media';
+        const anchor = document.createElement('a');
+        anchor.href = issueUrl.href;
+        anchor.setAttribute('aria-label', '阅读：' + title);
+        const image = document.createElement('img');
+        image.className = 'brief-image';
+        image.alt = '';
+        image.width = 144;
+        image.height = 144;
+        image.loading = 'lazy';
+        image.decoding = 'async';
+
+        const usePhoto = photo => {
+          image.src = photo?.url || fallback;
+          image.classList.toggle('brief-image-fallback', !photo);
+          figure.querySelector('figcaption')?.remove();
+          if (photo?.credit) {
+            const caption = document.createElement('figcaption');
+            const credit = document.createElement('a');
+            credit.href = photo.page;
+            credit.textContent = '配图来源';
+            credit.setAttribute('aria-label', photo.credit);
+            credit.title = photo.credit;
+            caption.append(credit);
+            figure.append(caption);
+          }
+        };
+
+        let issueImage;
         if (source) {
           try {
-            const issueUrl = new URL(RAW + latest.name, document.baseURI);
-            const imageUrl = new URL(source, issueUrl);
-            if (['http:', 'https:'].includes(imageUrl.protocol)) {
-              const anchor = document.createElement('a');
-              anchor.href = issueUrl.href;
-              anchor.setAttribute('aria-label', '阅读：' + title);
-              const image = document.createElement('img');
-              image.className = 'brief-image';
-              image.alt = '';
-              image.loading = 'lazy';
-              image.decoding = 'async';
-              image.addEventListener('error', () => anchor.remove(), { once: true });
-              image.src = imageUrl.href;
-              anchor.append(image);
-              article.querySelector('div').prepend(anchor);
-            }
-          } catch (error) {
-            console.warn('Invalid focus image URL', error);
+            const url = new URL(source, issueUrl);
+            if (['http:', 'https:'].includes(url.protocol)) issueImage = { url: url.href };
+          } catch {
+            // Use a related photo if the issue contains an invalid image URL.
           }
         }
+        image.addEventListener('error', () => {
+          if (issueImage && image.src === issueImage.url && relatedPhoto) {
+            usePhoto(relatedPhoto);
+          } else if (!image.classList.contains('brief-image-fallback')) {
+            usePhoto();
+          }
+        });
+        anchor.append(image);
+        figure.append(anchor);
+        usePhoto(issueImage || relatedPhoto);
+        article.querySelector('div').prepend(figure);
         target.appendChild(article);
       });
 
