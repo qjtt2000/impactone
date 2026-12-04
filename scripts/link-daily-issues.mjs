@@ -35,3 +35,7 @@ for (const edition of ['', '-ny']) {
     if (updated !== html) await writeFile(path, updated);
   }
 }
+
+// Keep the printed daily QR code current on every production deployment.
+const { writeLatestInternationalEntry } = await import('./latest-international.mjs');
+await writeLatestInternationalEntry();
