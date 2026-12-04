@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "authorization": "User explicitly requested replacing yesterday and today with supplied attachment",
+  "issues": [
+    "daily/2026-12-03.html",
+    "daily/2026-12-03-ny.html",
+    "daily/2026-12-04.html",
+    "daily/2026-12-04-ny.html"
+  ],
+  "asset": "images/daily/faef-ny-dialogue-live-20261204-v2.png",
+  "previous_asset": "images/daily/faef-ny-dialogue-live-20261203-v1.png",
+  "source": "C:/Users/10304/AppData/Local/Temp/codex-clipboard-9622dd52-eb44-4abc-9b1e-06061668289b.png",
+  "sha256": "8ca456feb8047a810976e6a037fa40a3bbc9118ee420f1410a397edd69cab5ae",
+  "git_blob_sha": "73c239078b1418ab549eb2f7675f3de46258fec3",
+  "width": 900,
+  "height": 1900,
+  "trim_bottom_blank_px": 55,
+  "last_content_row": 1844,
+  "unchanged": "All non-advertisement HTML bytes; older issues; old image assets; focus images; audio; navigation",
+  "checks": [
+    {
+      "path": "daily/2026-12-03.html",
+      "assetCount": 1,
+      "onlyAdChanged": true,
+      "spacingCount": 1
+    },
+    {
+      "path": "daily/2026-12-03-ny.html",
+      "assetCount": 1,
+      "onlyAdChanged": true,
+      "spacingCount": 2
+    },
+    {
+      "path": "daily/2026-12-04.html",
+      "assetCount": 1,
+      "onlyAdChanged": true,
+      "spacingCount": 1
+    },
+    {
+      "path": "daily/2026-12-04-ny.html",
+      "assetCount": 1,
+      "onlyAdChanged": true,
+      "spacingCount": 2
+    }
+  ]
+}
