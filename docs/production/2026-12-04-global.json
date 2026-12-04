@@ -2,7 +2,7 @@
   "date": "2026-12-04",
   "edition": "global",
   "issue": "050",
-  "status": "TEXT_FINAL_LOCKED_IMAGES_EDITOR_DECISION",
+  "status": "GLOBAL_PUBLISHED_VERIFIED",
   "window": {
     "from": "2026-12-03T06:00:00-05:00",
     "to": "2026-12-04T06:00:00-05:00"
@@ -160,17 +160,55 @@
     "requested": true,
     "scope": "global",
     "workflow": "daily-audio.yml",
-    "verified": false,
+    "verified": true,
     "workflow_run": 47344454201,
     "workflow_result": "success",
     "commit": "9bbf1e2a7125e9e022094fa4d53dc6d70a3897f3",
-    "url": "https://www.impactone.news/daily/audio/2026-12-04.mp3?v=a596bc754c52"
+    "url": "https://www.impactone.news/daily/audio/2026-12-04.mp3?v=a596bc754c52",
+    "duration_seconds": 386.352,
+    "playback": {
+      "browser": "in-app browser",
+      "start_seconds": 18.371704,
+      "end_seconds": 24.071216,
+      "error": null
+    }
   },
   "publication": {
-    "status": "initial website visually verified; image v2 submission pending; audio playback pending",
-    "first_commit": "19b68e8f0705bc67e58b756b67a34ee8a3829859"
+    "status": "production page opened; final amount overlay and audio verified",
+    "first_commit": "19b68e8f0705bc67e58b756b67a34ee8a3829859",
+    "image_commit": "7d7e6e590c927b06bcc968ea1003904924128aa6",
+    "url": "https://www.impactone.news/daily/2026-12-04.html",
+    "verification": {
+      "desktop_pair_px": [
+        325,
+        325
+      ],
+      "mobile_pair_px": [
+        137.33334,
+        137.33334
+      ],
+      "gap_px": 6,
+      "mobile_viewport": 390,
+      "mobile_no_horizontal_overflow": true,
+      "scan_toggle": true,
+      "single_audio_button": true,
+      "ad_original_dimensions": [
+        900,
+        1900
+      ],
+      "ad_no_frame": true,
+      "ad_top_gap_px": 38.4,
+      "ad_nav_gap_px": 38.4,
+      "share_jpeg_dimensions": [
+        600,
+        600
+      ],
+      "share_image_actual_browser_opened": true,
+      "wechat_client_live_test": false
+    },
+    "verified_at": "2026-12-04T08:39:00-05:00"
   },
   "social": {
-    "status": "deferred until both editions site and audio verified"
+    "status": "not posted in this stage; standing sequence waits until NYC edition published and verified"
   }
 }
