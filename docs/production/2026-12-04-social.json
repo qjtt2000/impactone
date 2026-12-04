@@ -1,0 +1,23 @@
+{
+  "status": "PUBLISHED_VERIFIED",
+  "edition": "global",
+  "date": "2026-12-04",
+  "x": {
+    "url": "https://x.com/IMPACTONENEWS/status/2128855980184400192",
+    "account": "IMPACTONENEWS",
+    "posted_at": "2026-12-04T09:16:00-05:00",
+    "verified": "Your post was sent + permalink actual full text + card image present"
+  },
+  "facebook": {
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nWQ1asvg9H7RGLzGzxLYCQJMBp9h6bxvCMx5Jd34UK5WURdSHu5vLARfd7hKQQCCl&id=61591628082781",
+    "account": "Marie Taylor / 61591628082781",
+    "posted_at": "2026-12-04T09:16:00-05:00",
+    "verified": "你的帖子已发布 + timeline actual post + live external share-2026-12-04-v2.jpg card"
+  },
+  "image_upload": {
+    "status": "LOCAL_UPLOAD_UNAVAILABLE",
+    "reason": "Chrome extension Allow access to file URLs is disabled",
+    "fallback": "Article link native metadata card, verified loaded on both social platforms"
+  },
+  "text": "IMPACTONE 影响力·每日必读｜2026年12月4日\n\n今日焦点：\n1. 进口商诉请最高310亿美元退款\n2. 美国能源审批改革签署成法\n3. 美国初请失业金降至18.1万\n4. 印度央行加息50基点至6%\n\n阅读全文，也可点击“听新闻”：\nhttps://www.impactone.news/daily/2026-12-04.html?share=focus4"
+}

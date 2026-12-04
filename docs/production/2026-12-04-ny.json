@@ -131,7 +131,25 @@
     "limitations": "Claude未目视图片；UPI/NYDN/NBC通过官方/同稿授权转载复核；罚款日由GPT条文核对。"
   },
   "publication": {
-    "status": "TEXT_LOCKED_WEB_AND_AUDIO_QUEUED",
-    "social": "International only after NYC done"
+    "status": "PUBLISHED_VERIFIED",
+    "url": "https://www.impactone.news/daily/2026-12-04-ny.html",
+    "published_commit": "f7517f99e22bcf79935f399309c7f7fd3ce8a20c",
+    "audio_commit": "ed7bca916a7a6e2f42cbe84e07bd50739b1c3c98",
+    "audio_workflow": 47350683540,
+    "audio_workflow_result": "success",
+    "audio_src": "audio/2026-12-04-ny.mp3?v=a0d771954d22",
+    "verified_at": "2026-12-04T14:17:52Z",
+    "tests": {
+      "text": "4 focus / 6 scan / 1 view; exact Claude-reviewed replacements",
+      "source_rows": "Black rgb(0,0,0), zero links each",
+      "desktop_pair": "325×325 each, 1000px natural width",
+      "mobile_pair": "137.3333×137.3333 each, gap 6px, no horizontal overflow at 390px",
+      "share": "600×600 JPEG, separate left image; first body image is left",
+      "audio": "406.632 sec; actual play 0.010175→9.002041, paused false, error null; paused after verification",
+      "ad": "Approved Dec3 immutable PNG; frame 0px; margin top38.4px; blank tail clipping only",
+      "previous_issue": "2026-12-03-ny.html",
+      "opening": "No opening note"
+    },
+    "social": "Only global edition posted after NY page and audio verification"
   }
 }
