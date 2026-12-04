@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-04",
+  "edition": "ny",
+  "issue": "050",
+  "status": "TEXT_FINAL_LOCKED_IMAGES_EDITOR_DECISION",
+  "window": {
+    "from": "2026-12-03T06:00:00-05:00",
+    "to": "2026-12-04T06:00:00-05:00"
+  },
+  "focus": [
+    {
+      "title": "纽约议会通过三级电单车禁令",
+      "body": "纽约市议会3日通过六项电单车安全法案，包括逐步禁止时速可达25英里的三级电单车上路、禁止其销售及租赁，并设换购计划，向交出三级车的外卖员发放一级或二级车代金券。上路禁令罚款须到2029年12月1日才实施。外卖员组织担忧换车成本，换购计划资金仍待落实；法案尚须完成市长审签程序。",
+      "observation": "骑手、餐馆和车行宜核对车型及分阶段生效时间，先评估换车预算，勿把议会通过当成立即禁行。",
+      "source": "合众国际社",
+      "url": "https://www.upi.com/Top_News/US/2026/12/03/new-york-city-ebike/3891796337644/",
+      "published": "2026-12-03T17:58:00-05:00",
+      "verification": "UPI原文浏览器全文；市议会3402及Int1110条文交叉核对，罚款2029-12-01开始。"
+    },
+    {
+      "title": "纽约地下室合法化再征意见",
+      "body": "纽约市府3日公布地下室公寓合法化试点的新拟议规章，覆盖15个指定社区区划，涉及2024年4月20日前已存在的一户或两户住宅地下单位，洪水高风险区除外。合资格业主须于2029年4月20日前申请临时许可，最多获十年完成合规改造。意见征集至2027年1月5日，规章尚未定案。",
+      "observation": "房东宜先核对地址是否在试点内、洪水风险及逃生条件；申请期限不等于所有地下室均可出租。",
+      "source": "amNewYork",
+      "url": "https://www.amny.com/news/mamdani-revives-basement-apartments-plan/",
+      "published": "2026-12-03",
+      "verification": "原文全文核读；新拟议DOB规章为窗口内进展，不冒充既往立法新通过。"
+    },
+    {
+      "title": "纽约校方停用谷歌搜索AI",
+      "body": "纽约教育总监萨缪尔斯3日表示，校方已用技术措施停用学校配发设备上的谷歌搜索人工智能功能，并正与谷歌交涉。谷歌称搜索无法拆除AI选项，校方正考虑替代搜索引擎，但未宣布切换时间。小学和初中学生原有生成式AI禁用规则继续执行；个人设备登录学生账户仍可能接触相关功能。",
+      "observation": "家长宜分别检查学校设备与个人设备；搜索AI被停用，不代表谷歌课堂等教学服务一并停用。",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
+      "published": "2026-12-03T16:51:00-05:00"
+    },
+    {
+      "title": "纽约议会扩大免费药物流产",
+      "body": "纽约市议会3日以43票对7票通过法案，要求全部六家市立性健康诊所免费提供药物流产服务，新增切尔西与皇后区可乐娜两家。法案设定2028年6月1日生效，尚须完成市长审签程序。市卫生局数据显示，去年逾1200人到市立诊所寻求流产服务，增近25%；诊所患者中逾三分之二没有保险。",
+      "observation": "有需要者宜向诊所核对现有服务与预约安排；扩点条款尚未生效，不宜据此直接前往新增地点。",
+      "source": "Gothamist",
+      "url": "https://gothamist.com/news/city-council-set-to-expand-access-to-free-abortion-medication-at-nyc-clinics",
+      "published": "2026-12-03",
+      "verification": "Gothamist原文全文及纽约市议会3399/Intro953-B交叉；未提供任何用药建议。"
+    }
+  ],
+  "scan": [
+    {
+      "title": "曼哈顿上城地铁停运后恢复",
+      "summary": "据纽约每日新闻报道，135街附近轨道杂物触发多列车紧急制动，A、B、C、D线一度停运。",
+      "detail": "3日上午，四线在曼哈顿59街以北约两小时无车运行；服务随后恢复，但仍有延误。消息人士称杂物为隧道维修材料，如何散落到多条轨道仍在调查，不能据此认定责任。",
+      "quick": "通勤安排宜依据实时服务，不沿用停运旧提示。",
+      "source": "纽约每日新闻",
+      "url": "https://www.arcamax.com/currentnews/newsheadlines/s-4357537",
+      "published": "2026-12-03",
+      "verification": "Tribune Content Agency授权转载完整正文，标有纽约每日新闻版权；原文首发11:33/更新17:43 ET。"
+    },
+    {
+      "title": "教育总监承认正讨论削支",
+      "summary": "据City & State报道，萨缪尔斯首次公开承认，正讨论生源减少学校的预算安排，尚无决定。",
+      "detail": "市议会议长梅宁3日上午与教育总监视频会面，仅获高层次说明。校方正审视疫情以来补足生源流失拨款的做法，市长同日也表示尚未决定。具体学校、金额及实施时间均未公布。",
+      "quick": "家长宜等具体校级方案，区分讨论与预算落地。",
+      "source": "City & State",
+      "url": "https://www.cityandstateny.com/policy/2026/12/nyc-schools-chancellor-says-budget-cuts-under-discussion-meets-menin/417549/",
+      "published": "2026-12-03T15:57:00-05:00",
+      "verification": "新进展是12/3总监首次公开承认+议长会晤；12/3本刊焦点是12/2 CBC报告，不是同一进展。"
+    },
+    {
+      "title": "纽约拟将收容所上限减半",
+      "summary": "据Gothamist报道，市议员雷斯特勒提出改革构想，拟将单所收容人数上限由200人降至100人。",
+      "detail": "拟议四项法案还包括每房最多四人、床间隔板、每年至少5000人职业培训及5%空床率。报道发出时预计当日下午提交；方案拟给市府十年合规期，新增场所与改造资金仍待解决。",
+      "quick": "社区应跟进选址和拨款，提案尚非现行标准。",
+      "source": "Gothamist",
+      "url": "https://gothamist.com/news/lawmaker-proposes-smaller-more-private-nyc-homeless-shelters",
+      "published": "2026-12-03T13:11:00-05:00"
+    },
+    {
+      "title": "纽约五区检察官促AI防暴",
+      "summary": "据美联社报道，纽约五区地区检察官加入联署，要求AI企业防止聊天机器人协助枪支暴力。",
+      "detail": "21名检察官致函十家AI企业，提出危机干预、高风险对话人工复核及公开安全审查等要求，并寻求会面。联署由曼哈顿地区检察官布拉格等推动；此次为致函倡议，并非提起诉讼。",
+      "quick": "平台安全承诺还须看可核验的执行机制。",
+      "source": "美联社",
+      "url": "https://www.nbcnewyork.com/news/tech/nyc-prosecutors-lawsuit-stop-ai-chatbots-encourage-gun-violence/6579236/",
+      "published": "2026-12-03T16:58:00-05:00",
+      "verification": "NBC纽约转载AP/Michael R. Sisak全文；网页标题写lawsuit但正文为letters，按正文核对。"
+    },
+    {
+      "title": "纽约设300万美元电影基金",
+      "summary": "据amNewYork报道，市府宣布300万美元电影人基金，计划2027年启动，首次执导者也可申请。",
+      "detail": "市府3日在皇后区考夫曼阿斯托里亚制片厂公布方案，将与非营利机构CitizensNYC合作，并拟整合跨部门拍摄许可指引、建立公共拍摄场地线上资料库。申请日期与完整条件尚未公布。",
+      "quick": "小型制作团队可先整理项目与预算，等待细则。",
+      "source": "amNewYork",
+      "url": "https://www.amny.com/news/mamdani-nyc-hollywoods-aspiring-filmmakers/",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "皇后区仇恨涂鸦案四人提审",
+      "summary": "据QNS报道，四名男子3日在皇后区就反犹涂鸦案受提审，被控仇恨犯罪等罪名。",
+      "detail": "指控涉及5月4日凌晨森林小丘及雷哥公园两座会堂、两处住宅和一辆汽车遭喷涂事件。四人12月1日被捕，3日提审后获释，定于2027年1月28日再出庭。案件尚未定罪。",
+      "quick": "社区宜保存涂鸦与监控证据，受指控不等于定罪。",
+      "source": "QNS",
+      "url": "https://qns.com/2026/12/men-charged-hate-crimes-antisemitic-graffiti/",
+      "published": "2026-12-03",
+      "verification": "原文完整，明确周四提审为窗口新进展；不将5月案发当当天。"
+    }
+  ],
+  "view": {
+    "title": "把生效日期读清楚",
+    "body": "电单车法案通过，罚款仍有过渡期；地下室试点重启征询，也不等于立即取得出租资格。对骑手、车行、房东和家庭而言，最有用的不是一看到政策标题就更换安排，而是把适用对象、申请期限、审签与生效日期逐项写清，再测算成本和准备材料。",
+    "metrics": "观察指标｜电单车法案审签及换购拨款、地下室规章定稿、校级预算方案。"
+  },
+  "image": {
+    "caption": "图｜纽约议会通过电单车禁令｜Impact One 编辑部",
+    "leftForWechat": true,
+    "mode": "editorial illustration",
+    "leftSource": "C:/Users/10304/.codex/generated_images/01a1d88a-f4fb-74d3-8d4b-d9fe716b3b04/exec-42b76569-8ce7-47b9-ba14-f4c7fb0a7b83.png",
+    "rightSource": "C:/Users/10304/.codex/generated_images/01a1d88a-f4fb-74d3-8d4b-d9fe716b3b04/exec-32b28fb7-3321-4bad-81ca-7fae1f7aa0f4.png"
+  },
+  "review": {
+    "url": "https://claude.ai/chat/e51c280e-365a-45f1-b030-ed816af08782",
+    "initial_message": 34,
+    "final_message": 36,
+    "result": "TEXT FINAL LOCKED",
+    "modifications": [
+      "F1禁令强度与外卖员换购资格",
+      "F4无保险患者统计对象",
+      "S1曼哈顿上城范围",
+      "S4致函非诉讼",
+      "S6案发凌晨"
+    ],
+    "limitations": "Claude未目视图片；UPI/NYDN/NBC通过官方/同稿授权转载复核；罚款日由GPT条文核对。"
+  },
+  "publication": {
+    "status": "TEXT_LOCKED_WEB_AND_AUDIO_QUEUED",
+    "social": "International only after NYC done"
+  }
+}
