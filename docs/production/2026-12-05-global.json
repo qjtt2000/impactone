@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-05",
+  "edition": "global",
+  "issue": "051",
+  "window": {
+    "from": "2026-12-04T06:00:00-05:00",
+    "to": "2026-12-05T06:00:00-05:00"
+  },
+  "focus": [
+    {
+      "title": "美国11月就业减少6000人",
+      "body": "美国劳工部4日公布，11月非农就业减少6000人，逊于市场预期的增加9万人；9月与10月就业合计下修7.8万人。失业率降至4%，为2025年1月以来最低，同期17.8万人退出劳动力市场。时薪同比增幅降至3%，为近六年最低。餐饮住宿、运输仓储及政府岗位减少。",
+      "observation": "招聘与工资增长同时放缓，餐饮零售宜核对客单价和排班；借贷安排仍须跟进下周美联储决定。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
+      "published": "2026-12-04T08:30:00-05:00",
+      "first_event": "Employment report released08:30ET; AP全文已读，更新17:41ET"
+    },
+    {
+      "title": "台积电美国第五座厂开工",
+      "body": "台积电4日在凤凰城为第五座晶圆厂举行开工仪式。特朗普在仪式上称台积电在美投资增至3650亿美元，台积电发言人随后确认总额仍为2650亿美元；首席执行官魏哲家提及的1000亿美元扩张已于7月宣布。苹果首席执行官库克表示，现有园区今年将为苹果生产超过1亿枚芯片。",
+      "source": "KTAR",
+      "observation": "芯片供应链宜按公司确认的投资口径评估订单，并跟进新厂施工与投产节点。",
+      "url": "https://ktar.com/arizona-politics-news/trump-tsmc-fab-5-groundbreaking",
+      "published": "2026-12-04T14:59:00-07:00",
+      "first_event": "4日开工仪式及公司澄清；直接读KTAR完整原文，避免误用新增1000亿"
+    },
+    {
+      "title": "英伟达延迟提交季度报告",
+      "body": "英伟达4日确认无法按期向美国证交会提交季度报告，预计9日前提交，这是公司2006年以来首次逾期。公司称发现财务报告内部控制存在重大缺陷，独立董事已聘外部律师调查黄仁勋及前高管的关系、利益冲突和出口管制合规问题。英伟达股价当天跌近8%。",
+      "observation": "人工智能供应链评估需同时看订单和治理风险；持仓者可跟进补交报告、内控整改及调查披露。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "published": "2026-12-04T16:50:00-05:00",
+      "first_event": "公司4日提交延期申报，区别于昨天听证；全文已读"
+    },
+    {
+      "title": "加拿大增2.4万岗位失业率降",
+      "body": "加拿大统计局4日公布，11月就业增加2.4万人，结束连续三个月下滑；失业率由6.7%降至6.4%，同期求职人数减少5.7万人。新增就业主要来自全职和私营部门，金融保险地产及建筑业增加岗位，制造业减少。平均时薪同比上涨2.4%；央行将于9日公布利率决定。",
+      "observation": "有加元贷款或加拿大业务的企业，可结合下周利率决定重算融资成本，并区分行业用工冷热。",
+      "source": "加拿大通讯社",
+      "url": "https://edmonton.citynews.ca/2026/12/04/statistics-canada-set-to-publish-november-jobs-data/",
+      "published": "2026-12-04",
+      "first_event": "统计局08:30ET发布；CityNews转载CP完整原文已读，页面本地时区MST"
+    }
+  ],
+  "scan": [
+    {
+      "title": "OpenAI拟以营收为首要指标",
+      "summary": "据CNBC报道，OpenAI总裁布罗克曼要求员工为上市后的审视做准备，并优先提高营收和效率。",
+      "detail": "CNBC读到的内部备忘录称，营收将是最重要的商业指标，算力效率决定可用于创收的资源；免费和低价服务仍会保留，公司将用广告改善订阅转化。公司高管仍以2027年上市为目标。",
+      "quick": "依赖人工智能服务的企业宜跟进收费、广告及产品优先级变化。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "published": "2026-12-04T15:04:00-05:00",
+      "first_event": "3日内部备忘录，4日首次公开报道，Bloomberg先披露、CNBC独立读到全文；昨日收入不达标新闻不重复"
+    },
+    {
+      "title": "美国消费信心初值升至55.7",
+      "summary": "据路透社报道，美国12月消费者信心初值升至55.7，连续第二个月改善，并高于预期。",
+      "detail": "密歇根大学调查显示，指数高于11月终值51.5及市场预期53.0；一年通胀预期由3.7%降至3.5%，五年通胀预期由3.3%降至3.2%。受访者仍不满生活成本，个人财务状况评价略降。",
+      "quick": "零售商宜结合实际订单判断需求，分开看消费者预期和购买力。",
+      "source": "路透社",
+      "url": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-further-in-early-december-5067678",
+      "published": "2026-12-04T10:53:00-05:00",
+      "first_event": "4日10:00ET密大12月初值发布；Investing转载Reuters完整原文已核读；主动替换欧盟决定以排除首发时间疑点"
+    },
+    {
+      "title": "纳指周五跌2.4%",
+      "summary": "据美联社报道，人工智能股下跌拖累美股，纳斯达克综合指数周五收跌2.4%。",
+      "detail": "标普500指数跌1.5%至7,297.07点，道指跌0.8%至50,760.79点，纳指收24,186.78点。标普成份股上涨家数仍多于下跌家数，英伟达构成最大拖累；债券收益率在就业报告后回落。",
+      "quick": "指数跌幅与个股表现分化，宜检查组合科技权重及集中度。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "published": "2026-12-04T16:18:00-05:00",
+      "first_event": "4日16:00ET收盘新事实；AP全文已读"
+    },
+    {
+      "title": "全球航运碳价谈判未达协议",
+      "summary": "据路透社报道，国际海事组织本轮航运碳价谈判未能达成协议，最早实施时间推至2029年。",
+      "detail": "美国和沙特反对强制性全球碳价，欧盟和部分太平洋国家支持。潜在首个合规年度可能为2030年；成员国将于2027年4月恢复谈判，并于10月再举行关键会议。",
+      "quick": "航运企业宜保留多种燃料投资方案，跟进统一规则进展。",
+      "source": "路透社",
+      "url": "https://www.streetinsider.com/Reuters/UN%2Bshipping%2Bagency%2Btalks%2Bend%2Bwithout%2Bcarbon%2Bprice%2Bdeal/27437056.html",
+      "published": "2026-12-04T06:11:00-05:00",
+      "first_event": "4日伦敦谈判结束，06:11ET首发；全文已读"
+    },
+    {
+      "title": "博尔顿涉密案获刑六个月",
+      "summary": "据BBC报道，美国前国家安全顾问博尔顿因非法保留机密信息被判六个月监禁。",
+      "detail": "博尔顿已于6月认罪，此前同意支付225万美元罚款。检方曾要求判刑五年；法官命其2027年2月8日报到服刑。案情涉及通过非政府账户向妻女发送含绝密信息的日记式记录。",
+      "quick": "涉密资料的存储、转发与私人账户使用须有明确边界。",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwvg2ryy4np3o",
+      "published": "2026-12-04T18:40Z;updated19:07Z",
+      "first_event": "Dec4 daytime sentencing in US Maryland federal court; DOJ contemporaneous sentence announcement"
+    },
+    {
+      "title": "福建高速隧道火灾致26人死亡",
+      "summary": "据BBC援引中国官媒报道，福建福鼎附近一条高速公路隧道内货车起火，造成至少26人死亡。",
+      "detail": "现场确认22人死亡，另有4人送医后死亡；多数死者是后方巴士乘客。官媒称挂车轮胎起火后，司机将车头与挂车分离驶离。当地正调查事故原因，一名货车司机已被控制。",
+      "quick": "相关物流和出行安排宜关注交通管制与绕行信息。",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cmg46g5657e6o",
+      "published": "2026-12-05T06:05:38.722Z",
+      "first_event": "美东5日01:05首发；直接读BBC全文，原因未定，不认定责任"
+    }
+  ],
+  "view": {
+    "title": "就业数据要看结构",
+    "body": "美国11月就业减少，加拿大岗位回升，但两地失业率下降都伴随劳动力退出或求职人数减少。企业安排招聘宜以自身订单为准，不必追随单月数据；融资计划则应按美联储和加拿大央行下周决定重算成本。",
+    "indicator": "观察指标｜美加央行利率决定、后续就业修正。"
+  },
+  "caption": "图｜美国11月就业减少6,000人｜Impact One 编辑部",
+  "review": {
+    "status": "TEXT FINAL LOCKED",
+    "reviewer": "Claude",
+    "chat": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+    "message": 36,
+    "observedAt": "2026-12-05T13:49:46.155Z",
+    "notes": "All source text independently read by Claude; final revisions F1 F2 F3 S6 accepted, new S5 Bolton read and accepted. Claude did not see images; production editor inspected generated illustrations separately."
+  },
+  "imageValidation": {
+    "productionEditor": "inspected both generated concept images; left number -6000 correct; equal square assets, no purported real identifiable news scene",
+    "claude": "not seen",
+    "leftBlob": "ab3eb53aa9088a233f8e1e9597a996b074fe08d5",
+    "rightBlob": "143309dc2562dd3246209365dbc99cd4d43c28b7",
+    "shareBlob": "5f09a58751e2846aaaeee68a2edb1003367a4472",
+    "generator": "OpenAI imagegen; saved source PNGs in local 2026-12-05-global output",
+    "concept": "Left red -6000 on clipboard and generic jobseekers; right business owner and factories; editorial concept illustration, not an actual news photograph."
+  },
+  "advertisement": "images/daily/faef-ny-dialogue-live-20261204-v2.png; current version preserved; prior issues not modified",
+  "audio": "Requested via Generate Daily MP3 workflow, global scope; verify separately after workflow",
+  "publication": "Deploy pending"
+}
