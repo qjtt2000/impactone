@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-06",
+  "edition": "global",
+  "window": "2026-12-05T06:00:00-05:00 / 2026-12-06T06:00:00-05:00",
+  "editorialRules": "Editor V2.1 and existing hard constraints",
+  "textStatus": "TEXT FINAL LOCKED",
+  "claudeReview": {
+    "url": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+    "finalMessage": 132,
+    "conclusion": "12月6日国际版复审：TEXT FINAL LOCKED（文字终审通过）",
+    "fullArticleRead": [
+      "F2",
+      "F4",
+      "S1",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "partialArticleRead": [
+      "F1",
+      "S2"
+    ],
+    "blockedArticle": [
+      "F3"
+    ],
+    "limitations": "F1价格/抗量子和S2开放实验室/人工决策未独立读到；F3 MarketScreener拒绝访问。按Claude结论以制作方实际全文读取为准，未冒称独立全读。图片未由Claude审核。"
+  },
+  "producer": {
+    "allTenArticlesReadInFull": true,
+    "method": "Actual IAB article reading; legitimate syndications expanded when necessary",
+    "sourceCount": 8
+  },
+  "images": {
+    "mode": "AI-generated editorial conceptual illustrations, not documentary photographs",
+    "review": "Producer visually inspected",
+    "left": "images/daily/2026-12-06-global-focus1-left.jpg",
+    "right": "images/daily/2026-12-06-global-focus1-right.jpg",
+    "share": "images/daily/share-2026-12-06.jpg",
+    "layout": "equal squares, 6px gap; left used as share card",
+    "caption": "图｜比特币周六一度跌15%｜Impact One 编辑部"
+  },
+  "advertisement": {
+    "asset": "images/daily/faef-ny-dialogue-live-20261204-v2.png",
+    "historicalEditionsModified": false
+  },
+  "draft": {
+    "date": "2026-12-06",
+    "focus": [
+      {
+        "title": "比特币周六一度跌15%",
+        "body": "比特币5日盘中一度下跌15%，逼近4万美元，市值降至1万亿美元以下。Kairos Research数据显示，周四至周六上午，逾1200个至少七年未动的钱包转移近2.8万枚比特币，价值约12亿美元。研究机构称，部分持有者正将资产迁往保护更强的新地址；新地址仍未达到抗量子安全标准。",
+        "observation": "持有者宜复核杠杆、托管方式与钱包更新安排，把价格波动和技术风险分别评估。",
+        "source": "彭博社",
+        "url": "https://www.moneycontrol.com/news/business/markets/1-2-billion-in-dormant-bitcoin-suddenly-moves-as-quantum-computing-fears-rattle-crypto-market-14096878.html"
+      },
+      {
+        "title": "两大AI公司提前迁移加密系统",
+        "body": "OpenAI与Anthropic5日联合表示，将自身系统迁移至后量子加密标准的计划，由数年后提前至2027年上半年，关键系统更早完成。两家公司称，测试发现现有互联网加密中的弱点，对公众尚无即时威胁；同时加强商业及内部模型防护，限制相关研究访问，并暂不公开发现方法。",
+        "observation": "企业可向云服务、支付及软件供应商核对加密升级路线、兼容性和实施预算，提前安排迁移。",
+        "source": "路透社",
+        "url": "https://www.streetinsider.com/Reuters/OpenAI%2C%2BAnthropic%2Bspeed%2Bup%2Befforts%2Bto%2Bprevent%2Bcryptography%2Battacks/27440995.html"
+      },
+      {
+        "title": "印度石油批17.9亿美元项目",
+        "body": "印度石油公司5日批准总额1664.9亿卢比、约17.9亿美元的绿色氨和炼化项目。最大一项是在泰米尔纳德邦兴建年产50万吨绿色氨厂，估计耗资1007.1亿卢比；其余资金用于奥迪沙、古吉拉特和西孟加拉三座炼厂的石化扩建及设备改造。",
+        "observation": "设备与化工供应商可跟进招标、建设进度及采购条件，测算订单机会和项目执行成本。",
+        "source": "路透社",
+        "url": "https://in.marketscreener.com/news/india-s-ioc-approves-1-8-billion-green-ammonia-petrochemical-projects-ce7851d2d18bf52d"
+      },
+      {
+        "title": "巴基斯坦铜金矿遇袭至少8死",
+        "body": "巴基斯坦政府5日晚宣布，俾路支省雷科迪克铜金矿遇袭后的清剿行动结束，七名袭击者被击毙。袭击已造成至少8人死亡，包括一名澳大利亚人和两名南非人。持有该项目50%权益的加拿大巴里克矿业已暂停全部作业；俾路支解放阵线宣称负责。",
+        "observation": "海外矿业投资与承包企业应重估人员安保、停工保障及保险责任，并核对复工前置条件。",
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl"
+      }
+    ],
+    "scan": [
+      {
+        "title": "希腊遭网攻后税务网站停机",
+        "summary": "据BBC报道，希腊政府系统遭网络攻击后，税务网站周六停机近三小时进行升级。",
+        "detail": "希腊数字治理部前一天称政府核心系统遭攻击，正调查范围并阻止黑客进一步进入。该门户管理大量敏感数据并连接多项公共服务，目前没有迹象显示个人资料外泄。",
+        "quick": "在当地报税或经营者宜保存申报记录，并核对服务恢复通知。",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko"
+      },
+      {
+        "title": "英情报首长警告AI与网攻风险",
+        "summary": "据美联社报道，英国军情六处负责人在多哈警告，AI可能被用于开发危险武器和攻击关键基础设施。",
+        "detail": "梅特雷韦利周六呼吁开发者开放实验室与技术供测试，并让人类参与关键决策。她称各国需协作，英国将利用G20主席国身份推动“AI向善”国际协议。",
+        "quick": "企业引入AI时，宜同步安排权限、测试和人工复核。",
+        "source": "美联社",
+        "url": "https://ca.finance.yahoo.com/news/british-spy-chief-warns-ai-112453749.html"
+      },
+      {
+        "title": "西班牙社会党成立临时领导层",
+        "summary": "据西班牙广播电视台报道，社会党一致批准由阿门戈尔领导的临时管理委员会。",
+        "detail": "党内周六批准临时领导机构，在桑切斯辞去党魁后接管党务。各方暂缓决定选举新党魁的特别党代会日期，争议在于安排于明年5月地方选举之前还是之后。",
+        "quick": "在西班牙经营者可跟进政党交接及后续政策主张。",
+        "source": "西班牙广播电视台",
+        "url": "https://www.rtve.es/catalunya/noticies/20261205/primer-pas-del-nou-psoe-lera-post-sanchez/17346134.shtml"
+      },
+      {
+        "title": "美军执行1961年来首次死刑",
+        "summary": "据美联社报道，胡德堡枪击案凶手哈桑周六被枪决，是美军1961年以来首次执行死刑。",
+        "detail": "哈桑因2009年在胡德堡杀害13人，于2013年获判死刑。军方称他于美国中部时间13时17分被宣布死亡。最高法院驳回最后一次延缓申请后，军方执行判决；原定直播安排已被取消。",
+        "quick": "军法死刑执行的程序与公开程度仍值得关注。",
+        "source": "美联社",
+        "url": "https://www.wkms.org/npr-news/2026-12-05/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people"
+      },
+      {
+        "title": "冈比亚总统选举进入计票阶段",
+        "summary": "据非洲通讯社报道，冈比亚总统选举多数投票站已关闭并开始计票，部分站点延时。",
+        "detail": "多数站点于周六17时结束投票；部分选民因新旧选民证及名册问题未能及时投票，获安排延长。选举委员会称相关缺名情况涉及重复登记，观察人员称整体投票大致平静。",
+        "quick": "关注选委会正式公布的结果及争议处理程序。",
+        "source": "非洲通讯社",
+        "url": "https://apanews.net/polls-close-in-the-gambia-voting-extended-at-some-stations/"
+      },
+      {
+        "title": "澳洲多地高温推升山火风险",
+        "summary": "据澳大利亚广播公司报道，澳洲多地周日料逾40℃，南澳与维州部分地区发布火险警告。",
+        "detail": "气象局预计炎热、干燥与强风叠加，南澳大部及维州马利、威默拉地区火险升高；冷空气预计稍后由南澳进入维州。消防部门提醒农业作业者评估引火风险，居民启动防火安排。",
+        "quick": "当地家庭和商户宜核对火险、道路与户外作业提示。",
+        "source": "澳大利亚广播公司",
+        "url": "https://www.abc.net.au/news/2026-12-06/hot-weather-to-continue-across-parts-of-australia/107465444"
+      }
+    ],
+    "view": {
+      "title": "把安全升级纳入经营预算",
+      "body": "加密迁移时间提前，希腊政府系统遭网攻后税务网站停机，提醒企业把数字安全视为持续经营的一部分。先盘点支付、客户资料与云服务的依赖，再与供应商确认升级路线、测试安排和责任边界。预算既要覆盖迁移，也要留下停机时继续服务的余量。",
+      "indicator": "观察指标｜供应商加密迁移时间、关键系统测试、业务连续性安排。"
+    },
+    "caption": "图｜比特币周六一度跌15%｜Impact One 编辑部"
+  }
+}
