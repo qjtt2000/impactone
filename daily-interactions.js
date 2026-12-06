@@ -3,7 +3,7 @@
   'use strict';
 
   if (location.hostname === 'www.impactone.news' &&
-      /^\/daily\/\d{4}-\d{2}-\d{2}(?:-ny|\.A)?\.html$/.test(location.pathname) &&
+      /^\/daily\/\d{4}-\d{2}-\d{2}(?:-ny(?:-special)?|\.A)?\.html$/.test(location.pathname) &&
       !document.querySelector('script[data-impactone-analytics]')) {
     window.va = window.va || function () {
       (window.vaq = window.vaq || []).push(arguments);
