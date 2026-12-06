@@ -316,24 +316,20 @@
 <canvas data-share-decoration width="1774" height="887" class="io-share-decoration" aria-hidden="true" style="background-image:url(&quot;../images/daily/impactone.20260928.png&quot;);background-size:100% 100%;background-repeat:no-repeat;background-position:center"></canvas>
 </div>
 </header>
-<section id="daily-audio" aria-labelledby="daily-audio-title" style="max-width:420px;margin:1rem auto;text-align:center">
-  <h2 id="daily-audio-title" style="font-size:1rem;margin:0 0 .5rem;color:#001b40">听每日必读</h2>
-  <button type="button" id="daily-audio-toggle" aria-pressed="false">听新闻</button>
-  <audio id="daily-audio-track" controls preload="metadata" aria-labelledby="daily-audio-title" style="width:100%">
-    <source src="audio/2026-12-06-ny.mp3" type="audio/mpeg">
-  </audio>
-  <a href="audio/2026-12-06-ny.mp3" style="font-size:.85rem">打开 MP3</a>
-</section>
-<script src="../daily-audio.js?v=20261124-1" defer></script>
-
-<div class="daily-edition-tools">
+<div class="daily-edition-tools" id="daily-audio">
+  <button type="button" id="daily-audio-toggle" aria-pressed="false">
+    <span aria-hidden="true"></span> 听新闻
+  </button>
   <div class="font-tool" aria-label="字号设置">
     字号
     <button data-font="small">小</button>
     <button class="active" data-font="medium">中</button>
     <button data-font="large">大</button>
   </div>
+  <audio id="daily-audio-track" data-resume-version="20261206-ny-v1" preload="metadata" src="audio/2026-12-06-ny.mp3" hidden></audio>
 </div>
+<p id="daily-audio-status" role="status" hidden style="text-align:center;margin:0 0 8px">暂时无法播放，请再点一次重试。</p>
+<script src="../daily-audio.js?v=20261126-opening-v2" defer></script>
 
 
 
