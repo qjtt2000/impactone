@@ -1,0 +1,177 @@
+{
+  "issue_date": "2026-12-10",
+  "issue": "056",
+  "edition": "ny",
+  "window": {
+    "start": "2026-12-09T06:00:00-05:00",
+    "end": "2026-12-10T06:00:00-05:00"
+  },
+  "status": "TEXT_FINAL_LOCK__AUDIO_DEPLOY_PENDING",
+  "claude": {
+    "url": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+    "initial_submission": "message125",
+    "initial_review": "message126; HOLD 8 changes; 2026-12-10 09:41:14 EST",
+    "revised_submission": "message127 full edition resubmitted; 8 changes plus FAA schedule/scope precision",
+    "final_review": "message128; 第056期纽约版复审：TEXT FINAL LOCK; 2026-12-10 10:08:46 EST",
+    "scope": "Full reader text. Original City Reporter blocked; review via syndication, mayor transcript, search evidence. CBS aircraft via RSS and FAA. Images independently inspected by production editor, not included in Claude text lock."
+  },
+  "sources": {
+    "amNewYork": 2,
+    "Gothamist": 2,
+    "城市报道": 2,
+    "Patch": 1,
+    "美国有线电视新闻网": 1,
+    "CBS纽约": 1,
+    "路透社": 1
+  },
+  "stories": {
+    "date": "2026-12-10",
+    "issue": "056",
+    "edition": "ny",
+    "focus": [
+      {
+        "title": "马姆达尼会晤亚裔社区领袖",
+        "body": "马姆达尼9日在市政厅与30多个亚裔社区组织闭门会面，承诺每季度举行会谈，讨论打击仇恨暴力、改善地铁安全及加强社区合作。他同日称，已告知特朗普纽约目前不需要联邦国民警卫队协助；梁杰才亲属的人道签证已获批准。他表示：“每季度会谈只是开始。”",
+        "observation": "华人居民与商户可通过社区组织反映通勤和治安诉求，跟进季度会谈是否形成具体措施。",
+        "source": "amNewYork",
+        "url": "https://www.amny.com/news/mamdani-trump-nyc-doesnt-federal-troops-subways/",
+        "time": "2026-12-09 Wednesday afternoon; article Dec9"
+      },
+      {
+        "title": "纽约拟投1.62亿增安置床位",
+        "body": "马姆达尼9日公布“A Place Inside”计划，投入规模拟到2029财年达到1.62亿美元，并在三年内增加1600个单人或双人房安置床位，令此类容量扩大逾六成。其中850个拟今冬提供，250个安排在2027年、500个在2028年；计划还包括医疗服务及街头外展。",
+        "observation": "周边居民和商户应关注床位实际开放、服务人员配置及转介成效，不能把计划数量当成已落地供给。",
+        "source": "amNewYork",
+        "url": "https://www.amny.com/politics/mamdani-street-homelessness-plan-encampment/",
+        "time": "2026-12-09 19:57 EST"
+      },
+      {
+        "title": "纽约拟强制披露房源修图",
+        "body": "纽约市府9日提出规则，拟要求房东、经纪和物业经理披露房源照片、视频是否经AI或数字工具修改，并以链接或二维码提供原图。规则仍在征求意见，听证定于明年1月8日举行，尚无生效日期；拟议罚款首次525美元、第三次3500美元。",
+        "observation": "租客可保留房源原图、现场核对采光和空间；房东与经纪宜先检查修图披露流程，跟进最终规则。",
+        "source": "Gothamist",
+        "url": "https://tollbit.gothamist.com/news/mamdani-proposes-nyc-crackdown-on-ai-doctored-apartment-listing-photos",
+        "time": "2026-12-09 13:59 EST"
+      },
+      {
+        "title": "华埠命案被告遭一级谋杀起诉",
+        "body": "曼哈顿检方9日宣布，25岁的亚历山大·弗洛伦蒂诺因华埠62岁居民Jin Yu遇害案，被大陪审团以一级谋杀等罪名起诉，继续被羁押且不得保释。案件涉及11月20日凯瑟琳街一栋公寓楼内的袭击。被告尚未定罪，案件仍待法院审理。",
+        "observation": "附近居民和楼宇管理者可检查门禁及访客管理，案件责任与量刑应以法院后续裁决为准。",
+        "source": "Gothamist",
+        "url": "https://tollbit.gothamist.com/news/charges-against-chinatown-killing-suspect-upgraded-to-first-degree-murder",
+        "time": "2026-12-09 16:46 EST"
+      }
+    ],
+    "scan": [
+      {
+        "title": "公交工会主席谈判期间被停职",
+        "lead": "据《城市报道》报道，纽约运输工会第100分会主席9日被执行委员会停职。",
+        "detail": "约翰·基亚雷洛被指在与MTA进行合同谈判时违反工会章程；国际工会负责人指其秘密谈判。执行委员会将暂管日常事务，等待内部纪律审理。该分会代表近4万名地铁与公交雇员。",
+        "comment": "工会成员宜跟进谈判代表安排及合同进度。",
+        "source": "城市报道",
+        "url": "https://thenybeat.com/transit-union-chief-benched-amid-claims-he-secretly-bargained-with-mta/",
+        "time": "original Dec9 16:33 EST; readable syndication Dec10"
+      },
+      {
+        "title": "1400余公交候车亭拟装屏",
+        "lead": "据Patch报道，纽约市长马姆达尼9日宣布，将为1400多个公交候车亭安装实时到站显示屏。",
+        "detail": "市府计划到2030年将有显示屏的站点由约700个增至3600个。新屏幕可显示随后五班公交的路线、目的地及到站信息，并设语音播报按钮。",
+        "comment": "等车可结合电子屏与实时查询，仍须留意临时改道。",
+        "source": "Patch",
+        "url": "https://patch.com/new-york/new-york-city/real-time-bus-arrival-displays-coming-more-1-400-nyc-bus-shelters",
+        "time": "2026-12-09 11:36 EST"
+      },
+      {
+        "title": "市府加强桑兹街住房监管",
+        "lead": "据《城市报道》报道，马姆达尼9日称已加强对布鲁克林桑兹街90号住房项目的监管。",
+        "detail": "该楼近500户，2022年启用，调查记录四年内51人死亡。市长称，上任以来市府一直与业主Breaking Ground及服务机构CUCS沟通，通过定向执法和清理住房维修违规改善状况；报道刊出后已立即加强监管。",
+        "comment": "评估支持性住房成效，还要看服务配置与实际居住安全。",
+        "source": "城市报道",
+        "url": "https://news.scripting.com/?item=5297962",
+        "time": "2026-12-09 17:08 EST original publisher feed"
+      },
+      {
+        "title": "华人美甲店主遇袭定为仇恨案",
+        "lead": "据美国有线电视新闻网报道，马姆达尼9日称，纽约警方已将下东城华人美甲店主遇袭案定性为仇恨犯罪。",
+        "detail": "43岁店主Qin Liang于5日在麦迪逊街店内遭殴打，另一名47岁女子面部也被打；店主称袭击者辱骂反华言论。24岁女子特雷泽·詹宁斯已被捕，此前被控伤害及刑事毁坏。",
+        "comment": "遇仇恨言行或袭击，宜立即报警并保留监控与证人信息。",
+        "source": "美国有线电视新闻网",
+        "url": "https://www.cnn.com/2026/12/09/us/new-york-salon-attack-hate-crime",
+        "time": "2026-12-09 20:01 EST; new NYPD classification"
+      },
+      {
+        "title": "战机爆胎堵纽瓦克机场跑道",
+        "lead": "据CBS纽约报道，一架战机9日在纽瓦克机场爆胎，堵塞跑道。",
+        "detail": "美国联邦航空局通告列示的管制时段为9日美东18:14至19:30，范围为华盛顿管制中心辖区飞往纽瓦克的航班，原因为跑道上有无法移动的飞机。",
+        "comment": "赴机场前核对航班实时状态，勿只看原定起飞时间。",
+        "source": "CBS纽约",
+        "url": "https://www.youtube.com/watch?v=Ey7MSH1vAjk",
+        "time": "2026-12-09; CBS feed23:15EST; FAA18:14–19:30EST advisory"
+      },
+      {
+        "title": "戴安娜黑裙纽约拍卖约720万",
+        "lead": "据路透社报道，戴安娜王妃著名黑裙9日在纽约拍卖，含佣金成交价接近720万美元。",
+        "detail": "苏富比拍卖落槌价为580万美元，另加佣金后接近720万美元；买家为一家未具名机构。",
+        "comment": "收藏交易比较报价时，应把佣金等附加费用一并核算。",
+        "source": "路透社",
+        "url": "https://www.aol.com/articles/princess-dianas-revenge-dress-sells-171230000.html",
+        "time": "2026-12-09 12:31 EST"
+      }
+    ],
+    "view": {
+      "title": "从承诺看落实",
+      "body": "社区会谈、安置床位、房源照片披露与公交显示屏，分别对应安全、居住和通勤需求。对纽约家庭与商户，判断变化应看具体进度：会谈有没有后续，床位是否开放，规则何时生效，屏幕是否装到常用站点。",
+      "indicator": "观察指标：季度会谈安排、今冬床位开放数、房源规则听证、候车亭安装进度。"
+    }
+  },
+  "images": {
+    "method": "Built-in image_gen; editorial illustrations, not scene photographs; caption Impact One 编辑部",
+    "left": "images/daily/2026-12-10-ny-focus1-left.jpg",
+    "right": "images/daily/2026-12-10-ny-focus1-right.jpg",
+    "web_size": [
+      900,
+      600
+    ],
+    "pair": {
+      "columns": "1fr 1fr",
+      "gap_px": 6,
+      "aspect_ratio": "3/2"
+    },
+    "share": "images/daily/share-2026-12-10-ny.jpg",
+    "share_size": [
+      600,
+      600
+    ],
+    "prompts": [
+      "Use case: illustration-story. Asset type: Impact One New York news focus illustration, single landscape image 3:2. Create an arresting, sophisticated editorial collage about New York mayor Zohran Mamdani meeting Asian community organizations about safety after a subway killing. Recognizable illustrated portrait of Mamdani in a dark suit, large in the left-central foreground, calm serious expression, clearly an editorial illustration with refined ink edges and layered paper, not a documentary photograph of an actual meeting. NYC City Hall and a brightly illuminated subway entrance in the background. Restrained navy, warm cream and vibrant cyan lighting, bright and crisp rather than gloomy. Only four large Chinese characters '社区安全' in upper right, no other words, numbers or logos. Readable at small WeChat thumbnail size. Avoid any invented quotation, victim likeness, protest signs, guns, flags, sensational violence, blood, sirens or crime-scene tape. No frame, no watermark. Balance strong human subject with clean city context, all important content within central 80% to permit square thumbnail crop.",
+      "Use case: illustration-story. Asset type: companion right-hand image for Impact One New York news focus, single landscape 3:2 composition. Sophisticated, inviting editorial illustration of ordinary Asian American New Yorkers commuting through a New York subway station in winter: an adult woman with a work tote and an older adult man with a coat, natural dignified expressions, standing a safe distance from platform edge, a stopped silver subway train behind them with open doors. Wide eye-level composition, recognizable tiled New York station details, contemporary ink and layered paper collage style with realistic proportions. Bright natural-looking warm white station lighting and strong navy and cyan accents. The subject is everyday commuter safety and the community's request for reliable protection; do not stage a real event. No mayor portrait, no uniforms, no badges, no weapons, no violence, no crime scene, no fearmongering. No letters, words, logos, QR codes, watermarks or frame. Clean vivid visual hierarchy, photographic detail blended with subtle visible editorial illustration textures. All faces whole, human hands anatomically correct."
+    ],
+    "inspected": true
+  },
+  "advertising": {
+    "state": "Follow Dec9 published NY template; no advertising section",
+    "note": "Legacy docs specify an expired Dec6 livestream poster. Dec6+ published templates have removed it after event. Do not reintroduce expired advertising or alter historical editions."
+  },
+  "checks": {
+    "four_focus": true,
+    "six_scan": true,
+    "source_quotas": true,
+    "field_lengths": true,
+    "reader_source_links": false,
+    "first_img": "focus1-left",
+    "audio_player_count": 1,
+    "previous_issue": "2026-12-09-ny.html",
+    "share_descriptions": "all four focus headlines",
+    "browser_wechat": false
+  },
+  "audio": {
+    "state": "pending",
+    "request": "2026-12-10\\nny\\n"
+  },
+  "deployment": {
+    "state": "pending"
+  },
+  "social": {
+    "state": "not part of New York website publication; global social must be handled separately"
+  }
+}
