@@ -6,7 +6,7 @@
     "start": "2026-12-09T06:00:00-05:00",
     "end": "2026-12-10T06:00:00-05:00"
   },
-  "status": "TEXT_FINAL_LOCK__AUDIO_DEPLOY_PENDING",
+  "status": "PUBLISHED",
   "claude": {
     "url": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
     "initial_submission": "message125",
@@ -162,16 +162,63 @@
     "audio_player_count": 1,
     "previous_issue": "2026-12-09-ny.html",
     "share_descriptions": "all four focus headlines",
-    "browser_wechat": false
+    "browser_wechat": false,
+    "live_chrome_page": true,
+    "focus_pair_rendered_equal": true,
+    "source_black_no_hyperlink": true,
+    "scan_expand_live": true,
+    "reader_text_matches_claude_locked_version": true,
+    "mobile_wechat": "not physically tested"
   },
   "audio": {
-    "state": "pending",
-    "request": "2026-12-10\\nny\\n"
+    "state": "success",
+    "workflow_run": 48577059109,
+    "job_id": 149260309847,
+    "all_steps": "success",
+    "audio_head": "7d7634a0f0accce2b3306dd3f4c40e9e29a2227a",
+    "file": {
+      "name": "2026-12-10-ny.mp3",
+      "path": "daily/audio/2026-12-10-ny.mp3",
+      "sha": "feeb092e1014765507a05743d5d7c8fc11cc9958",
+      "size": 2271260,
+      "url": "https://api.github.com/repos/qjtt2000/impactone/contents/daily/audio/2026-12-10-ny.mp3?ref=main",
+      "html_url": "https://github.com/qjtt2000/impactone/blob/main/daily/audio/2026-12-10-ny.mp3",
+      "git_url": "https://api.github.com/repos/qjtt2000/impactone/git/blobs/feeb092e1014765507a05743d5d7c8fc11cc9958",
+      "download_url": "https://raw.githubusercontent.com/qjtt2000/impactone/main/daily/audio/2026-12-10-ny.mp3",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/qjtt2000/impactone/contents/daily/audio/2026-12-10-ny.mp3?ref=main",
+        "git": "https://api.github.com/repos/qjtt2000/impactone/git/blobs/feeb092e1014765507a05743d5d7c8fc11cc9958",
+        "html": "https://github.com/qjtt2000/impactone/blob/main/daily/audio/2026-12-10-ny.mp3"
+      }
+    },
+    "browser_test": {
+      "browser": "Chrome Windows",
+      "player": "听新闻 → 暂停收听 → 继续收听",
+      "media_session_title": "影响力·纽约·每日必读｜2026-12-10",
+      "time_slider_values_observed": [
+        16,
+        32,
+        46
+      ],
+      "progress_advanced": true,
+      "paused_after_test": true
+    },
+    "wechat_phone_test": "not performed"
   },
   "deployment": {
-    "state": "pending"
+    "state": "success",
+    "audio_commit": "7d7634a0f0accce2b3306dd3f4c40e9e29a2227a",
+    "production_status": [
+      {
+        "state": "success",
+        "url": "https://vercel.com/impactone/impactone/5rQWHtBY5bbhoJNtyAaAyztUkjea"
+      }
+    ]
   },
   "social": {
     "state": "not part of New York website publication; global social must be handled separately"
-  }
+  },
+  "published_url": "https://www.impactone.news/daily/2026-12-10-ny.html",
+  "website_commit": "35e00fe33993e426ba4a0c2b02c8fd94b11ca895"
 }
