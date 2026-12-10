@@ -7,7 +7,7 @@
     "start": "2026-12-09T06:00:00-05:00",
     "end": "2026-12-10T06:00:00-05:00"
   },
-  "status": "TEXT FINAL LOCK; preparing production deployment and audio",
+  "status": "Published globally; audio generated and format-validated; physical client playback unverified",
   "review": {
     "url": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
     "submitted_complete_initial": true,
@@ -20,7 +20,8 @@
     "final_detail": "攻击者可能借此远程执行恶意代码。微软已于8日发布安全更新；英国国家网络安全中心敦促机构立即安装，必要时隔离受影响系统，并排查是否已遭入侵。",
     "replacement_applied": true,
     "user_relayed_final_review": true,
-    "images_not_in_text_review": true
+    "images_not_in_text_review": true,
+    "final_review_message": 130
   },
   "structure": {
     "focus": 4,
@@ -148,20 +149,34 @@
     "historical_issues_changed": false
   },
   "audio": {
-    "request": "2026-12-10\\nglobal\\n",
+    "request": "2026-12-10\nglobal\n",
     "workflow": ".github/workflows/daily-audio.yml",
-    "status": "pending",
+    "status": "success",
     "reader_text_start": "今日焦点",
     "opening_note": false,
-    "one_button": true
+    "one_button": true,
+    "run_id": 48554083617,
+    "run_url": "https://github.com/qjtt2000/impactone/actions/runs/48554083617",
+    "html_version": "897419ca6693",
+    "commit": "20e56a1707698e5ed1c7c306d47169fc11ea907f",
+    "mp3": {
+      "size": 2349164,
+      "sha": "ead7ac32f98904b1351bfdb51b330ce6afce5551"
+    }
   },
   "deployment": {
-    "status": "pending"
+    "publish_commit": "f77f0db27637f8de453231086aa29a1c6ebd1ac9",
+    "audio_commit": "20e56a1707698e5ed1c7c306d47169fc11ea907f",
+    "initial_production_status": "success",
+    "audio_production_status": "success",
+    "url": "https://www.impactone.news/daily/2026-12-10.html"
   },
   "client_testing": {
-    "desktop": "pending",
-    "mobile": "pending",
-    "wechat": "not tested on physical WeChat"
+    "repository_html": "4 focus, 6 scan, final S6 detail, one versioned audio player verified",
+    "desktop": "Native browser input window minimized during page check; no actual playback claim",
+    "mobile": "not physically tested",
+    "wechat": "not physically tested",
+    "public_web_fetch": "web tool returned inaccessible; Vercel production deployment independently verified via GitHub commit status"
   },
   "social": {
     "x": "pending after both-edition workflow",
