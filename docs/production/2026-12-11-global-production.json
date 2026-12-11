@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-11",
+  "edition": "global",
+  "issue": 57,
+  "status": "TEXT FINAL LOCK; awaiting production deployment/audio/client verification",
+  "window": {
+    "start": "2026-12-10T06:00:00-05:00",
+    "end": "2026-12-11T06:00:00-05:00"
+  },
+  "structure": {
+    "focus": 5,
+    "scan": 6,
+    "view": 1,
+    "exception": "User expressly requested Liang Jiecai case latest developments as focus 2 and five focus stories."
+  },
+  "review": {
+    "session": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+    "finalLock": "2026-12-11T07:34:00-05:00",
+    "scope": "text",
+    "fullRevisedDraftResubmitted": true,
+    "APLimitation": "Claude could not open F1 AP original; ChatGPT independently read AP Dec11 original through web search indexed full text. AFP original separately read by both.",
+    "sourceCorrection": "Corrected Yahoo original misattributed by reviewer to NBC; removed unsupported sentence."
+  },
+  "sources": [
+    {
+      "title": "特朗普称将延长中美贸易休战",
+      "source": "法新社、美联社",
+      "url": "https://apnews.com/article/94e8982d64faf43f20c6ef1e95e9efc1",
+      "urls": [
+        "https://apnews.com/article/94e8982d64faf43f20c6ef1e95e9efc1",
+        "https://www.afp.com/en/trump-says-will-extend-china-trade-truce"
+      ],
+      "time": "2026-12-11T03:30:41-05:00"
+    },
+    {
+      "title": "梁杰财案两少年出庭仍被羁押",
+      "source": "美国广播公司",
+      "url": "https://abcnews.com/US/attorney-teen-suspect-brooklyn-chefs-death-blames-victim/story?id=138822352",
+      "time": "2026-12-10T16:42:00-05:00"
+    },
+    {
+      "title": "美国11月物价环比降0.1%",
+      "source": "路透社",
+      "url": "https://www.investing.com/news/economy-news/soft-inflation-report-does-little-to-reduce-inflation-concerns-5079646",
+      "time": "2026-12-10T09:11:00-05:00"
+    },
+    {
+      "title": "艾森科特出任以色列总理",
+      "source": "雅虎新闻",
+      "url": "https://www.aol.com/articles/gadi-eisenkot-sworn-israeli-prime-201539000.html",
+      "time": "2026-12-10T15:15:39-05:00"
+    },
+    {
+      "title": "美股重挫道指跌破五万点",
+      "source": "美联社",
+      "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-thursday-22575175.php",
+      "time": "2026-12-10 US market close 16:00 EST"
+    },
+    {
+      "title": "法国拟投千亿欧元建六核电机组",
+      "source": "卫报",
+      "url": "https://www.aol.co.uk/articles/france-spend-100bn-nuclear-power-185941000.html",
+      "time": "2026-12-10T13:59:41-05:00"
+    },
+    {
+      "title": "加拿大披露海外情报能力",
+      "source": "加拿大通讯社",
+      "url": "https://toronto.citynews.ca/2026/12/10/canada-foreign-spy-service-mark-carney/",
+      "time": "2026-12-10T10:31:00-05:00"
+    },
+    {
+      "title": "英国10月经济零增长",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3722577/uk-economy-stagnates.aspx?type=alleco",
+      "time": "2026-12-11T02:59:00-05:00"
+    },
+    {
+      "title": "Ciena季营收增33%",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3722204/ciena-corp-reports-rise-in-q4-income.aspx",
+      "time": "2026-12-10T07:25:00-05:00"
+    },
+    {
+      "title": "好市多季营收757.7亿美元",
+      "source": "路透社",
+      "url": "https://www.streetinsider.com/Reuters/Costco%2Bbeats%2Bquarterly%2Bestimates%2Bon%2Bresilient%2Bdemand/27463052.html",
+      "time": "2026-12-10T16:24:00-05:00"
+    },
+    {
+      "title": "厄尔尼诺破纪录概率降至25%",
+      "source": "美国天气频道",
+      "url": "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa",
+      "time": "2026-12-10T10:00:00-05:00"
+    }
+  ],
+  "images": {
+    "method": "built-in imagegen; conceptual editorial illustrations, not event photographs",
+    "left": {
+      "path": "images/daily/2026-12-11-global-focus1-left.jpg",
+      "sha": "321d4d11613efa0b116e337b46c89d65940d02f1",
+      "width": 900,
+      "height": 600,
+      "prompt": "Use case: stylized-concept. Asset: premium financial newspaper editorial illustration LEFT panel, landscape 3:2 1536x1024. Theme: Trump says US-China trade truce will be extended, awaiting bilateral confirmation, not an agreement signing. Striking close portrait of Donald Trump occupying left half and center, serious decisive expression, subtle gold trade-route arcs and dramatically lit stacked shipping containers behind him. Sophisticated dark navy and warm luminous gold palette, bright clear face, highly compelling at small thumbnail size, polished detailed photographic editorial collage with visibly conceptual composition. No Xi portrait, no handshake, no signing, no flags, no White House, no charts, no percentages or dates, absolutely NO words or letters or numbers. Keep essential head and container shapes inside central 80% to make square share crop safe. Not a documentary scene or real event photograph. No border or watermark."
+    },
+    "right": {
+      "path": "images/daily/2026-12-11-global-focus1-right.jpg",
+      "sha": "2ea5e67a925b078c0875dd88342b9d3df71daceb",
+      "width": 900,
+      "height": 600,
+      "prompt": "Use case stylized-concept. RIGHT panel of premium financial newspaper illustration pair. Landscape 3:2 1536x1024. Theme US-China cross-border trade awaiting extension of truce. Stunning grand modern international container port in bright warm daylight: huge blue cranes, richly colored red and navy shipping containers, one large container ship with detailed bow, luminous ocean blue trade routes forming subtle arcs across a faint globe silhouette. Scale of major world economies, strong captivating visual, photographic detail but conceptual editorial composition. Palette rich navy blues, restrained luminous amber highlights, complementing a Trump portrait left companion. No people or politician portraits, no flags, no signing agreement, no text or letters or numerals anywhere, no maps with disputed boundaries, no infographic charts or arrows, no border or watermark. Clean attractive high visibility at small size."
+    },
+    "share": {
+      "path": "images/daily/share-2026-12-11.jpg",
+      "sha": "633abe900f522bbe92bf18e177f59bc109c3a658",
+      "width": 600,
+      "height": 600,
+      "method": "left image only; aspect-preserving letterbox"
+    },
+    "caption": "图｜中美贸易休战待延长｜Impact One 编辑部",
+    "visualSelfCheck": true,
+    "spacingPx": 6
+  },
+  "advertising": {
+    "manifestRead": true,
+    "baseline": "current main Dec10 issue has no advertisement section",
+    "result": "Preserved current post-event no-ad layout. Did not reintroduce December6 event promotion from stale open-ended registry. Historical issues and assets unchanged.",
+    "script": "prepare-daily-advertising.py requires one issue-ad block and would reject current template; no silent insertion of expired ad."
+  },
+  "preflight": {
+    "fieldCounts": {
+      "focus": [
+        {
+          "title": "特朗普称将延长中美贸易休战",
+          "titleLength": 13,
+          "bodyLength": 129,
+          "observationLength": 39
+        },
+        {
+          "title": "梁杰财案两少年出庭仍被羁押",
+          "titleLength": 13,
+          "bodyLength": 122,
+          "observationLength": 46
+        },
+        {
+          "title": "美国11月物价环比降0.1%",
+          "titleLength": 14,
+          "bodyLength": 122,
+          "observationLength": 45
+        },
+        {
+          "title": "艾森科特出任以色列总理",
+          "titleLength": 11,
+          "bodyLength": 95,
+          "observationLength": 39
+        },
+        {
+          "title": "美股重挫道指跌破五万点",
+          "titleLength": 11,
+          "bodyLength": 123,
+          "observationLength": 41
+        }
+      ],
+      "scan": [
+        {
+          "title": "法国拟投千亿欧元建六核电机组",
+          "titleLength": 14,
+          "leadLength": 44,
+          "detailLength": 89,
+          "quickLength": 19
+        },
+        {
+          "title": "加拿大披露海外情报能力",
+          "titleLength": 11,
+          "leadLength": 44,
+          "detailLength": 80,
+          "quickLength": 20
+        },
+        {
+          "title": "英国10月经济零增长",
+          "titleLength": 10,
+          "leadLength": 49,
+          "detailLength": 69,
+          "quickLength": 19
+        },
+        {
+          "title": "Ciena季营收增33%",
+          "titleLength": 12,
+          "leadLength": 50,
+          "detailLength": 65,
+          "quickLength": 21
+        },
+        {
+          "title": "好市多季营收757.7亿美元",
+          "titleLength": 14,
+          "leadLength": 44,
+          "detailLength": 79,
+          "quickLength": 22
+        },
+        {
+          "title": "厄尔尼诺破纪录概率降至25%",
+          "titleLength": 14,
+          "leadLength": 44,
+          "detailLength": 85,
+          "quickLength": 19
+        }
+      ],
+      "viewLength": 156
+    },
+    "firstImgIsFocusLeft": true,
+    "metadataDescriptionsMatch": true,
+    "descriptionFocusCount": 5,
+    "previous": "2026-12-10.html",
+    "openingMessage": false,
+    "python": "Only Windows Store aliases found, no working py runtime; equivalent bounded JavaScript transformations and System.Drawing image resizing used; scripts reviewed."
+  },
+  "audio": {
+    "requested": "global",
+    "status": "pending"
+  },
+  "deployment": {
+    "status": "pending"
+  },
+  "clientVerification": {
+    "desktop": "pending",
+    "mobile": "pending",
+    "wechat": "not independently tested"
+  },
+  "social": {
+    "X": "not posted in this global-first step",
+    "Facebook": "not posted in this global-first step"
+  }
+}
