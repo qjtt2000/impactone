@@ -56,20 +56,78 @@
     "preparation": "No Python runtime locally; equivalent HTML/share transformations performed in memory, verified generated source. No claim that Python scripts were executed."
   },
   "audio": {
+    "status": "success",
     "request_path": "daily/audio-request.txt",
     "scope": "ny",
-    "status": "requested"
+    "run": 48802905805,
+    "job": 150045447448,
+    "commit": "16ff6012e731ec931ae0e0260bffac50e5273a36",
+    "blob": "cdfaf59e319899d6c800d8a6cdd37c6e4be7f587",
+    "size": 2291276,
+    "duration_seconds": 381.84,
+    "src": "audio/2026-12-11-ny.mp3?v=49e8678f0e84",
+    "all_workflow_steps_passed": true,
+    "client_playback": {
+      "tested": true,
+      "current_time_progress": [
+        0.22254,
+        9.760666
+      ],
+      "ready_state": 4,
+      "error": null,
+      "paused_after_test": true
+    }
   },
   "deployment": {
-    "status": "submitted"
+    "status": "success",
+    "publication_commit": "08cb86d8ea6f2a65cce3cb57bc98086b99f1ad2e",
+    "audio_commit": "16ff6012e731ec931ae0e0260bffac50e5273a36",
+    "production_vercel": "https://vercel.com/impactone/impactone/BidgxWANuBG6TaM5nkNHtkSxyfRA",
+    "audio_vercel": "https://vercel.com/impactone/impactone/5FDMXYaun2Uzi9f8VZoojDXSvyxr"
   },
   "client_checks": {
-    "status": "pending",
+    "status": "desktop_dom_pass",
+    "date_issue": "2026年12月11日 星期五｜第057期",
+    "focus_count": 4,
+    "scan_count": 6,
+    "first_img_left": true,
+    "images_loaded": true,
+    "left_box": [
+      325,
+      216.6796875
+    ],
+    "right_box": [
+      325.01953125,
+      216.6796875
+    ],
+    "descriptions_match": true,
+    "source_links": 0,
+    "audio_elements": 1,
+    "scan_expand": "passed: first item shows supplemental details",
+    "previous_link": "2026-12-10-ny.html",
+    "latest_directory": "2026.12.11 -> daily/2026-12-11-ny.html",
+    "desktop_document_width": 1381,
+    "desktop_viewport_width": 1400,
+    "mobile": "Viewport override attempted twice but DOM remained1400px; no claim of mobile viewport verification. Override reset. CSS retains equal 1fr columns and 3:2 images from prior template.",
+    "screenshot": "CDP capture timed out; no screenshot verification claimed",
     "wechat_real_device": "not_tested"
   },
   "social": {
-    "scope": "Global edition only after both website/audio checks",
-    "x": "not_checked_this_turn",
-    "facebook": "not_checked_this_turn"
-  }
+    "scope": "Global edition shared after both websites/audio verified",
+    "published_at_utc": "2026-12-11 14:35:01 UTC",
+    "X": {
+      "status": "published",
+      "account": "@IMPACTONENEWS",
+      "url": "https://x.com/IMPACTONENEWS/status/2131397070103699935",
+      "verification": "Opened permanent URL after publishing; profile count increased12 to13, new article text and direct article link verified."
+    },
+    "Facebook": {
+      "status": "published",
+      "account": "Marie Taylor",
+      "profile_id": "61591628082781",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02pA4yqXq9xCbAhGgnkpcFnTii1CggEzHWPEozfo3GEeiXZZV2XtGCQFLBRmE9gBa1l&id=61591628082781",
+      "verification": "Observed 你的帖子已发布; opened permanent URL and verified all five headlines and direct article link. Public audience."
+    }
+  },
+  "completed_at_utc": "2026-12-11 14:35:01 UTC"
 }

@@ -261,8 +261,20 @@
     "index": "Verified daily.html latest link date2026.12.11 targets current full article; prior archive Dec10 retained"
   },
   "social": {
-    "X": "not posted in this global-first step",
-    "Facebook": "not posted in this global-first step"
+    "published_at_utc": "2026-12-11 14:35:01 UTC",
+    "X": {
+      "status": "published",
+      "account": "@IMPACTONENEWS",
+      "url": "https://x.com/IMPACTONENEWS/status/2131397070103699935",
+      "verification": "Opened permanent URL after publishing; profile count increased12 to13, new article text and direct article link verified."
+    },
+    "Facebook": {
+      "status": "published",
+      "account": "Marie Taylor",
+      "profile_id": "61591628082781",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02pA4yqXq9xCbAhGgnkpcFnTii1CggEzHWPEozfo3GEeiXZZV2XtGCQFLBRmE9gBa1l&id=61591628082781",
+      "verification": "Observed 你的帖子已发布; opened permanent URL and verified all five headlines and direct article link. Public audience."
+    }
   },
   "completedAt": "2026-12-11T07:44:00-05:00"
 }
