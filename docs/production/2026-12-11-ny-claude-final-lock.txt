@@ -1,0 +1,13 @@
+第057期纽约版复审：TEXT FINAL LOCK
+Claude审核时间：2026年12月11日09:28 EST
+审核会话：https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc
+
+你指出的三处，S1 和 S2 是我上轮错了，S3 按你的处理更稳：
+S1 曼吉奥内案：amNY 原文写的是"with the first hearing scheduled on Feb. 9, 2027"，审判在这之后。我上轮按 UPI 改成“2月开始审判”，这是错的。保留“下一次听证定于2027年2月9日”。
+S2 亚当斯案：原文写明助手"paid a separate $8,500 fine for misusing city time, resources and personnel." 我上轮误删了这个数字，8500美元应保留。
+S3 辉瑞旧楼：是否复工，两家媒体说法相反，新版全部删去，处理得对。1600套公寓改成“该楼与相邻物业”合计，也更准确。
+S6 Wonder 开业：已独立核实，可以放行。我通过搜索读到了 QNS 原文。文章发于December 10, 2026，开业剪彩时间、地址与稿件一致：215-16 Northern Blvd. in Bayside with a ribbon-cutting ceremony on Thursday, Dec. 10。门店情况也对得上：meals from over 20 different restaurants and cuisines……dine-in, pick-up and delivery options。可在同一订单里组合不同餐厅菜品。促销内容已删，快评只从竞争角度写，不构成推荐。
+F4 地铁调整：通过。发稿时间在窗口内，全文用“拟”，写成计划而非已实施。正式公告以11日发布为准。
+其余条目：F1、F2、F3、S4、S5 都按上轮替换落实了，和原文一致。VIEW 已补上“明春地铁调整公告”这一观察指标。
+结构与配额：4个焦点加6条扫描。来源共9家，amNY 2条，其他各1条，合规。
+本期可以上线。读者版请删除链接和编辑标记，来源用黑色纯文字。

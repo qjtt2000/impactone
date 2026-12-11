@@ -1,0 +1,75 @@
+{
+  "edition_date": "2026-12-11",
+  "edition": "ny",
+  "issue": "057",
+  "timezone": "America/New_York",
+  "news_window": {
+    "from": "2026-12-10T06:00:00-05:00",
+    "through": "2026-12-11T06:00:00-05:00"
+  },
+  "reader_url": "https://www.impactone.news/daily/2026-12-11-ny.html",
+  "structure": {
+    "focus": 4,
+    "scan": 6,
+    "view": 1
+  },
+  "sources": {
+    "彭博社": 1,
+    "Brick Underground": 1,
+    "Hell Gate": 1,
+    "美国广播公司第7频道": 1,
+    "amNewYork": 2,
+    "商业观察家": 1,
+    "美联社": 1,
+    "Gothamist": 1,
+    "QNS": 1
+  },
+  "claude": {
+    "url": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+    "status": "TEXT FINAL LOCK",
+    "verified_at": "2026-12-11T09:28:00-05:00"
+  },
+  "images": {
+    "method": "imagegen editorial concept illustrations, not documentary photographs",
+    "left": "images/daily/2026-12-11-ny-focus1-left.jpg",
+    "right": "images/daily/2026-12-11-ny-focus1-right.jpg",
+    "share": "images/daily/share-2026-12-11-ny.jpg",
+    "pair_dimensions": [
+      900,
+      600
+    ],
+    "gap_px": 6,
+    "share_dimensions": [
+      600,
+      600
+    ],
+    "left_prompt": "Create a polished high-impact editorial concept illustration for a Chinese-language New York business newspaper about a PROPOSED last-mile delivery regulation awaiting a city council vote. Single 3:2 LANDSCAPE image. Manhattan street canyon in bright crisp daytime, foreground a clearly visible professional delivery courier in navy/teal work jacket carrying several cardboard parcels, confident attentive expression, medium shot, behind him a dark blue parcel delivery van and classic NYC City Hall rendered as an elegant subtle architectural background. Cinematic vivid photographic collage style with rich blue, warm parcel brown and city sunlight. Not a depiction of a real news event, no mayor or other identifiable real person, no rally, no police scene. No brand logos, no text, no numbers, no seal, no fake document. Strong human focal point legible as small WeChat thumbnail. Courier and parcels centered safe cropping. Premium serious news art, clean impactful composition, bright not gloomy. One panel only, no border, no watermark.",
+    "right_prompt": "Create a premium vivid editorial concept illustration for a New York newspaper on last-mile parcel delivery regulation. Single 3:2 landscape frame, one panel only. Wide bustling Manhattan logistics street in crisp clear daylight: organized parcel delivery loading bay, dark-blue delivery van, courier wheeling a cart stacked with brown cardboard boxes, NYC tall buildings and storefronts creating depth. Foreground parcels and delivery cart visually large and dynamic, workers realistic everyday diverse adults. Complementary to a companion close-up courier illustration. Bright blue and warm brown palette, sophisticated photographic editorial collage. Not a photo of an actual news incident. No politician, no false protest, no collision. No text, no logos, no watermark, no border. Strong geometry and beautiful natural daylight, visually compelling even at small mobile size.",
+    "visual_review": "Both generated originals inspected; no text/logos, one portrait courier and one street logistics composition. Same 3:2 ratio. Share is left image only, letterboxed."
+  },
+  "advertising": {
+    "status": "No advertising block in Dec9/10 current templates; preserved current layout. Registry's last active poster promotes expired Dec6 event, not reintroduced. All historical assets and HTML preserved.",
+    "docs_read": [
+      "docs/daily-advertising.md",
+      "docs/daily-advertising-versions.json"
+    ],
+    "preparation": "No Python runtime locally; equivalent HTML/share transformations performed in memory, verified generated source. No claim that Python scripts were executed."
+  },
+  "audio": {
+    "request_path": "daily/audio-request.txt",
+    "scope": "ny",
+    "status": "requested"
+  },
+  "deployment": {
+    "status": "submitted"
+  },
+  "client_checks": {
+    "status": "pending",
+    "wechat_real_device": "not_tested"
+  },
+  "social": {
+    "scope": "Global edition only after both website/audio checks",
+    "x": "not_checked_this_turn",
+    "facebook": "not_checked_this_turn"
+  }
+}
