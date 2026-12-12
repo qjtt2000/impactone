@@ -1,0 +1,114 @@
+{
+  "editionDate": "2026-12-12",
+  "edition": "global",
+  "issue": 58,
+  "window": {
+    "from": "2026-12-11T06:00:00-05:00",
+    "to": "2026-12-12T06:00:00-05:00"
+  },
+  "textLock": {
+    "status": "TEXT FINAL LOCK",
+    "reviewer": "Claude",
+    "chat": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+    "observedAt": "2026-12-12T08:31:00-05:00",
+    "changes": "F3,F4,S2,S4,S6 replaced. Huawei removed because original disclosure time unverified. CBS new S5 independently verified. Adopted explicitly approved optional S5 headline only."
+  },
+  "structure": {
+    "focus": 4,
+    "scan": 6,
+    "view": true
+  },
+  "sources": [
+    {
+      "title": "美国公布电池进口安全调查",
+      "source": "路透社",
+      "url": "https://www.aol.com/articles/us-opens-tariff-probes-imported-222613000.html"
+    },
+    {
+      "title": "OpenAI发布新旗舰模型",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    },
+    {
+      "title": "美参院通过临时拨款法案",
+      "source": "美联社",
+      "url": "https://www.boston25news.com/news/local/senate-passes-stopgap-bill-keep-government-open-sends-trumps-desk-signature/T63Z22UW7JDFJICWSIZOWCEOFA/"
+    },
+    {
+      "title": "国际油价大跌约6%",
+      "source": "法新社",
+      "url": "https://www.afp.com/en/wall-street-stocks-stage-partial-rebound-after-ai-led-rout"
+    },
+    {
+      "title": "美国认定墨制造业做法可追责",
+      "source": "路透社",
+      "url": "https://new.streetinsider.com/Reuters/US%C2%A0calls%2BMexico%27s%2Bmanufacturing%2Bpractices%2Bunreasonable%2Band%2Bactionable%2Bunder%2Btrade%2Bact/27468564.html"
+    },
+    {
+      "title": "马里兰因网攻宣布紧急状态",
+      "source": "美联社",
+      "url": "https://mynews13.com/fl/orlando/ap-top-news/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+    },
+    {
+      "title": "纳指反弹1.1%道指仍跌",
+      "source": "法新社",
+      "url": "https://www.afp.com/en/wall-street-stocks-stage-partial-rebound-after-ai-led-rout"
+    },
+    {
+      "title": "Iconiq募资56.6亿美元",
+      "source": "彭博社",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund"
+    },
+    {
+      "title": "商务部官员称英伟达调查放缓",
+      "source": "CBS新闻",
+      "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/"
+    },
+    {
+      "title": "纳斯达克公布百强指数换股",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3722782/nasdaq-revamps-nasdaq-100-index-adds-anthropic-gm-hilton-kimberly-clark-medline.aspx?type=corp"
+    }
+  ],
+  "images": {
+    "generation": "Built-in image_gen; conceptual editorial illustrations, not event photographs.",
+    "left": "images/daily/2026-12-12-global-focus1-left.jpg",
+    "right": "images/daily/2026-12-12-global-focus1-right.jpg",
+    "share": "images/daily/share-2026-12-12.jpg",
+    "pairDimensions": [
+      900,
+      600
+    ],
+    "shareDimensions": [
+      600,
+      600
+    ],
+    "gap": 6,
+    "shareLeftOnly": true,
+    "prompts": "Left: battery cells/modules, US flag and magnifier; Right: battery storage, EV battery pack and international container port. Bright daylight, blue/silver/gold, no text, no people.",
+    "originalFiles": [
+      "C:\\Users\\10304\\.codex\\generated_images\\01a1d88a-f4fb-74d3-8d4b-d9fe716b3b04\\exec-5bde8bc6-d12b-4e3a-a3fd-61931cfb46d7.png",
+      "C:\\Users\\10304\\.codex\\generated_images\\01a1d88a-f4fb-74d3-8d4b-d9fe716b3b04\\exec-9f13e8a5-d824-49ca-be77-139fbf97cd73.png"
+    ]
+  },
+  "advertising": {
+    "action": "Inherited current international template with no active advertisement. Expired December 6 event poster not reintroduced. December 12 UCA poster commit inspected: it modifies only 2026-12-11-ny-special.html; preserved without propagating to global daily.",
+    "scripts": "Equivalent deterministic in-memory HTML transforms used; no claim that Python prepare scripts ran."
+  },
+  "audio": {
+    "status": "requested",
+    "workflow": "Generate Daily MP3",
+    "request": "daily/audio-request.txt date/global LF"
+  },
+  "deployment": {
+    "status": "pending"
+  },
+  "browserValidation": {
+    "status": "pending",
+    "wechatClient": "not tested"
+  },
+  "social": {
+    "status": "pending",
+    "reason": "Current user scope global first. Standing social workflow after both editions validation."
+  }
+}

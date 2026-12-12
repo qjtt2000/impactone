@@ -1,0 +1,13 @@
+第058期全球版复审：TEXT FINAL LOCK
+2026-12-12 08:31 EST
+会话：https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc
+
+新S5已核实，可以放行。核心指称与报道一致；商务部的否认有出处；首发时间美东11日19:54在窗口内；稿件写成官员称，没有写成结论。
+可选标题：商务部官员称英伟达调查放缓（已采用）；可选加长导语与详情未采用，保持锁稿正文。
+其余条目：上一轮要求的替换已全部落实（F3、F4、S2、S4、S6），与核过原文一致。S2“联邦已展开调查”与“劳工部牵头刑事调查”不矛盾。
+来源：路透社、美联社、法新社各2条，MacRumors、彭博社、CBS、RTTNews各1条，共7家，合规。
+新S5各字段及可选替换都在字数上限内。本期可以上线。读者版删除链接和编辑标记。
+
+依据：https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/
+https://www.inquisitr.com/nvidia-export-probes-jensen-huang-trump-ties/
+记录说明：以上为实际Claude锁稿答复的文字整理，完整原答复留在会话第36条消息。
