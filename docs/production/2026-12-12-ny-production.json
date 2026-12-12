@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-12",
+  "edition": "ny",
+  "issue": 58,
+  "window": {
+    "timezone": "America/New_York",
+    "start": "2026-12-11T06:00:00-05:00",
+    "end": "2026-12-12T06:00:00-05:00"
+  },
+  "status": "TEXT FINAL LOCKED",
+  "claudeReviewURL": "https://claude.ai/chat/e51c280e-365a-45f1-b030-ed816af08782",
+  "claudeLockAt": "2026-12-12T09:04:00-05:00",
+  "reader": "docs/production/2026-12-12-ny-reader.txt",
+  "stories": {
+    "focus": [
+      {
+        "title": "法官驳回少女引发梁案说法",
+        "body": "布鲁克林家事法庭法官11日认定，市府律师未能有说服力地证明梁杰财案涉案15岁少女引发致命冲突，驳回市府这一主张。法官此前审阅了警探描述地铁监控的证词。少女的事实认定程序延期至少一周，是否继续羁押将于14日再决定；三名涉案少年目前均在羁押中。",
+        "obs": "法官仅驳回市府部分主张，整案仍待最终裁判；关注14日羁押决定及后续事实认定程序。",
+        "source": "ABC7纽约",
+        "url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
+      },
+      {
+        "title": "地铁明春每周拟增143班往返",
+        "body": "霍楚11日宣布，MTA将于2027年春每周增加143班地铁往返，改善A、C、G、J、M线服务，称不增加运营开支。5月起C线周末间隔由12分钟减至10分钟，J线周末缩至6至8分钟。增班依赖扩大单人驾驶列车，运输工人工会表示将提出挑战。",
+        "obs": "相关线路通勤者宜核对春季时刻表；工会对单人驾驶的挑战可能影响落实进度。",
+        "source": "amNewYork",
+        "url": "https://www.amny.com/nyc-transit/subway-increased-service-2027-transit-union-pushes-back-decrease-conductors/"
+      },
+      {
+        "title": "纽约税收预测两年多75亿美元",
+        "body": "纽约市议会11日发布预测，2027及2028财年税收分别达924亿和951亿美元，两年合计比市府11月预测高约75亿美元。议会预计2028财年可有小幅结余，但市长提出的新项目仍需另筹资金；教育支出、警员加班和劳资合同仍构成压力。市府将于明年1月更新预测。",
+        "obs": "企业与家庭宜区分税收预测和实际入库；增税是否推进，仍须跟进州议会与预算谈判。",
+        "source": "纽约邮报",
+        "url": "https://nypost.com/2026/12/11/us-news/ai-boom-wall-st-boost-nyc-tax-revenue-by-7-5b-more-than-mamdani-estimates-as-he-pleads-to-tax-the-rich/"
+      },
+      {
+        "title": "重复超速限速装置拟2028执法",
+        "body": "马姆达尼11日称，纽约针对一年内收到至少16张摄像头超速罚单车主的限速装置计划，预计2027年底开始警告、2028年早春执法。州授权及待审市议会法案规定，2027年5月26日起计入罚单门槛。市府称正建设系统并协调数据共享，州车管局否认其升级妨碍启动。",
+        "obs": "车辆经营者宜持续核对罚单及申诉记录；市议会法案、计数起点与实际执法须分别跟进。",
+        "source": "Streetsblog纽约",
+        "url": "https://nyc.streetsblog.org/2026/12/11/super-slow-stop-super-speeder-law-wont-be-enforced-until-2028-mamdani-says"
+      }
+    ],
+    "scan": [
+      {
+        "title": "金融区197套住房开放抽签",
+        "lead": "据纽约YIMBY11日报道，百老汇222号开放197套可负担住房抽签，申请截至明年1月2日。",
+        "detail": "项目位于曼哈顿金融区，家庭收入资格覆盖地区收入中位数的40%至100%。其中32套单间月租900美元，对应年收入38126至54280美元；申请仍须符合家庭人数等条件，租户另付电费。",
+        "quick": "申请家庭宜先核对收入档、人数及水电负担。",
+        "source": "纽约YIMBY",
+        "url": "https://newyorkyimby.com/2026/12/housing-lottery-launches-for-222-broadway-in-manhattans-financial-district.html"
+      },
+      {
+        "title": "Fordham路公交道改造完工",
+        "lead": "据amNewYork报道，市府11日宣布布朗克斯Fordham路错位公交专用道改造完工。",
+        "detail": "改造范围西起Sedgwick Avenue、东至Southern Boulevard，用时约五个月。专用道离开路缘，路边另设装卸空间。市府称沿线公交每日服务约13万人；改造后实际车速尚待监测。",
+        "quick": "沿线商户宜核对装卸位置，乘客关注实测车速。",
+        "source": "amNewYork",
+        "url": "https://www.amny.com/nyc-transit/fordham-road-redesign-completed-bronx-bus/"
+      },
+      {
+        "title": "皇后区小学清洁工涉持枪受审",
+        "lead": "据QNS报道，涉携上膛手枪进入牙买加PS95小学的21岁清洁工，11日被提讯并否认控罪。",
+        "detail": "涉事人员为季节性兼职清洁工，调查员10日在学生上课期间于校内查获枪支。法官11日设定1万美元现金保释或2.5万美元保释保证。被告面临多项持枪指控，尚未定罪；学校系统独立调查继续。",
+        "quick": "家长可向学校了解访客与员工安全管理安排。",
+        "source": "QNS",
+        "url": "https://qns.com/2026/12/man-loaded-gun-ps-95-jamaica-elementary-school/"
+      },
+      {
+        "title": "护理院缺工缩减可用床位",
+        "lead": "据Gothamist11日实地报道，纽约都会区护理机构缺工持续，部分床位虽有空间却无法接收住户。",
+        "detail": "史泰登岛Eger护理院去年底关闭的五楼仍闲置，院方称九个原由海地临时保护身份员工担任的护理助理岗位未补齐，已拒收部分申请者。行业协会估计都会区数十家机构缩减床位，未提供确切床位数。",
+        "quick": "养老家庭宜直接确认可入住床位、护理配置和候补时间。",
+        "source": "Gothamist",
+        "url": "https://gothamist.com/news/nyc-nursing-homes-cut-beds-amid-haitian-worker-shortages-industry-groups-say"
+      },
+      {
+        "title": "塌楼旧址拟建永久纪念广场",
+        "lead": "据《布鲁克林报》报道，两名地方议员11日下午提出，将Flatbush塌楼旧址改为永久纪念广场。",
+        "detail": "提案涉及Flatbush Avenue1321号，拟建供社区悼念的绿地。议员办公室称，州众议会议长已承诺提供资金。11月11日塌楼造成八人死亡，事故原因仍在调查；广场目前仍为提议，尚未建成。",
+        "quick": "周边居民宜跟进用地审批、资金与施工安排。",
+        "source": "布鲁克林报",
+        "url": "https://www.brooklynpaper.com/flatbush-collapse-site-memorial-plaza/"
+      },
+      {
+        "title": "市府谈判主管拟为低薪者破例",
+        "lead": "据《城市报道》11日刊出的专访，市府劳资关系主管愿为部分低薪岗位突破统一加薪模式。",
+        "detail": "Liz Vladeck称，可为急救人员、学校教学助理等考虑例外，但尚未承诺每小时30美元最低工资。DC37合同11月到期，双方尚未正式谈判。有关表态来自本周采访，实际加薪仍须劳资协商。",
+        "quick": "相关雇员宜核对合同进度，收入预算以已定条款为准。",
+        "source": "城市报道",
+        "url": "https://www.thecityreporter.nyc/2026/12/11/mamdani-labor-commissioner-liz-vladeck-collective-bargaining-uft/"
+      }
+    ],
+    "view": {
+      "title": "把变化落到实施日期",
+      "body": "梁杰财案羁押安排仍待法院裁定，地铁加班次定于明春，重复超速限速装置的罚单计数与执法时间也有区别。对纽约家庭、商户和通勤者而言，宜把新闻中的决定、计划与预测分开，记录适用对象及实施日期，再调整出行、现金流与经营安排。",
+      "indicator": "观察指标｜14日羁押裁定、地铁春季时刻表、市议会限速法案。"
+    }
+  },
+  "images": {
+    "type": "Generated editorial illustration; not documentary event photography",
+    "panels": [
+      "images/daily/2026-12-12-ny-focus1-left.jpg",
+      "images/daily/2026-12-12-ny-focus1-right.jpg"
+    ],
+    "dimensions": [
+      900,
+      600
+    ],
+    "gap": 6,
+    "share": "images/daily/share-2026-12-12-ny.jpg",
+    "shareDimensions": [
+      600,
+      600
+    ],
+    "review": "Production editor visually inspected original images"
+  },
+  "checks": {
+    "layout": "Same embedded styles as Dec11 NY template",
+    "readerSources": "Plain text, no source links",
+    "focus": 4,
+    "scan": 6,
+    "sources": 9,
+    "maxPerSource": 2,
+    "sourceWindowReviewed": true,
+    "allCharacterLimitsPass": true,
+    "historyUntouched": true
+  },
+  "audio": {
+    "status": "requested via workflow",
+    "request": "2026-12-12\\nny\\n"
+  }
+}
