@@ -1,13 +1,18 @@
-第058期全球版复审：TEXT FINAL LOCK
-2026-12-12 08:31 EST
-会话：https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc
+第058期全球版五焦点稿：TEXT FINAL LOCK
+2026-12-12 08:38 EST
+Claude审核会话：https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc
 
-新S5已核实，可以放行。核心指称与报道一致；商务部的否认有出处；首发时间美东11日19:54在窗口内；稿件写成官员称，没有写成结论。
-可选标题：商务部官员称英伟达调查放缓（已采用）；可选加长导语与详情未采用，保持锁稿正文。
-其余条目：上一轮要求的替换已全部落实（F3、F4、S2、S4、S6），与核过原文一致。S2“联邦已展开调查”与“劳工部牵头刑事调查”不矛盾。
-来源：路透社、美联社、法新社各2条，MacRumors、彭博社、CBS、RTTNews各1条，共7家，合规。
-新S5各字段及可选替换都在字数上限内。本期可以上线。读者版删除链接和编辑标记。
+F2按选项B整条替换，其余全文和已锁版本完全一致。
+标题（13字）：全美逾80城计划悼念梁杰财
+正文（108字）：美国华人联合会将12日定为“全美梁杰财纪念日”，全美80多个城市计划当天举行集会、悼念等活动，主题为“为杰财讨公道，人人享有安全与尊严”。42岁的厨师梁杰财感恩节前夕下班回家途中在布鲁克林遭严重殴打，12月4日身亡。
+观察（44字）：各地活动时间地点以主办方当天公告为准；夜班通勤者与雇主可借此检视下班路线和交通安全安排。
+来源：The National News Desk
+后台链接：https://thenationaldesk.com/news/nation-world/national-jacky-liang-day-rallies-planned-across-us-to-honor-man-fatally-attacked-in-nyc-murder-killed-dead-death-homicide-investigation-chinese-immigrant-teenagers-teenage-suspects-new-york-city-subway-train-pplatform-true-crime-trump
 
-依据：https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/
-https://www.inquisitr.com/nvidia-export-probes-jensen-huang-trump-ties/
-记录说明：以上为实际Claude锁稿答复的文字整理，完整原答复留在会话第36条消息。
+核实：原文写逾80个美国城市计划举行活动；感恩节前夕遭严重殴打、12月4日身亡；主办方及主题一致。署名JESSICA A. BOTELHO | The National News Desk，转载台时间换算美东11日18:56，在窗口内。未混用UCA百城登记、海外声援或42秒默哀。
+事实限制：原页打不开，Claude核读搜索结果原文段落和多家转载台署名、时间，只写这些段落能确认内容。
+
+五焦点六扫描，版式不变。共8家来源：路透社、美联社、法新社各2；MacRumors、The National News Desk、彭博社、CBS、RTTNews各1。没有超配额，没有官方来源出现在读者版。
+本期可以上线。删除全部链接和编辑标记。
+
+记录说明：实际终审答复的文字整理，原答复保留在会话第40条消息。

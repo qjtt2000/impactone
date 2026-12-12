@@ -10,19 +10,25 @@
     "status": "TEXT FINAL LOCK",
     "reviewer": "Claude",
     "chat": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
-    "observedAt": "2026-12-12T08:31:00-05:00",
-    "changes": "F3,F4,S2,S4,S6 replaced. Huawei removed because original disclosure time unverified. CBS new S5 independently verified. Adopted explicitly approved optional S5 headline only."
+    "observedAt": "2026-12-12T08:38:00-05:00",
+    "changes": "Final five-focus edition locked after replacing UCA announcement-based 100 registered cities with The National News Desk verified >80 planned cities; all other text unchanged from prior lock."
   },
   "structure": {
-    "focus": 4,
+    "focus": 5,
     "scan": 6,
-    "view": true
+    "view": true,
+    "reason": "Retained concurrent authorized focus-two addition for Liang and same five-focus design as previous edition."
   },
   "sources": [
     {
       "title": "美国公布电池进口安全调查",
       "source": "路透社",
       "url": "https://www.aol.com/articles/us-opens-tariff-probes-imported-222613000.html"
+    },
+    {
+      "title": "全美逾80城计划悼念梁杰财",
+      "source": "The National News Desk",
+      "url": "https://thenationaldesk.com/news/nation-world/national-jacky-liang-day-rallies-planned-across-us-to-honor-man-fatally-attacked-in-nyc-murder-killed-dead-death-homicide-investigation-chinese-immigrant-teenagers-teenage-suspects-new-york-city-subway-train-pplatform-true-crime-trump"
     },
     {
       "title": "OpenAI发布新旗舰模型",
@@ -96,19 +102,74 @@
     "scripts": "Equivalent deterministic in-memory HTML transforms used; no claim that Python prepare scripts ran."
   },
   "audio": {
-    "status": "requested",
-    "workflow": "Generate Daily MP3",
-    "request": "daily/audio-request.txt date/global LF"
+    "status": "regeneration requested after final F2 media-source substitution",
+    "priorRuns": [
+      {
+        "id": 48980292824,
+        "status": "generated MP3 but publish safely rejected due concurrent HTML update"
+      },
+      {
+        "id": 48980460576,
+        "status": "success; prior 100-city wording superseded"
+      }
+    ]
   },
   "deployment": {
-    "status": "pending"
+    "status": "success",
+    "commit": "158004b3517c20f6ffbd38712af9d367d672f89b",
+    "productionUrl": "https://vercel.com/impactone/impactone/FTdWmrScNhDPuQtGuyTUrSiQS2np"
   },
   "browserValidation": {
-    "status": "pending",
-    "wechatClient": "not tested"
+    "status": "Final five-focus recheck pending",
+    "dateAndIssue": "2026-12-12/058",
+    "focus": 5,
+    "scan": 6,
+    "desktopPair": {
+      "left": [
+        325.01300048828125,
+        216.66665649414065
+      ],
+      "right": [
+        325.01300048828125,
+        216.66665649414065
+      ]
+    },
+    "responsive": {
+      "requestedViewport": [
+        390,
+        844
+      ],
+      "actualCSSViewport": {
+        "inner": 487,
+        "client": 468,
+        "scroll": 468
+      },
+      "pair": {
+        "left": [
+          184.1796875,
+          122.78645324707033
+        ],
+        "right": [
+          184.1796875,
+          122.78645324707033
+        ]
+      },
+      "horizontalOverflow": false,
+      "visualScreenshot": "Browser CDP screenshot timed out; no screenshot-based visual assertion."
+    },
+    "sourceLinks": 0,
+    "firstImage": "2026-12-12-global-focus1-left.jpg",
+    "shareDescriptions": "Five current focus headlines; final webpage recheck pending",
+    "detailToggle": "first scan expanded with correct detail visible",
+    "latestDirectory": "12/12 points directly to full current article; archives retain 12/11 and older",
+    "wechatClient": "Not tested; website metadata verified only."
   },
   "social": {
     "status": "pending",
     "reason": "Current user scope global first. Standing social workflow after both editions validation."
+  },
+  "layout": {
+    "styleBlocksMatchYesterday": true,
+    "newLayout": false
   }
 }
