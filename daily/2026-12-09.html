@@ -267,6 +267,20 @@
     </div>
 
   </header>
+<div class="daily-edition-tools" id="daily-audio">
+  <button type="button" id="daily-audio-toggle" aria-pressed="false">
+    <span aria-hidden="true"></span> 听新闻
+  </button>
+  <div class="font-tool" aria-label="字号设置">
+    字号
+    <button data-font="small">小</button>
+    <button class="active" data-font="medium">中</button>
+    <button data-font="large">大</button>
+  </div>
+  <audio id="daily-audio-track" data-resume-version="20261209-global-v1" preload="metadata" src="audio/2026-12-09.mp3" hidden></audio>
+</div>
+<p id="daily-audio-status" role="status" hidden style="text-align:center;margin:0 0 8px">暂时无法播放，请再点一次重试。</p>
+<script src="../daily-audio.js?v=20261126-opening-v2" defer></script>
 
 
 
