@@ -102,7 +102,7 @@
     "scripts": "Equivalent deterministic in-memory HTML transforms used; no claim that Python prepare scripts ran."
   },
   "audio": {
-    "status": "regeneration requested after final F2 media-source substitution",
+    "status": "success",
     "priorRuns": [
       {
         "id": 48980292824,
@@ -111,16 +111,35 @@
       {
         "id": 48980460576,
         "status": "success; prior 100-city wording superseded"
+      },
+      {
+        "id": 48980964319,
+        "status": "Generated and validated final MP3; publish safely rejected because concurrent change replaced focus banner only.",
+        "artifactId": 16618924989
       }
-    ]
+    ],
+    "latestTrigger": "09158636547508f55c6b2e37eacdd089b30227d9",
+    "runId": 48981274881,
+    "jobId": 150654483167,
+    "commit": "f5d46fe565d684c8e804a6aec9a4effd30f2083d",
+    "src": "audio/2026-12-12.mp3?v=0cbe2690f04d",
+    "durationSeconds": 399.72,
+    "browserPlayback": {
+      "start": 0.211372,
+      "end": 10.19509,
+      "pausedAfterTest": true,
+      "readyState": 4,
+      "error": null
+    }
   },
   "deployment": {
     "status": "success",
-    "commit": "158004b3517c20f6ffbd38712af9d367d672f89b",
-    "productionUrl": "https://vercel.com/impactone/impactone/FTdWmrScNhDPuQtGuyTUrSiQS2np"
+    "commit": "f5d46fe565d684c8e804a6aec9a4effd30f2083d",
+    "productionUrl": "https://vercel.com/impactone/impactone/Eo2CuJzZ8qwZuDJTVVBntVBv7Sow",
+    "articleUrl": "https://www.impactone.news/daily/2026-12-12.html"
   },
   "browserValidation": {
-    "status": "Final five-focus recheck pending",
+    "status": "passed DOM/layout and actual audio playback",
     "dateAndIssue": "2026-12-12/058",
     "focus": 5,
     "scan": 6,
@@ -159,10 +178,24 @@
     },
     "sourceLinks": 0,
     "firstImage": "2026-12-12-global-focus1-left.jpg",
-    "shareDescriptions": "Five current focus headlines; final webpage recheck pending",
+    "shareDescriptions": "Five current reviewed focus headlines, all three tags identical; first image and og:image use left battery illustration.",
     "detailToggle": "first scan expanded with correct detail visible",
     "latestDirectory": "12/12 points directly to full current article; archives retain 12/11 and older",
-    "wechatClient": "Not tested; website metadata verified only."
+    "wechatClient": "Not tested; website metadata verified only.",
+    "finalTitle": "2026年12月12日 星期六｜第058期",
+    "latestBody": "Final F2 >80 planned cities verified live",
+    "mobileFinalPair": {
+      "left": [
+        184.1796875,
+        122.78645324707033
+      ],
+      "right": [
+        184.1796875,
+        122.78645324707033
+      ]
+    },
+    "viewportReset": "reset() called; browser still reported CSS innerWidth 487, so no final desktop resize assertion.",
+    "clientLimit": "WeChat/WeCom actual card refresh not tested. Screenshot CDP capture timed out, visual screenshot not claimed."
   },
   "social": {
     "status": "pending",
@@ -170,6 +203,94 @@
   },
   "layout": {
     "styleBlocksMatchYesterday": true,
-    "newLayout": false
+    "newLayout": false,
+    "concurrentBannerUpdate": {
+      "commit": "15c44c1d7f6a32761e649dcb0603f6e798936bcb",
+      "asset": "images/daily/impactone-middle-focus-five.webp",
+      "narrationTextUnchanged": true,
+      "preserved": true
+    }
+  },
+  "wordCounts": {
+    "focus": [
+      {
+        "title": "美国公布电池进口安全调查",
+        "titleCount": 12,
+        "body": 116,
+        "observation": 39
+      },
+      {
+        "title": "全美逾80城计划悼念梁杰财",
+        "titleCount": 13,
+        "body": 108,
+        "observation": 44
+      },
+      {
+        "title": "OpenAI发布新旗舰模型",
+        "titleCount": 13,
+        "body": 125,
+        "observation": 36
+      },
+      {
+        "title": "美参院通过临时拨款法案",
+        "titleCount": 11,
+        "body": 94,
+        "observation": 32
+      },
+      {
+        "title": "国际油价大跌约6%",
+        "titleCount": 9,
+        "body": 106,
+        "observation": 41
+      }
+    ],
+    "scan": [
+      {
+        "title": "美国认定墨制造业做法可追责",
+        "titleCount": 13,
+        "lead": 43,
+        "detail": 69,
+        "quick": 23
+      },
+      {
+        "title": "马里兰因网攻宣布紧急状态",
+        "titleCount": 12,
+        "lead": 39,
+        "detail": 71,
+        "quick": 24
+      },
+      {
+        "title": "纳指反弹1.1%道指仍跌",
+        "titleCount": 12,
+        "lead": 46,
+        "detail": 77,
+        "quick": 25
+      },
+      {
+        "title": "Iconiq募资56.6亿美元",
+        "titleCount": 15,
+        "lead": 46,
+        "detail": 72,
+        "quick": 25
+      },
+      {
+        "title": "商务部官员称英伟达调查放缓",
+        "titleCount": 13,
+        "lead": 34,
+        "detail": 26,
+        "quick": 24
+      },
+      {
+        "title": "纳斯达克公布百强指数换股",
+        "titleCount": 12,
+        "lead": 45,
+        "detail": 106,
+        "quick": 23
+      }
+    ],
+    "view": {
+      "title": 8,
+      "bodyAndIndicator": 119
+    }
   }
 }
