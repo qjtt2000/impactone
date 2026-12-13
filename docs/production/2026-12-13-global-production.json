@@ -1,0 +1,144 @@
+{
+  "editionDate": "2026-12-13",
+  "edition": "global",
+  "issue": 59,
+  "window": {
+    "from": "2026-12-12T06:00:00-05:00",
+    "to": "2026-12-13T06:00:00-05:00"
+  },
+  "textLock": {
+    "chat": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+    "status": "TEXT FINAL LOCK",
+    "reviewer": "Claude",
+    "observedAt": "2026-12-13T07:22:00-05:00",
+    "changes": "Replaced Schumer with SBS heatwave, updated Serbia with Euronews, used 达成 in S2. AP signature goal and Euronews evacuation count checked via indexed source passages."
+  },
+  "structure": {
+    "focus": 4,
+    "scan": 6,
+    "view": true
+  },
+  "sources": [
+    {
+      "url": "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58",
+      "source": "美联社",
+      "title": "白宫公布中美元首晚宴安排",
+      "lengths": [
+        12,
+        104,
+        30,
+        3
+      ]
+    },
+    {
+      "url": "https://apnews.com/article/0c29d2d0c4c480d482257a476b321ade",
+      "source": "美联社",
+      "title": "加拿大与印度结束自贸谈判",
+      "lengths": [
+        12,
+        90,
+        31,
+        3
+      ]
+    },
+    {
+      "url": "https://ca.marketscreener.com/news/latest/US-Mexico-trade-deal-at-G20-unlikely-as-Washington-steps-up-tariff-pressure-13834746/",
+      "source": "路透社",
+      "title": "美方预计峰会难敲定美墨协议",
+      "lengths": [
+        13,
+        100,
+        37,
+        3
+      ]
+    },
+    {
+      "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/",
+      "source": "时代周刊",
+      "title": "特朗普签署美国临时拨款法案",
+      "lengths": [
+        13,
+        97,
+        37,
+        4
+      ]
+    },
+    {
+      "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+      "source": "哥伦比亚广播公司",
+      "title": "梁杰财家属抵美多地举行集会",
+      "lengths": [
+        13,
+        38,
+        55,
+        17,
+        8
+      ]
+    },
+    {
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/13/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports",
+      "source": "路透社",
+      "title": "特朗普促乌方达成和平协议",
+      "lengths": [
+        12,
+        42,
+        53,
+        20,
+        3
+      ]
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+      "source": "欧洲新闻台",
+      "title": "塞尔维亚爆炸后全国哀悼三天",
+      "lengths": [
+        13,
+        48,
+        53,
+        18,
+        5
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "source": "英国卫报",
+      "title": "澳洲超市网络攻击后出现缺货",
+      "lengths": [
+        13,
+        41,
+        46,
+        18,
+        4
+      ]
+    },
+    {
+      "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+      "source": "哥伦比亚广播公司",
+      "title": "阿莫代伊谈用人工智能做决策",
+      "lengths": [
+        13,
+        42,
+        70,
+        17,
+        8
+      ]
+    },
+    {
+      "url": "https://www.sbs.com.au/language/spanish/es/podcast-episode/programa-sbs-spanish-ola-de-calor-en-australia-temperaturas-de-hasta-45-grados/d4xnvosai",
+      "source": "澳大利亚特别广播服务公司",
+      "title": "澳大利亚多州维持高温警报",
+      "lengths": [
+        12,
+        40,
+        42,
+        18,
+        12
+      ]
+    }
+  ],
+  "images": "ImageGen editorial illustrations, left and right 900x600; left share 600x600. F2/F3 generated thumbnails, F4 previous Senate thumbnail.",
+  "advertising": "Follow Dec 12, omit expired Dec 6 event.",
+  "audio": "global requested",
+  "social": "out of scope",
+  "wechat": "metadata only"
+}
