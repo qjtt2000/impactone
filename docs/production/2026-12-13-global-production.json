@@ -138,7 +138,25 @@
   ],
   "images": "ImageGen editorial illustrations, left and right 900x600; left share 600x600. F2/F3 generated thumbnails, F4 previous Senate thumbnail.",
   "advertising": "Follow Dec 12, omit expired Dec 6 event.",
-  "audio": "global requested",
+  "audio": {
+    "workflow": 49109052607,
+    "result": "success",
+    "version": "11b9c2573aa5",
+    "durationSeconds": 326.304,
+    "chromePlaybackSeconds": 4.409209,
+    "pauseVerified": true
+  },
   "social": "out of scope",
-  "wechat": "metadata only"
+  "wechat": "metadata only",
+  "publication": {
+    "commit": "781c76854512e5cfea2ee627a3e8d674dd821bb2",
+    "audioCommit": "850a1a6efde9cc2a08eaaf99352d74515a95181f",
+    "vercel": "success",
+    "latestDirectory": true,
+    "previous": "2026-12-12",
+    "scanExpanded": true,
+    "pairDesktop": "325x217 each",
+    "pairNarrow": "184x123 each (487 CSS viewport)",
+    "phoneApp": "not tested"
+  }
 }
