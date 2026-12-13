@@ -58,5 +58,19 @@
     ]
   ],
   "photos": "December 12 NY rally: voices-1212-00 Adam Gray/Getty via CBS, voices-1212-04 范航瑜/世界日报. Left original for sharing. No expired Dec 6 poster.",
-  "audio": "ny requested"
+  "audio": {
+    "workflow": 49110594548,
+    "status": "success",
+    "seconds": 340.608,
+    "verifiedPlayback": 4.496,
+    "pause": true
+  },
+  "live": {
+    "commit": "2154ebad8faa1b0956468ebe1963d1619e814ea9",
+    "directory": true,
+    "desktopPair": "325x217 each",
+    "scan": true,
+    "previous": true,
+    "wechat": "client not tested"
+  }
 }
