@@ -137,10 +137,10 @@
         const shareImage = idx === 0
           ? doc.querySelector('meta[property="og:image"]')?.getAttribute('content')
           : null;
-        const source = leftImage?.getAttribute('src') || shareImage ||
+        const source = story.getAttribute('data-home-image') || leftImage?.getAttribute('src') || shareImage ||
           storyImages[0]?.getAttribute('src');
         const relatedPhoto = homeBriefPhotos.find(photo => photo.title.test(title));
-        const fallback = 'images/brand/impactone-navy-logo.png';
+
 
         const figure = document.createElement('figure');
         figure.className = 'brief-media';
@@ -156,8 +156,8 @@
         image.decoding = 'async';
 
         const usePhoto = photo => {
-          image.src = photo?.url || fallback;
-          image.classList.toggle('brief-image-fallback', !photo);
+          if (photo) image.src = photo.url;
+          else figure.remove();
         };
 
         let issueImage;
@@ -178,8 +178,10 @@
         });
         anchor.append(image);
         figure.append(anchor);
-        usePhoto(issueImage || relatedPhoto);
-        article.querySelector('div').prepend(figure);
+        if (issueImage || relatedPhoto) {
+          article.querySelector('div').prepend(figure);
+          usePhoto(issueImage || relatedPhoto);
+        }
         target.appendChild(article);
       });
 
