@@ -1,0 +1,53 @@
+{
+  "edition": "global",
+  "issue": 60,
+  "editionDate": "2026-12-14",
+  "window": "Dec 13 06 to Dec 14 06 ET",
+  "review": "https://claude.ai/chat/eb26de19-125b-4d4f-91b1-4964290cb2fc",
+  "lock": "TEXT FINAL LOCK",
+  "sources": [
+    [
+      "英国石油将出售北海业务",
+      "https://finance.yahoo.com/energy/articles/bp-agrees-3-6bn-deal-034608891.html"
+    ],
+    [
+      "美方称越南拟免美工业品关税",
+      "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
+    ],
+    [
+      "美议员拟向鲁比奥索备忘录",
+      "https://www.cbsnews.com/news/jim-himes-marco-rubio-subpoena-jensen-huang-memo/"
+    ],
+    [
+      "澳超市网攻后少卖1.8亿澳元",
+      "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+    ],
+    [
+      "亚洲股市周一早盘反弹",
+      "https://live.euronext.com/en/financial-news/asia-stocks-bounce-eyes-central-banks-and-nvidia"
+    ],
+    [
+      "沙特防长促美缓和对伊关系",
+      "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    ],
+    [
+      "市场预期英国央行再加息",
+      "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row"
+    ],
+    [
+      "国际油价从四个月低位反弹",
+      "https://au.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-4831677"
+    ],
+    [
+      "厄总统谈瓜亚基尔港缉毒",
+      "https://www.cbsnews.com/news/ecuador-drug-trade-us-pipeline-noboa-trump-administration-60-minutes/"
+    ],
+    [
+      "悉尼纪念邦迪袭击一周年",
+      "https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-tributes-torah/107496470"
+    ]
+  ],
+  "images": "ImageGen editorial BP and offshore platform, share left 600 square",
+  "audio": "global requested",
+  "ad": "No expired event ad"
+}
