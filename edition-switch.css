@@ -1,1 +1,31 @@
 .io-editions{width:100%;max-width:1280px;margin:0 auto;font-family:system-ui,sans-serif;line-height:1.3}.io-edition-tabs,.io-language-tabs{display:flex;align-items:stretch;position:static;margin:0;padding:0;overflow-x:auto}.io-edition-tabs{background:#001b40}.io-edition-tabs a,.io-language-tabs a{box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-height:44px;text-decoration:none;white-space:nowrap}.io-edition-tabs a{flex:1 0 auto;padding:6px 12px;color:white;border-inline-end:1px solid #ffffff35;font:700 clamp(16px,2vw,22px)/1.3 Georgia,serif}.io-edition-tabs a[aria-current],.io-edition-tabs a:hover{background:#c8a84b;color:#001b40}.io-language-tabs{align-items:center;gap:4px;background:white;padding:0 2%;border-bottom:1px solid #ddd}.io-language-tabs a{color:#25344b;padding:0 9px;font-weight:650}.io-language-tabs a[aria-current]{color:#836820}.io-language-tabs small{margin-left:auto;font-size:11px;color:#646464}.io-editions a:focus-visible{outline:2px solid #987320;outline-offset:-3px}@media(max-width:360px){.io-language-tabs{flex-wrap:wrap}.io-language-tabs small{margin:0 6px}.io-edition-tabs a{padding-inline:8px}}
+.io-world-mast {
+  position:relative;
+  container-type:inline-size;
+  aspect-ratio:1170/904;
+  overflow:hidden;
+  color:white;
+  text-align:left;
+  background:#001b40 url('/images/daily/world-dawn.webp') right -18% bottom / 79% auto no-repeat;
+}
+.io-world-mast::before {content:"";position:absolute;left:8.2%;top:13%;bottom:24%;width:.65%;background:#9e1117}
+.io-world-mast > div {position:absolute;left:9%;line-height:1.15}
+.io-world-mast .world-name {top:16%;font:300 4.25cqw/1.2 Arial,sans-serif;letter-spacing:.22em}
+.io-world-mast .world-title {top:25%;font:italic 800 7.8cqw/1.25 "Songti SC","Noto Serif CJK SC",serif}
+.io-world-mast .world-line {top:44%;color:#c8a84b;font:bold 3.15cqw/1.4 sans-serif}
+.io-world-mast .world-date {top:65%;font:bold 2.6cqw/1.4 Georgia,"Songti SC",serif}
+.io-world-mast + .io-editions .io-edition-tabs a {flex:1 0 25%;padding:4px 0;box-sizing:border-box;background:linear-gradient(#172c71,#001333);font-size:clamp(14px,3vw,23px)}
+.io-world-mast + .io-editions .io-edition-tabs a[aria-current]{background:#c8a84b;color:white}
+.io-world-mast + .io-editions .io-language-tabs {flex-wrap:nowrap;gap:0;padding:0 3%;font:700 clamp(13px,3.5vw,20px) Georgia,serif}
+.io-world-mast + .io-editions .io-language-tabs a {padding:0 6px}
+.io-world-mast + .io-editions .io-language-tabs a+a::before {content:"";height:1em;border-left:1px solid #c8a84b;margin-right:12px}
+.io-language-tabs .font-tool {display:flex!important;align-items:center;white-space:nowrap;margin:0 0 0 auto!important;padding:0!important;gap:0!important;color:#666;font:400 14px system-ui}
+.io-language-tabs .font-tool button {margin:0!important;padding:0!important;min-width:23px!important;min-height:40px;border:0;background:none;color:#555}
+.io-language-tabs .font-tool button.active {color:#a48327}
+.io-world-tools {display:flex;align-items:center;justify-content:space-between;padding:0 3%;background:white;font-size:14px}
+.io-world-tools a {color:#001b40;text-decoration:none}
+.io-world-tools #daily-audio {margin:0!important;padding:0!important;width:auto!important}
+@media(max-width:355px){.io-world-mast + .io-editions .io-language-tabs a{padding:0 3px}.io-world-mast + .io-editions .io-language-tabs a+a::before{margin-right:6px}}
+
+.io-world-mast ~ section:first-of-type .fixed-section-banner-0917 {height:auto;aspect-ratio:1170/270;overflow:hidden;display:flex!important;align-items:center;background:#001b40}
+.io-world-mast ~ section:first-of-type .fixed-section-banner-0917.notranslate {display:block!important;aspect-ratio:auto}

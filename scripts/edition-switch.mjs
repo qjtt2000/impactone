@@ -5,6 +5,7 @@ const editions = [
   { key: 'global', label: '全球', pattern: /^\d{4}-\d{2}-\d{2}\.html$/ },
   { key: 'ny', label: '纽约', pattern: /^\d{4}-\d{2}-\d{2}-ny\.html$/ },
   { key: 'boston', label: '波士顿', pattern: /^\d{4}-\d{2}-\d{2}-boston\.html$/, landing: '/daily-boston.html' },
+  { key: 'dc', label: '华盛顿特区', pattern: /^\d{4}-\d{2}-\d{2}-dc\.html$/, landing: '/daily-dc.html' },
   { key: 'voices', label: '亚裔之声', pattern: /^\d{4}-\d{2}-\d{2}-ny-special\.html$/ }
 ];
 for (const edition of editions) {
@@ -59,27 +60,44 @@ function languageNavigation() {
   }
 }
 
-function controls(path, current) {
+function controls(path, current, world, fontTool) {
   const source = 'https://www.impactone.news/' + (path === 'index.html' ? '' : path);
-  const tabs = editions.filter(e => e.href).map(e =>
+  const tabs = editions.filter(e => e.href && (world || current === 'dc' ? e.key !== 'voices' : e.key !== 'dc')).map(e =>
     '<a href="' + e.href + '"' + (e.key === current ? ' aria-current="page"' : '') + '>' + e.label + '</a>'
   ).join('');
   const languages = [['zh-CN','中文'],['en','English'],['es','Español']].map(([lang,label]) => {
     const url = lang === 'zh-CN' ? source : 'https://translate.google.com/translate?sl=zh-CN&amp;tl=' + lang + '&amp;u=' + encodeURIComponent(source);
     return '<a href="' + url + '" lang="' + lang + '" hreflang="' + lang + '"' + (lang === 'zh-CN' ? '' : ' title="Google 网页翻译"') + '>' + label + '</a>';
   }).join('');
-  return '<!--edition-switch--><div class="io-editions"><nav class="io-edition-tabs" aria-label="全球与地区">' + tabs + '</nav><nav class="io-language-tabs notranslate" translate="no" data-article="' + new URL(source).pathname + '" aria-label="阅读语言">' + languages + '<small>外语版 · Google 翻译</small></nav></div><script>(' + languageNavigation.toString() + ')();</script><!--/edition-switch-->';
+  return '<!--edition-switch--><div class="io-editions"><nav class="io-edition-tabs" aria-label="全球与地区">' + tabs + '</nav><nav class="io-language-tabs notranslate" translate="no" data-article="' + new URL(source).pathname + '" aria-label="阅读语言">' + languages + (world ? fontTool : '<small>外语版 · Google 翻译</small>') + '</nav></div><script>(' + languageNavigation.toString() + ')();</script><!--/edition-switch-->';
 }
 async function insert(path, current, anchor) {
-  const html = await readFile(path, 'utf8');
+  let html = await readFile(path, 'utf8');
   const marker = /<!--edition-switch-->[\s\S]*?<!--\/edition-switch-->/;
-  const menu = controls(path, current);
+  const date = html.match(/<div class="issue-date">([^<]+)<\/div>/)?.[1];
+  const world = current === 'global' && html.includes('daily-edition-tools') && date && html.includes('<header class="brand-block">');
+  let fontTool = '';
+  if (world) {
+    fontTool = html.match(/<div class="font-tool"[^>]*>[\s\S]*?<\/div>/)?.[0] || '';
+    if (fontTool) html = html.replace(fontTool, '');
+    const audio = html.match(/<div class="daily-edition-tools" id="daily-audio">[\s\S]*?<\/div>/)?.[0] || '';
+    if (audio) html = html.replace(audio, '');
+    const voices = editions.find(e => e.key === 'voices');
+    const tools = '<div class="io-world-tools">' + audio + '<a href="' + voices.href + '">亚裔之声 →</a></div>';
+    const mast = '<header class="io-world-mast"><div class="world-name" translate="no">IMPACTONE</div>' +
+      '<div class="world-title">影响力·今日必读</div><div class="world-line">筛选全球资讯，把握天下大势。</div>' +
+      '<div class="world-date">' + date + '</div></header>';
+    html = html.replace(/<header class="brand-block">[\s\S]*?<\/header>/, tools + mast);
+    anchor = /<header class="io-world-mast">[\s\S]*?<\/header>/;
+  }
+  const menu = controls(path, current, world, fontTool);
   let updated = marker.test(html) ? html.replace(marker, menu) : html.replace(anchor, '$&' + menu);
   if (!updated.includes(menu)) throw new Error('Missing edition menu anchor: ' + path);
-  if (!updated.includes('href="/edition-switch.css"')) updated = updated.replace('</head>', '<link rel="stylesheet" href="/edition-switch.css?v=lang2"></head>');
+  if (!updated.includes('href="/edition-switch.css"')) updated = updated.replace('</head>', '<link rel="stylesheet" href="/edition-switch.css?v=world3"></head>');
   await writeFile(path, updated);
 }
 await insert('index.html', '', /<main\b[^>]*>/i);
+await insert('daily-dc.html', 'dc', /<\/header>/i);
 await insert('daily-boston.html', 'boston', /<\/header>/i);
 for (const edition of editions) {
   for (const name of names.filter(n => edition.pattern.test(n))) {
