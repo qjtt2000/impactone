@@ -2,17 +2,17 @@
 .io-world-mast {
   position:relative;
   container-type:inline-size;
-  aspect-ratio:1170/904;
+  display:flow-root;
   overflow:hidden;
   color:white;
   text-align:left;
   background:#001b40 url('/images/daily/world-dawn.webp') right -18% bottom / 79% auto no-repeat;
 }
-.io-world-mast > div {position:absolute;left:9%;line-height:1.15}
-.io-world-mast .world-name {top:16%;font:300 4.25cqw/1.2 Arial,sans-serif;letter-spacing:.22em}
-.io-world-mast .world-title {top:25%;font:italic 800 7.8cqw/1.25 "Songti SC","Noto Serif CJK SC",serif}
-.io-world-mast .world-line {top:44%;color:#c8a84b;font:bold 3.15cqw/1.4 sans-serif}
-.io-world-mast .world-date {top:65%;font:bold 2.6cqw/1.4 Georgia,"Songti SC",serif}
+.io-world-mast > div {position:static;margin-inline:9% 5%;overflow-wrap:anywhere;white-space:normal;text-wrap:balance}
+.io-world-mast .world-name {margin-top:12.36%;font:300 4.25cqw/1.2 Arial,sans-serif;letter-spacing:.22em}
+.io-world-mast .world-title {margin-top:1.85%;font:italic 800 7.8cqw/1.25 "Songti SC","Noto Serif CJK SC",serif}
+.io-world-mast .world-line {margin-top:4.94%;color:#c8a84b;font:bold 3.15cqw/1.4 sans-serif}
+.io-world-mast .world-date {margin-top:11.8%;margin-bottom:23.4%;font:bold 2.6cqw/1.4 Georgia,"Songti SC",serif}
 .io-world-mast + .io-editions .io-edition-tabs a {flex:1 0 25%;padding:4px 0;box-sizing:border-box;background:linear-gradient(#172c71,#001333);font-size:clamp(14px,3vw,23px)}
 .io-world-mast + .io-editions .io-edition-tabs a[aria-current]{background:#c8a84b;color:white}
 .io-world-mast + .io-editions .io-language-tabs {flex-wrap:nowrap;gap:0;padding:0 3%;font:700 clamp(13px,3.5vw,20px) Georgia,serif}
@@ -28,3 +28,5 @@
 
 .io-world-mast ~ section:first-of-type .fixed-section-banner-0917 {height:auto;aspect-ratio:1170/270;overflow:hidden;display:flex!important;align-items:center;background:#001b40}
 .io-world-mast ~ section:first-of-type .fixed-section-banner-0917.notranslate {display:block!important;aspect-ratio:auto}
+.io-world-mast:has(.world-title font) .world-title {font-size:6.6cqw;line-height:1.13}
+.io-world-mast:has(.world-title font) .world-date {margin-top:5%}
