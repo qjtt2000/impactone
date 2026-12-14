@@ -12,6 +12,28 @@ for (const edition of editions) {
   edition.href = latest ? '/daily/' + latest : edition.landing;
 }
 
+// Translation proxies rewrite ordinary links, including the link back to Chinese.
+function languageNavigation() {
+  const menu = document.currentScript.previousElementSibling.querySelector('.io-language-tabs');
+  const original = new URL(menu.dataset.article, 'https://www.impactone.news');
+  const current = new URLSearchParams(location.search).get('_x_tr_tl') || 'zh-CN';
+  for (const link of menu.querySelectorAll('a[hreflang]')) {
+    const lang = link.hreflang;
+    const destination = new URL(original);
+    if (lang !== 'zh-CN') {
+      destination.hostname = 'www-impactone-news.translate.goog';
+      destination.search = new URLSearchParams({ _x_tr_sl: 'zh-CN', _x_tr_tl: lang, _x_tr_hl: lang });
+    }
+    if (lang === current) link.setAttribute('aria-current', 'page');
+    link.href = destination.href;
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      window.location.assign(destination.href);
+    }, true);
+  }
+}
+
 function controls(path, current) {
   const source = 'https://www.impactone.news/' + (path === 'index.html' ? '' : path);
   const tabs = editions.filter(e => e.href).map(e =>
@@ -21,7 +43,7 @@ function controls(path, current) {
     const url = lang === 'zh-CN' ? source : 'https://translate.google.com/translate?sl=zh-CN&amp;tl=' + lang + '&amp;u=' + encodeURIComponent(source);
     return '<a href="' + url + '" lang="' + lang + '" hreflang="' + lang + '"' + (lang === 'zh-CN' ? '' : ' title="Google 网页翻译"') + '>' + label + '</a>';
   }).join('');
-  return '<!--edition-switch--><div class="io-editions"><nav class="io-edition-tabs" aria-label="全球与地区">' + tabs + '</nav><nav class="io-language-tabs" aria-label="阅读语言">' + languages + '<small>外语版 · Google 翻译</small></nav></div><!--/edition-switch-->';
+  return '<!--edition-switch--><div class="io-editions"><nav class="io-edition-tabs" aria-label="全球与地区">' + tabs + '</nav><nav class="io-language-tabs notranslate" translate="no" data-article="' + new URL(source).pathname + '" aria-label="阅读语言">' + languages + '<small>外语版 · Google 翻译</small></nav></div><script>(' + languageNavigation.toString() + ')();</script><!--/edition-switch-->';
 }
 async function insert(path, current, anchor) {
   const html = await readFile(path, 'utf8');
@@ -29,7 +51,7 @@ async function insert(path, current, anchor) {
   const menu = controls(path, current);
   let updated = marker.test(html) ? html.replace(marker, menu) : html.replace(anchor, '$&' + menu);
   if (!updated.includes(menu)) throw new Error('Missing edition menu anchor: ' + path);
-  if (!updated.includes('href="/edition-switch.css"')) updated = updated.replace('</head>', '<link rel="stylesheet" href="/edition-switch.css"></head>');
+  if (!updated.includes('href="/edition-switch.css"')) updated = updated.replace('</head>', '<link rel="stylesheet" href="/edition-switch.css?v=lang2"></head>');
   await writeFile(path, updated);
 }
 await insert('index.html', '', /<main\b[^>]*>/i);
