@@ -1,2 +1,3 @@
 2026-12-14
-ny
+global
+g20-insight-v3
