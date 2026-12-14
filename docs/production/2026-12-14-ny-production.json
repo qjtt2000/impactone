@@ -1,0 +1,22 @@
+{
+  "issue": 60,
+  "date": "2026-12-14",
+  "window": "Dec 13 06 to Dec 14 06 ET",
+  "review": "https://claude.ai/chat/e51c280e-365a-45f1-b030-ed816af08782",
+  "result": "TEXT FINAL LOCKED 07:32 ET after full resubmission. F1 mayor, F2 local gust, PATH temporary fix and VIEW, S5 and S6 replaced, final headline check.",
+  "sources": [
+    "https://www.nbcnewyork.com/news/local/crime-and-courts/mamdani-on-killing-of-jacky-liang-as-17-year-old-heads-to-court/6584459/",
+    "https://tollbit.gothamist.com/news/wild-wind-and-soggy-streets-could-come-for-nyc-monday",
+    "https://abc7ny.com/amp/post/path-train-lines-suspended-due-signal-problem-between-nj-nyc/20157748/",
+    "https://www.nbcnewyork.com/news/local/pope-leo-cardinals-archbishop-ronald-hicks/6584367/",
+    "https://tollbit.gothamist.com/news/what-path-nj-transit-lirr-amtrak-riders-should-know-for-monday-after-weekend-meltdowns",
+    "https://weather.com/2026/12/13/travel/news/strong-winds-delay-your-travel-east-coast-airline-hubs-monday",
+    "https://latency.abc7ny.com/post/victims-brooklyn-building-collapse-laid-rest-sunday/20158736/",
+    "https://www.amny.com/news/man-dies-on-rikers-island-12th-doc-death-in-2026/",
+    "https://www.nbcnewyork.com/news/local/nyc-council-speaker-challenges-amazons-5-delivery-warning-ahead-of-bill-vote/6584495/",
+    "https://vinnews.com/2026/12/13/orthodox-jewish-rabbi-launches-jews-for-jacky-solidarity-campaign/"
+  ],
+  "images": "ImageGen memorial and elevated train illustrations, not documentary; separate 600 square left JPEG",
+  "ad": "20261204-v2 latest manifest",
+  "audio": "ny requested; Windows Huihui fallback MP3 ff14ab5ed6c80f1d698a07f07d63a2932f93e8de"
+}
