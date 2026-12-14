@@ -21,7 +21,7 @@ function languageNavigation() {
   if (current === 'en' || current === 'es') {
     document.addEventListener('DOMContentLoaded', () => {
       for (const banner of document.querySelectorAll('.fixed-section-banner-0917')) {
-        const focus = banner.innerHTML.includes('middle-focus-');
+        const focus = banner.hasAttribute('data-focus-heading') || banner.innerHTML.includes('middle-focus-');
         if (!focus && !banner.innerHTML.includes('middle-scan-')) continue;
         const count = banner.closest('section')?.querySelectorAll(focus ? '.story' : '.scan-item').length;
         if (!count) continue;
@@ -62,7 +62,7 @@ function languageNavigation() {
 
 function controls(path, current, world, fontTool) {
   const source = 'https://www.impactone.news/' + (path === 'index.html' ? '' : path);
-  const tabs = editions.filter(e => e.href && (world || current === 'dc' ? e.key !== 'voices' : e.key !== 'dc')).map(e =>
+  const tabs = editions.filter(e => e.href && (current === 'dc' ? e.key !== 'voices' : e.key !== 'dc')).map(e =>
     '<a href="' + e.href + '"' + (e.key === current ? ' aria-current="page"' : '') + '>' + e.label + '</a>'
   ).join('');
   const languages = [['zh-CN','中文'],['en','English'],['es','Español']].map(([lang,label]) => {
@@ -82,8 +82,7 @@ async function insert(path, current, anchor) {
     if (fontTool) html = html.replace(fontTool, '');
     const audio = html.match(/<div class="daily-edition-tools" id="daily-audio">[\s\S]*?<\/div>/)?.[0] || '';
     if (audio) html = html.replace(audio, '');
-    const voices = editions.find(e => e.key === 'voices');
-    const tools = '<div class="io-world-tools">' + audio + '<a href="' + voices.href + '">亚裔之声 →</a></div>';
+    const tools = '<div class="io-world-tools">' + audio + '</div>';
     const mast = '<header class="io-world-mast"><div class="world-name" translate="no">IMPACTONE</div>' +
       '<div class="world-title">影响力·今日必读</div><div class="world-line">筛选全球资讯，把握天下大势。</div>' +
       '<div class="world-date">' + date + '</div></header>';
