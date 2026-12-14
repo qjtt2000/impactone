@@ -24,7 +24,7 @@ function languageNavigation() {
     const header = document.querySelector('header.brand-block');
     const artwork = header?.querySelector('.brand-lockup-wrap');
     if (artwork) {
-      const title = voices ? 'Asian Voices' : 'New York Daily Brief';
+      const title = voices ? 'Asian Voices' : 'Influence - Must Read Today';
       const tagline = voices ? 'Global news. A clearer view of world trends.' : 'Essential New York news and the pulse of the city.';
       const block = document.createElement('div');
       block.translate = false;
@@ -39,6 +39,12 @@ function languageNavigation() {
         line.style.cssText = 'margin:0 7% 0 9%;white-space:normal;text-wrap:balance;' + style;
         line.textContent = label;
         block.append(line);
+      }
+      if (!voices) {
+        const edition = document.createElement('div');
+        edition.style.cssText = 'margin:0 7% 0 9%;padding-bottom:2%;font:bold max(12px,2.7cqw)/1.4 Georgia,serif';
+        edition.textContent = 'New York Edition';
+        block.append(edition);
       }
       artwork.replaceWith(block);
       header.setAttribute('aria-label', 'IMPACTONE | ' + title);
