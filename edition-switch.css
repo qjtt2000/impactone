@@ -8,7 +8,6 @@
   text-align:left;
   background:#001b40 url('/images/daily/world-dawn.webp') right -18% bottom / 79% auto no-repeat;
 }
-.io-world-mast::before {content:"";position:absolute;left:8.2%;top:13%;bottom:24%;width:.65%;background:#9e1117}
 .io-world-mast > div {position:absolute;left:9%;line-height:1.15}
 .io-world-mast .world-name {top:16%;font:300 4.25cqw/1.2 Arial,sans-serif;letter-spacing:.22em}
 .io-world-mast .world-title {top:25%;font:italic 800 7.8cqw/1.25 "Songti SC","Noto Serif CJK SC",serif}
