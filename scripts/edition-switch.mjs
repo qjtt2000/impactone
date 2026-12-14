@@ -17,6 +17,31 @@ function languageNavigation() {
   const menu = document.currentScript.previousElementSibling.querySelector('.io-language-tabs');
   const original = new URL(menu.dataset.article, 'https://www.impactone.news');
   const current = new URLSearchParams(location.search).get('_x_tr_tl') || 'zh-CN';
+  if (current === 'en' || current === 'es') {
+    document.addEventListener('DOMContentLoaded', () => {
+      for (const banner of document.querySelectorAll('.fixed-section-banner-0917')) {
+        const focus = banner.innerHTML.includes('middle-focus-');
+        if (!focus && !banner.innerHTML.includes('middle-scan-')) continue;
+        const count = banner.closest('section')?.querySelectorAll(focus ? '.story' : '.scan-item').length;
+        if (!count) continue;
+        const english = current === 'en';
+        const heading = document.createElement('strong');
+        const summary = document.createElement('span');
+        heading.textContent = focus
+          ? (english ? 'Daily Focus' : 'Temas del día')
+          : (english ? 'Daily Briefs' : 'Noticias breves');
+        summary.textContent = focus
+          ? (english ? count + ' stories shaping today’s news' : count + ' noticias clave de hoy')
+          : (english ? count + ' updates at a glance' : count + ' noticias de un vistazo');
+        banner.classList.add('notranslate');
+        banner.setAttribute('translate', 'no');
+        banner.style.cssText = 'background:#001b40;color:white;padding:7% 9% !important;box-sizing:border-box;text-align:left';
+        heading.style.cssText = 'display:block;font:bold clamp(25px,6vw,42px)/1.2 Georgia,serif;color:#fff';
+        summary.style.cssText = 'display:block;margin-top:9px;color:#e2c87a;font:500 clamp(14px,3vw,19px)/1.4 system-ui,sans-serif';
+        banner.replaceChildren(heading, summary);
+      }
+    });
+  }
   for (const link of menu.querySelectorAll('a[hreflang]')) {
     const lang = link.hreflang;
     const destination = new URL(original);
