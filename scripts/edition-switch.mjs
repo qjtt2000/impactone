@@ -18,6 +18,48 @@ function languageNavigation() {
   const menu = document.currentScript.previousElementSibling.querySelector('.io-language-tabs');
   const original = new URL(menu.dataset.article, 'https://www.impactone.news');
   const current = new URLSearchParams(location.search).get('_x_tr_tl') || 'zh-CN';
+  // Keep the original artwork for Chinese and Spanish readers.
+  if (current === 'en' && /-ny(?:-special)?\.html$/.test(original.pathname)) {
+    const voices = original.pathname.endsWith('-ny-special.html');
+    const header = document.querySelector('header.brand-block');
+    const artwork = header?.querySelector('.brand-lockup-wrap');
+    if (artwork) {
+      const title = voices ? 'Asian Voices' : 'New York Daily Brief';
+      const tagline = voices ? 'Global news. A clearer view of world trends.' : 'Essential New York news and the pulse of the city.';
+      const block = document.createElement('div');
+      block.translate = false;
+      block.className = 'notranslate';
+      block.style.cssText = 'position:relative;z-index:2;container-type:inline-size;color:white;text-align:left;background:#001b40';
+      for (const [label, style] of [
+        ['IMPACTONE', 'padding-top:9%;font:300 4.2cqw/1.2 Arial,sans-serif;letter-spacing:.22em'],
+        [title, 'padding-top:2%;font:italic bold 7.6cqw/1.16 Georgia,serif'],
+        [tagline, 'padding:3.5% 0 5%;color:#d4b458;font:bold max(12px,3.1cqw)/1.4 Arial,sans-serif']
+      ]) {
+        const line = document.createElement('div');
+        line.style.cssText = 'margin:0 7% 0 9%;white-space:normal;text-wrap:balance;' + style;
+        line.textContent = label;
+        block.append(line);
+      }
+      artwork.replaceWith(block);
+      header.setAttribute('aria-label', 'IMPACTONE | ' + title);
+    }
+    header?.querySelector('.issue-tagline')?.remove();
+    menu.setAttribute('aria-label', 'Reading language');
+    menu.querySelector('a[hreflang="zh-CN"]').textContent = 'Chinese';
+    const credit = menu.querySelector('small');
+    if (credit) credit.textContent = 'Google Translate';
+    const tabs = menu.previousElementSibling;
+    tabs.setAttribute('aria-label', 'Editions');
+    const labels = ['Global', 'New York', 'Boston', 'Asian Voices'];
+    if (tabs.children.length === labels.length) {
+      tabs.translate = false;
+      Array.from(tabs.children).forEach((link, i) => { link.textContent = labels[i]; });
+    }
+    window.addEventListener('load', () => {
+      const audio = document.getElementById('daily-audio-toggle');
+      if (audio?.textContent.trim() === '听新闻') audio.textContent = 'Listen';
+    });
+  }
   if (current === 'en' || current === 'es') {
     document.addEventListener('DOMContentLoaded', () => {
       for (const banner of document.querySelectorAll('.fixed-section-banner-0917')) {
