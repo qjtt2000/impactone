@@ -5,7 +5,7 @@
 .preview{padding:10px 16px;background:#f4ead0;color:#6a5120;font-size:12px;text-align:center;border-bottom:1px solid #d8c392;line-height:1.55}
 .masthead{padding:10px 12px 0}.masthead img{display:block;width:100%;height:auto}.tools{display:flex;align-items:center;justify-content:space-between;padding:12px 7% 8px;color:#676b72;font-size:13px;border-bottom:1px solid #e8e3d9}.tools button{font:inherit;background:none;color:var(--navy);border:1px solid transparent;cursor:pointer;padding:5px 8px;border-radius:3px}.tools button[aria-pressed="true"]{font-weight:700;border-color:#b99a55;color:var(--navy)}
 article{padding:30px 7% 42px;--text-size:19px;--text-line:1.85}
-h1{font-family:"Noto Serif CJK SC","Songti SC","SimSun",serif;color:var(--navy);font-size:clamp(34px,6vw,54px);line-height:1.3;letter-spacing:-.02em;margin:0 0 12px;font-weight:800}
+h1{font-family:"Noto Serif CJK SC","Songti SC","SimSun",serif;color:var(--navy);font-size:calc(clamp(23px,4.3vw,31px) + 2px);line-height:1.3;letter-spacing:-.02em;margin:0 0 12px;font-weight:800}
 .byline{font-size:15px!important;color:#927340;margin:0 0 23px!important;font-weight:600;letter-spacing:.03em}
 p{font-size:var(--text-size);line-height:var(--text-line);margin:0 0 1.05em;overflow-wrap:anywhere}
 article section{margin:40px 0 0;scroll-margin-top:16px}
@@ -37,19 +37,32 @@ footer{border-top:1px solid #dad9d3;padding:25px 7% 36px;text-align:center;color
 #voices-archive a{color:#125283;font-size:15px;font-weight:600;line-height:2.3;text-decoration:underline;text-underline-offset:3px}
 
 @media(max-width:600px){.masthead{padding:8px 5px 0}.tools{padding-left:5%;padding-right:5%}article{padding:22px 5.4% 32px;--text-size:17px;--text-line:1.82}article section{margin-top:32px}p{margin-bottom:1em}.photo-grid{gap:6px;grid-template-columns:1fr}.photo-grid img{aspect-ratio:3/2}.preview{font-size:11px}figcaption{font-size:12px}.statement{padding:16px 13px}.issue-nav{padding:20px 5.4%}}
-@media print{body{background:white}.page{box-shadow:none;width:100%}.preview,.tools,.issue-nav{display:none}article{padding:15px 3%;--text-size:12px;--text-line:1.65}h1{font-size:30px}article h2{font-size:20px}figure img{max-height:380px;object-fit:contain}article section{margin-top:22px}footer{padding:12px}details{display:none}}
+@media print{body{background:white}.page{box-shadow:none;width:100%}.preview,.tools,.issue-nav{display:none}article{padding:15px 3%;--text-size:12px;--text-line:1.65}h1{font-size:22px}article h2{font-size:20px}figure img{max-height:380px;object-fit:contain}article section{margin-top:22px}footer{padding:12px}details{display:none}}
 
 :root{--publication-width:940px}
 main.page{margin:0 auto;padding-bottom:calc(70px + var(--safe-bottom,0px));}
-main.page>header.brand-block{height:auto!important;min-height:0!important;aspect-ratio:auto!important;padding:0!important;background:white!important;overflow:visible}
-main.page>header.brand-block .masthead img{display:block;width:100%;height:auto}
 main.page footer img{width:min(100%,460px);height:auto}
 @media print{.fixed-actions,.modal-backdrop,.comments-panel,.io-editions,.io-home-row{display:none!important}main.page{padding-bottom:0}}
-</style></head><body><main class="page">
+</style><style id="issue-20261123-header-layout">
+.brand-block{height:auto!important;aspect-ratio:auto!important;padding:0!important;overflow:hidden!important;}
+.brand-block .issue-date{position:relative!important;left:0!important;top:auto!important;bottom:auto!important;margin:0!important;padding:0 5%!important;box-sizing:border-box;width:100%!important;font-size:clamp(14px,2.2vw,20px)!important;line-height:1.5!important;white-space:normal!important;}
+.brand-block .issue-tagline{position:relative!important;margin:8px 0 0!important;padding:0 5%!important;font-size:clamp(12px,1.8vw,16px)!important;line-height:1.5!important;color:#c9ad66!important;}
+.brand-block .skyline{position:relative!important;left:0!important;right:0!important;top:auto!important;bottom:auto!important;height:170px!important;margin-top:10px!important;}
+@media(max-width:600px){.brand-block .skyline{height:110px!important;}}
+</style><style>main.page .brand-block canvas.io-share-decoration{display:block;width:100%;height:100%}main.page .brand-lockup-wrap::after{display:none!important}main.page .brand-block .brand-lockup-wrap{position:relative!important;inset:auto!important;width:100%!important;height:auto!important}main.page .brand-block .issue-date{color:white!important;padding-left:11.8%!important}main.page .brand-block{background:#071b40!important}</style></head><body><main class="page">
 
-<header class="brand-block"><div class="masthead"><img src="../images/daily/voices-1218-banner.webp" alt="影响力 IMPACTONE 亚裔之声 ASIAN VOICES"></div></header>
-<div class="tools"><span>2026年12月18日　星期五</span><div aria-label="字号"><button type="button" data-size="small" aria-pressed="false">小</button><button type="button" data-size="normal" aria-pressed="true">中</button><button type="button" data-size="large" aria-pressed="false">大</button></div></div>
-<article id="article"><h1>美国也有包青天？</h1><p class="byline">IMPACTONE · 亚裔之声</p>
+<header class="brand-block">
+<!-- 固定图片排头 -->
+<div class="brand-lockup-wrap"><svg class="brand-lockup-image masthead-fixed" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1983 793" role="img" aria-label="IMPACTONE 影响力.亚裔之声" style="display:block;width:100%;height:auto"><rect width="1983" height="793" fill="#071b40"/><text x="234" y="325" fill="white" font-family="Arial,sans-serif" font-size="80" letter-spacing="14">IMPACTONE</text><text x="220" y="523" fill="white" font-family="Songti SC,SimSun,serif" font-size="158" font-weight="700" font-style="italic">影响力.亚裔之声</text><text x="234" y="725" fill="#c8a84b" font-family="Songti SC,SimSun,serif" font-size="62">筛选全球资讯，把握天下大势。</text></svg></div>
+<div class="issue-date">2026年12月18日 星期五</div>
+
+
+<div aria-hidden="true" class="skyline skyline-original">
+<canvas data-share-decoration width="1738" height="874" class="io-share-decoration" aria-hidden="true" style="background-image:url(&quot;../images/daily/impactone-skyline-20260906.png&quot;);background-size:100% 100%;background-repeat:no-repeat;background-position:center"></canvas>
+</div>
+</header>
+<div class="tools"><span>字号</span><div aria-label="字号"><button type="button" data-size="small" aria-pressed="false">小</button><button type="button" data-size="normal" aria-pressed="true">中</button><button type="button" data-size="large" aria-pressed="false">大</button></div></div>
+<article id="article"><h1>美国也有包青天？</h1>
 <p>今天，12月18日，梁杰财的葬礼在纽约布鲁克林举行。</p><p>一个原本准备回中国与家人团聚的父亲，最终等来的，却是儿子跨越太平洋，来美国送别自己。</p><p>在过去的十几天里，梁杰财这个普通华人厨师的名字，已经走进了白宫、市政厅、纽约州议会，甚至联邦执法部门的新闻发布会。</p><p>美国的政治人物，也纷纷为他发声。</p>
 <figure class=""><img src="../images/daily/voices-1218-funeral-cover.webp" alt="梁杰财葬礼现场"><figcaption title="Yuki Iwamura / AP">梁杰财葬礼现场｜IMPACTONE编辑部</figcaption></figure>
 <section><h2>总统发声了</h2><p>美国总统特朗普多次公开谈及梁杰财案，批评现行少年司法制度，并主张对严重暴力犯罪加强法律追责。他还协助梁杰财的家属获得赴美签证。</p>
