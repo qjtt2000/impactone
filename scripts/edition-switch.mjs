@@ -166,7 +166,7 @@ async function insert(path, current, anchor) {
   let html = await readFile(path, 'utf8');
   if (['boston','voices'].includes(current) && !/class="(?:io-home-row|io-directory-home)"/.test(html)) {
     html = html.replace('</head>', homeStyle+'</head>');
-    html = path.startsWith('daily/') ? html.replace(/<main\b[^>]*>/i, '  const marker ='+homeButton) : html.replace(/<main\b/i,homeButton+'<main');
+    html = path.startsWith('daily/') ? html.replace(/<main\b[^>]*>/i, match => match+homeButton) : html.replace(/<main\b/i,homeButton+'<main');
   }
   const marker = /<!--edition-switch-->[\s\S]*?<!--\/edition-switch-->/;
   const date = html.match(/<div class="issue-date">([^<]+)<\/div>/)?.[1];
@@ -209,3 +209,15 @@ for (const edition of editions) {
 await insert('daily.html', 'global', /<main\b[^>]*>/i);
 
 await insert('daily-ny.html', 'ny', /<main\b[^>]*>/i);
+
+// Keep the existing global and NY archive renderers in sync with published files.
+for (const edition of editions.slice(0,2)) {
+  const file = edition.key === 'ny' ? 'daily-ny-auto.js' : 'daily-auto.js';
+  const script = await readFile(file,'utf8');
+  const issues = names.filter(n=>edition.pattern.test(n)).reverse();
+  const updated = script.replace(/return \["\d{4}-[^\]]+\](?=\.map\(name =>)/,()=> 'return '+JSON.stringify(issues));
+  await writeFile(file,updated);
+  const path = edition.href.slice(1);
+  const page = await readFile(path,'utf8');
+  await writeFile(path,page.replace(new RegExp(file+'[?][^"]*','g'),file+'?v=archive-'+issues[0]+'-'+issues.length));
+}
