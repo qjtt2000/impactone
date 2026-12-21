@@ -132,7 +132,7 @@ async function insert(path, current, anchor) {
     if (audio) html = html.replace(audio, '');
     const tools = '<div class="io-world-tools">' + audio + '</div>';
     const mast = '<header class="io-world-mast"><div class="world-name" translate="no">IMPACTONE</div>' +
-      '<div class="world-title">影响力·今日必读</div><div class="world-line">筛选全球资讯，把握天下大势。</div>' +
+      '<div class="world-title">影响力·每日必读</div><div class="world-line">筛选全球资讯，把握天下大势。</div>' +
       '<div class="world-date">' + date + '</div></header>';
     html = html.replace(/<header class="brand-block">[\s\S]*?<\/header>/, mast + tools);
     anchor = /<header class="io-world-mast">[\s\S]*?<\/header>/;
