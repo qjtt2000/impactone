@@ -8,11 +8,54 @@ const editions = [
   { key: 'dc', label: '华盛顿特区', pattern: /^\d{4}-\d{2}-\d{2}-dc\.html$/, landing: '/daily-dc.html' },
   { key: 'voices', label: '亚裔之声', pattern: /^\d{4}-\d{2}-\d{2}-ny-special\.html$/ }
 ];
-for (const edition of editions) {
-  const latest = names.filter(name => edition.pattern.test(name)).at(-1);
-  edition.href = latest ? '/daily/' + latest : edition.landing;
-}
+const directories = {global:'/daily.html',ny:'/daily-ny.html',boston:'/daily-boston.html',voices:'/daily-voices.html'};
+for (const edition of editions) edition.href = directories[edition.key] || edition.landing;
 
+const homeButton = "<div class=\"io-directory-home\"><a href=\"/\" aria-label=\"返回 IMPACTONE 首页\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a78732\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9\"/></svg>首页</a></div>";
+const homeStyle = "<style>.io-directory-home{display:flex;align-items:center;padding:0 3%;background:#fff}.io-directory-home a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 5px;color:#001b40;text-decoration:none;font:600 14px/1.4 system-ui,sans-serif}.io-directory-home a:focus-visible{outline:2px solid #987526;outline-offset:-2px}</style>";
+const escapeText = value => value.replace(/&(?!(?:#\d+|#x[\da-f]+|amp|quot|apos|lt|gt);)/gi,'&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+async function issueInfo(name) {
+  const html = await readFile('daily/' + name,'utf8');
+  const meta = key => (html.match(/<meta\b[^>]+>/gi)||[]).find(tag=>tag.includes('"og:'+key+'"'))?.match(/content="([^"]*)"/i)?.[1] || '';
+  const date = name.slice(0,10);
+  const title = meta('title') || html.match(/<title>([^<]*)/i)?.[1] || date;
+  const photo = meta('image');
+  const src = photo && new URL(photo,'https://www.impactone.news/daily/'+name);
+  return {name,date,title:escapeText(title.replace(/^(?:影响力[·.]?)?(?:亚裔之声|每日必读|波士顿版)[｜|·]\s*/,'')),
+    summary:escapeText(meta('description')),image:src && /^https?:$/.test(src.protocol) ? escapeText(src.href) : ''};
+}
+async function makeDirectory(edition) {
+  const voices = edition.key === 'voices';
+  const label = voices ? '亚裔之声' : '每日必读·波士顿';
+  const [latest,...past] = await Promise.all(names.filter(n=>edition.pattern.test(n)).reverse().map(issueInfo));
+  const rows = past.map(({name,date,title,summary,image}) =>
+    '<a class="daily-archive-item" href="daily/'+name+'"><span class="archive-date">'+date.slice(5).replace('-','.')+'</span>'+
+    '<div class="archive-content"><span class="archive-year">'+date.slice(0,4)+'</span><time class="archive-mobile-date" datetime="'+date+'">'+date.replaceAll('-','.')+'</time>'+
+    '<h3>'+title+'</h3><p>'+summary+'</p></div><span class="archive-arrow" aria-hidden="true">→</span>'+
+    (image ? '<img class="archive-thumb" loading="lazy" alt="" src="'+image+'">' : '')+'</a>').join('');
+  const entry = latest ? '<a class="latest-read" data-latest-link href="daily/'+latest.name+'">阅读最新一期 →</a>'+
+    '<time data-latest-date datetime="'+latest.date+'">'+latest.date.replaceAll('-','.')+'</time><p class="latest-focus-line">'+latest.title+'</p>' :
+    '<h2>'+edition.label+'首期筹备中</h2><p>首期发布后，可从这里进入阅读。</p>';
+  const template = await readFile('daily.html','utf8');
+  const skyline = voices ? '' : (await readFile('daily-boston.html','utf8')).match(/<svg aria-hidden="true" viewBox="0 0 1264 250"[\s\S]*?<\/svg>/)?.[0] || '';
+  const banner = voices ? '影响力·亚裔之声' : '影响力·每日必读';
+  const intro = voices ? '记录亚裔社区的声音与行动。' : '波士顿版';
+  const page = template.replaceAll('每日必读·国际｜IMPACTONE',label+'｜IMPACTONE')
+    .replace(/<meta\s+name="description"[^>]*>/,'<meta name="description" content="'+label+'最新一期与往期目录">')
+    .replace('每天5分钟，看懂真正重要的变化。',label+'最新一期与往期目录')
+    .replaceAll('href="daily.html" class="active"','href="daily.html"')
+    .replace('每日必读国际版',label).replace('<h1>影响力·每日必读</h1>','<h1>'+banner+'</h1>')
+    .replace('筛选全球资讯，把握天下大势。',intro)
+    .replace('<div class="daily-masthead-copy">',skyline.replace('<svg ','<svg style="position:absolute;bottom:0;right:0;width:44%;pointer-events:none" ')+'<div class="daily-masthead-copy">')
+    .replace(/<section class="latest-entry[\s\S]*?<!-- =========================\s+NEWSLETTER/,()=> 
+      '<section class="latest-entry latest-launch"><div class="wrap narrow"><div data-daily-latest>'+entry+'</div></div></section>'+
+      (latest ? '<section class="section soft edition-archive"><div class="wrap narrow"><h2>往期'+label+'</h2><div class="daily-archive">'+(rows||'<p>暂无往期。</p>')+'</div></div></section>' : '')+
+      '<!-- =========================\n     NEWSLETTER')
+    .replace(/<script src="(?:edition-index|daily-auto)\.js[^>]*><\/script>/g,'');
+  if (!page.includes(entry) || page.includes('data-daily-archive')) throw Error('Invalid directory '+label);
+  await writeFile(edition.href.slice(1), page);
+}
+for (const e of editions.filter(e=>['voices','boston'].includes(e.key))) await makeDirectory(e);
 // Translation proxies rewrite ordinary links, including the link back to Chinese.
 function languageNavigation() {
   const menu = document.currentScript.previousElementSibling.querySelector('.io-language-tabs');
@@ -121,6 +164,10 @@ function controls(path, current, world, fontTool) {
 }
 async function insert(path, current, anchor) {
   let html = await readFile(path, 'utf8');
+  if (['boston','voices'].includes(current) && !/class="(?:io-home-row|io-directory-home)"/.test(html)) {
+    html = html.replace('</head>', homeStyle+'</head>');
+    html = path.startsWith('daily/') ? html.replace(/<main\b[^>]*>/i, '  const marker ='+homeButton) : html.replace(/<main\b/i,homeButton+'<main');
+  }
   const marker = /<!--edition-switch-->[\s\S]*?<!--\/edition-switch-->/;
   const date = html.match(/<div class="issue-date">([^<]+)<\/div>/)?.[1];
   const world = current === 'global' && html.includes('daily-edition-tools') && date && html.includes('<header class="brand-block">');
@@ -145,7 +192,8 @@ async function insert(path, current, anchor) {
 }
 await insert('index.html', '', /<main\b[^>]*>/i);
 await insert('daily-dc.html', 'dc', /<\/header>/i);
-await insert('daily-boston.html', 'boston', /<\/header>/i);
+await insert('daily-boston.html', 'boston', /<main\b[^>]*>/i);
+await insert('daily-voices.html', 'voices', /<main\b[^>]*>/i);
 for (const edition of editions) {
   for (const name of names.filter(n => edition.pattern.test(n))) {
     const path = 'daily/' + name;
@@ -153,7 +201,7 @@ for (const edition of editions) {
     if (/<header\b[^>]*class=["']brand-block["']/i.test(html)) {
       await insert(path, edition.key, /<header\b[^>]*class=["']brand-block["'][^>]*>[\s\S]*?<\/header>/i);
     } else if (/<main\b/i.test(html)) {
-      await insert(path, edition.key, /<main\b[^>]*>/i);
+      await insert(path, edition.key, html.includes(homeButton) ? /<div class="io-directory-home">[\s\S]*?<\/div>/ : /<main\b[^>]*>/i);
     }
   }
 }
