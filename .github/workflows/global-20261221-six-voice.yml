@@ -1,0 +1,70 @@
+name: Build six-story Mandarin audio for Dec 21
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/global-20261221-six-voice.yml']
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Render and verify Mandarin edition
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+          pip install sherpa-onnx numpy lxml soundfile
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2 | tar xj
+          cd "$GITHUB_WORKSPACE"
+          python - <<'PY'
+          from pathlib import Path
+          import os,re,numpy as np,soundfile as sf,sherpa_onnx as so
+          from lxml import html
+          p=Path('daily/2026-12-21.html')
+          doc=html.fromstring(p.read_text(encoding='utf-8'))
+          for el in doc.xpath('//button|//figure'): el.drop_tree()
+          lines=['影响力，每日必读。十二月二十一日，全球版。今日焦点，六件事，看懂今天最重要的变化。']
+          for cls in ('story','scan-item'):
+              nodes=doc.xpath('//article[@class="'+cls+'"]')
+              assert len(nodes)==6
+              if cls=='scan-item': lines.append('今日扫描。')
+              for i,node in enumerate(nodes):
+                  title=node.find('h3').text_content()
+                  print(cls,i+1,title,flush=True)
+                  lines.append(('焦点' if cls=='story' else '扫描')+'一二三四五六'[i]+'，'+title+'。')
+                  for para in node.xpath('.//p'):
+                      s=('深度解读，' if para.getparent().tag=='details' else '')+para.text_content().strip()
+                      if not s.startswith('来源'): lines.append(s)
+          lines.append('今日洞见。'+doc.get_element_by_id('daily-insight').text_content()+'。')
+          lines.extend(x.text_content() for x in doc.xpath('//div[@class="daily-view"]/p'))
+          assert '美参院未能推进国防授权法案' in ''.join(lines) and ''.join(lines).count('深度解读，') == 6
+          d=os.environ['RUNNER_TEMP']+'/vits-melo-tts-zh_en/'
+          v=so.OfflineTtsVitsModelConfig(model=d+'model.onnx',tokens=d+'tokens.txt',lexicon=d+'lexicon.txt')
+          t=so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(vits=v,num_threads=2)))
+          parts=[]
+          for s in lines:
+              s=re.sub(r'(\d+(?:\.\d+)?)%',r'百分之\1',s.replace('2042年','二零四二年').replace('28,344','两万八千三百四十四').replace('OpenAI','欧朋艾爱').replace('TechCrunch','科技创业媒体 Tech Crunch').replace('SK','艾斯凯').replace('iOS 27.3','苹果系统二十七点三').replace('MacRumors','麦克鲁默斯').replace('Siri','西里').replace('AI','人工智能').replace('｜','，').replace('补充详情，',''))
+              for chunk in re.findall('[^。！？]+[。！？]?',s):
+                  a=t.generate(chunk,sid=0,speed=1.06)
+                  assert len(a.samples)>0
+                  parts.extend([a.samples,np.zeros(int(a.sample_rate*.28))])
+          sf.write('/tmp/global.wav',np.concatenate(parts),a.sample_rate)
+          PY
+          track=daily/audio/2026-12-21.mp3
+          ffmpeg -loglevel error -y -i /tmp/global.wav -ac 1 -b:a 96k "$track"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "$track" | awk '{print; if ($1<100) exit 1}'
+          sed -i 's/20261221-global-v4/20261221-global-v5/' daily/2026-12-21.html
+          python scripts/publish-daily-audio.py daily/2026-12-21.html
+      - name: Publish only this edition
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add daily/2026-12-21.html daily/audio/2026-12-21.mp3
+          git commit -m 'Publish Mandarin audio for six global focus stories Dec 21'
+          git push "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD:main
