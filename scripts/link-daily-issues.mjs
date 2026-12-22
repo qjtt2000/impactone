@@ -6,6 +6,25 @@ const names = await readdir(directory);
 const regularIssue = /^(\d{4}-\d{2}-\d{2})(-ny)?\.html$/;
 const navPattern = /<nav\b[^>]*\bclass=["'](?:issue-navigation|issue-links)["'][^>]*>[\s\S]*?<\/nav>/i;
 
+// Check the text-based Chinese global Focus banner before generating production files.
+function validateGlobalFocus(html, name) {
+  const section = html.match(/<section\b[^>]*>\s*<header\b[^>]*\bdata-focus-heading(?=[\s=>])[^>]*>[\s\S]*?<\/section>/i)?.[0];
+  if (!section) throw new Error(`Missing Chinese Focus section in ${name}`);
+  const header = section.slice(0, section.indexOf('</header>'));
+  const expected = header.match(/(\d+)\s*件事/);
+  if (!expected) throw new Error(`Missing Focus count in ${name}`);
+  const actual = [...section.matchAll(/<article\b[^>]*\bclass\s*=\s*(["'])([^"']*)\1/gi)]
+    .filter(match => match[2].split(/\s+/).includes('story')).length;
+  if (!actual || Number(expected[1]) !== actual) {
+    throw new Error(`Focus count mismatch in ${name}: banner ${expected[1]}, actual ${actual}`);
+  }
+}
+
+// Older archived editions used a different, image-based banner; don't block them.
+for (const name of names.filter(name => /^\d{4}-\d{2}-\d{2}\.html$/.test(name) && name >= '2026-12-14.html').sort()) {
+  validateGlobalFocus(await readFile(join(directory, name), 'utf8'), name);
+}
+
 for (const edition of ['', '-ny']) {
   const issues = names.filter(name => {
     const match = regularIssue.exec(name);
