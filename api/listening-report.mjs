@@ -78,7 +78,7 @@ th,td{padding:10px clamp(4px,2vw,14px);text-align:right;border-bottom:1px solid 
 th{background:#e9edf3}th:nth-child(-n+2),td:nth-child(-n+2){text-align:left;white-space:nowrap}
 .note{font-size:.9rem;color:#44536a}
 </style></head>
-<body><main><header><p>IMPACTONE</p><h1>每日必读 · 收听汇总</h1></header>
+<body><main><header><p>IMPACTONE</p><h1>每日必读 · 收听汇总</h1></header><p><a href="/api/reading-report">查看阅读来源 →</a></p>
 <div class="summary"><div>今日播放 <strong>${todayTotal}</strong> 次 <small>（纽约时间）</small></div><form method="get"><button>刷新数据</button></form></div>
 <table><thead><tr><th scope="col">播放日期</th><th scope="col">新闻期号</th><th scope="col">国际版</th><th scope="col">纽约版</th></tr></thead>
 <tbody>${body || '<tr><td colspan="4">暂无播放记录</td></tr>'}</tbody></table>

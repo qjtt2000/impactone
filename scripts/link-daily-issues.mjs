@@ -60,3 +60,9 @@ const { writeLatestInternationalEntry } = await import('./latest-international.m
 await writeLatestInternationalEntry();
 
 await import('./edition-switch.mjs');
+
+for (const name of names.filter(n=>/^\d{4}-\d\d-\d\d(?:-ny-special|-ny|-boston)?\.html$/.test(n))) {
+  const path=join(directory,name);
+  const html=await readFile(path,'utf8');
+  if(!html.includes('/daily-read.js')) await writeFile(path,html.replace(/<\/head>/i,'<script defer src="/daily-read.js?v=1"></script></head>'));
+}
