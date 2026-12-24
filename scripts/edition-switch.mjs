@@ -1,3 +1,4 @@
+import { newYorkDate } from './latest-international.mjs';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 
 const names = (await readdir('daily')).sort();
@@ -9,7 +10,12 @@ const editions = [
   { key: 'voices', label: '亚裔之声', pattern: /^\d{4}-\d{2}-\d{2}-ny-special\.html$/ }
 ];
 const directories = {global:'/daily.html',ny:'/daily-ny.html',boston:'/daily-boston.html',voices:'/daily-voices.html'};
-for (const edition of editions) edition.href = directories[edition.key] || edition.landing;
+const today = newYorkDate();
+for (const edition of editions) {
+  edition.href = directories[edition.key] || edition.landing;
+  const newest = names.findLast(name => edition.pattern.test(name) && name.slice(0,10) <= today);
+  edition.latest = newest ? '/daily/' + newest : null;
+}
 
 const homeButton = "<div class=\"io-directory-home\"><a href=\"/\" aria-label=\"返回 IMPACTONE 首页\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a78732\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9\"/></svg>首页</a></div>";
 const homeStyle = "<style>.io-directory-home{display:flex;align-items:center;padding:0 3%;background:#fff}.io-directory-home a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 5px;color:#001b40;text-decoration:none;font:600 14px/1.4 system-ui,sans-serif}.io-directory-home a:focus-visible{outline:2px solid #987526;outline-offset:-2px}</style>";
@@ -99,7 +105,7 @@ function languageNavigation() {
     if (credit) credit.textContent = 'Google Translate';
     const tabs = menu.previousElementSibling;
     tabs.setAttribute('aria-label', 'Editions');
-    const labels = ['Global', 'New York', 'Boston', 'Asian Voices'];
+    const labels = ['Global', 'New York', 'Boston', ...(tabs.children.length === 5 ? ['DC'] : []), 'Asian Voices'];
     if (tabs.children.length === labels.length) {
       tabs.translate = false;
       Array.from(tabs.children).forEach((link, i) => { link.textContent = labels[i]; });
@@ -153,8 +159,9 @@ function languageNavigation() {
 
 function controls(path, current, world, fontTool) {
   const source = 'https://www.impactone.news/' + (path === 'index.html' ? '' : path);
-  const tabs = editions.filter(e => e.href && (current === 'dc' ? e.key !== 'voices' : e.key !== 'dc')).map(e =>
-    '<a href="' + e.href + '"' + (e.key === current ? ' aria-current="page"' : '') + '>' + e.label + '</a>'
+  const reading = path.startsWith('daily/');
+  const tabs = editions.filter(e => e.key !== 'dc' || current === 'dc' || (reading && e.latest)).map(e =>
+    '<a href="' + ((reading && e.latest) || e.href) + '"' + (e.key === current ? ' aria-current="page"' : '') + '>' + (e.key === 'dc' ? '华盛顿' : e.label) + '</a>'
   ).join('');
   const languages = [['zh-CN','中文'],['en','English'],['es','Español']].map(([lang,label]) => {
     const url = lang === 'zh-CN' ? source : 'https://translate.google.com/translate?sl=zh-CN&amp;tl=' + lang + '&amp;u=' + encodeURIComponent(source);
@@ -183,6 +190,9 @@ async function insert(path, current, anchor) {
       '<div class="world-date">' + date + '</div></header>';
     html = html.replace(/<header class="brand-block">[\s\S]*?<\/header>/, mast + tools);
     anchor = /<header class="io-world-mast">[\s\S]*?<\/header>/;
+  }
+  if (current === 'dc' || (path.startsWith('daily/') && editions.some(e=>e.key==='dc' && e.latest))) {
+    html = html.replace('</head>', '<style>.io-editions .io-edition-tabs a{flex:1 0 auto!important;padding-inline:4px!important;font-size:clamp(13px,3.5vw,20px)!important}</style></head>');
   }
   const menu = controls(path, current, world, fontTool);
   let updated = marker.test(html) ? html.replace(marker, menu) : html.replace(anchor, '$&' + menu);
