@@ -1,5 +1,6 @@
 name: Build Dec 25 updated commentary
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths: ['.github/workflows/global-20261225-comment-voice.yml']
