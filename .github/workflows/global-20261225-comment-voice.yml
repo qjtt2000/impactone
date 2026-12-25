@@ -1,0 +1,49 @@
+name: Build Dec 25 updated commentary
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/global-20261225-comment-voice.yml']
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Render and verify Mandarin edition
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+          pip install sherpa-onnx numpy lxml soundfile
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2 | tar xj
+          cd "$GITHUB_WORKSPACE"
+          python - <<'PY'
+          from pathlib import Path
+          import os,re,numpy as np,soundfile as sf,sherpa_onnx as so
+          from lxml import html
+          p=Path('daily/2026-12-25.html')
+          doc=html.fromstring(p.read_text(encoding='utf-8'))
+          for el in doc.xpath('//button|//figure'): el.drop_tree()
+          node=doc.xpath('//article[@class="story"]')[0]
+          lines=[node.xpath('.//p[@class="analysis"]')[0].text_content().replace('｜','，'),'深度解读。']+[x.text_content() for x in node.xpath('.//details/p')]
+          assert len(lines)==6 and '跑鞋' in ''.join(lines)
+          d=os.environ['RUNNER_TEMP']+'/vits-melo-tts-zh_en/'
+          v=so.OfflineTtsVitsModelConfig(model=d+'model.onnx',tokens=d+'tokens.txt',lexicon=d+'lexicon.txt')
+          t=so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(vits=v,num_threads=2)))
+          parts=[]
+          for s in lines:
+              for chunk in re.findall('[^。！？]+[。！？]?',s):
+                  a=t.generate(chunk,sid=0,speed=1.06)
+                  assert len(a.samples)>0
+                  parts.extend([a.samples,np.zeros(int(a.sample_rate*.28))])
+          sf.write('/tmp/global.wav',np.concatenate(parts),a.sample_rate)
+          PY
+          ffmpeg -loglevel error -i /tmp/global.wav -ar 44100 -b:a 96k /tmp/comment.mp3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: commentary
+          path: /tmp/comment.mp3
+          retention-days: 1
