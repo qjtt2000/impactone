@@ -58,7 +58,12 @@ jobs:
           ffmpeg -loglevel error -y -i /tmp/global.wav -ac 1 -ar 24000 -b:a 48k "$track"
           ffprobe -v error -show_entries format=duration -of csv=p=0 "$track" | awk '{print; if ($1<100) exit 1}'
           sed -i 's/3b82f3f738/076five/g' daily/2026-12-30.html
-          python scripts/publish-daily-audio.py daily/2026-12-30.html
+          grep -q 'audio/2026-12-30.mp3?v=076five' daily/2026-12-30.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: global-five
+          path: daily/audio/2026-12-30.mp3
+          retention-days: 1
       - name: Publish only this edition
         env:
           TOKEN: ${{ github.token }}
