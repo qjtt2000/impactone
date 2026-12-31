@@ -46,10 +46,27 @@ jobs:
           v=so.OfflineTtsVitsModelConfig(model=d+'model.onnx',tokens=d+'tokens.txt',lexicon=d+'lexicon.txt')
           t=so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(vits=v,num_threads=2)))
           parts=[]
+          digits='零一二三四五六七八九'
+          def spell(v):
+              return ''.join(digits[int(c)] for c in v)
+          def number(v):
+              n=int(v)
+              if n<10: return digits[n]
+              for unit,label in [(1000,'千'),(100,'百'),(10,'十')]:
+                  if n>=unit:
+                      q,r=divmod(n,unit)
+                      return ('' if 10<=n<20 else digits[q])+label+('零' if 0<r<unit//10 else '')+(number(r) if r else '')
+          def speak(m):
+              v,frac,pct=m.groups()
+              if len(v)==4 and m.string[m.end():].startswith('年'): return spell(v)
+              return ('百分之' if pct else '')+number(v)+('点'+spell(frac) if frac else '')
           for s in lines:
-              s=re.sub(r'(\d+(?:\.\d+)?)%',r'百分之\1',s.replace('2042年','二零四二年').replace('28,344','两万八千三百四十四').replace('OpenAI','欧朋艾爱').replace('TechCrunch','科技创业媒体 Tech Crunch').replace('SK','艾斯凯').replace('iOS 27.3','苹果系统二十七点三').replace('MacRumors','麦克鲁默斯').replace('Siri','西里').replace('AI','人工智能').replace('｜','，').replace('补充详情，',''))
+              s=s.replace('AI','人工智能').replace('NRG','恩阿尔吉').replace('EBITDA','息税折旧摊销前利润').replace('IRR','内部收益率').replace('CBS News','哥伦比亚广播公司').replace('Snap','斯纳普').replace('｜','，').replace('补充详情，','').replace('桶/日','桶每天')
+              s=re.sub(r'(\d+)(?:\.(\d+))?(%?)',speak,s)
+              assert not re.search(r'\d',s)
+              print(s,flush=True)
               for chunk in re.findall('[^。！？]+[。！？]?',s):
-                  a=t.generate(chunk,sid=0,speed=1.08)
+                  a=t.generate(chunk,sid=0,speed=1.04)
                   assert len(a.samples)>0
                   parts.extend([a.samples,np.zeros(int(a.sample_rate*.28))])
           sf.write('/tmp/global.wav',np.concatenate(parts),a.sample_rate)
@@ -57,8 +74,8 @@ jobs:
           track=daily/audio/2026-12-31.mp3
           ffmpeg -loglevel error -y -i /tmp/global.wav -ac 1 -ar 24000 -b:a 48k "$track"
           ffprobe -v error -show_entries format=duration -of csv=p=0 "$track" | awk '{print; if ($1<100) exit 1}'
-          sed -i 's/1c4c829ff3/077us/g' daily/2026-12-31.html
-          grep -q 'audio/2026-12-31.mp3?v=077us' daily/2026-12-31.html
+          sed -i 's/077us/077voice2/g' daily/2026-12-31.html
+          grep -q 'audio/2026-12-31.mp3?v=077voice2' daily/2026-12-31.html
       - uses: actions/upload-artifact@v4
         with:
           name: global-four
