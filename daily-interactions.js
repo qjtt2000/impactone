@@ -635,9 +635,18 @@
   // ===== 评论 =====
   const commentsPanel = $('#commentsPanel');
   const commentAction = $('#commentAction');
-  const commentForm = $('#commentForm');
   const commentList = $('#commentList');
   const commentCount = $('#commentCount');
+  let commentForm = $('#commentForm');
+  if (!commentForm && commentsPanel && commentList && issue && cfg.commentsEndpoint) {
+    commentForm = document.createElement('form');
+    commentForm.id = 'commentForm';
+    commentForm.innerHTML = `
+      <input id="commentName" placeholder="昵称" maxlength="60" required />
+      <textarea id="commentText" placeholder="写下你的看法……" maxlength="2000" required></textarea>
+      <button type="submit">发布</button>`;
+    commentList.before(commentForm);
+  }
 
   if (commentsPanel && window.visualViewport) {
     const viewport = window.visualViewport;
@@ -664,6 +673,7 @@
     storage.set(commentsKey, value);
 
   let remoteComments = null;
+  let commentRequest = 0;
 
   function escapeHtml(value) {
     const div = document.createElement('div');
@@ -749,51 +759,50 @@
       return;
     }
 
+    const request = ++commentRequest;
     try {
       const response = await fetch(
-        `${cfg.commentsEndpoint}?issue=${encodeURIComponent(issueKey)}`
+        `${cfg.commentsEndpoint}?issue=${encodeURIComponent(issueKey)}`, { cache: 'no-store' }
       );
 
       if (!response.ok) {
         throw new Error('Failed to load comments');
       }
 
-      remoteComments = await response.json();
-
-      if (!Array.isArray(remoteComments)) {
-        remoteComments = [];
-      }
-
+      const data = await response.json();
+      if (request !== commentRequest) return;
+      if (!Array.isArray(data)) throw new Error('Invalid comment response');
+      remoteComments = data;
       renderComments();
     } catch {
-      remoteComments = null;
-      renderComments();
+      if (request !== commentRequest || !commentList) return;
+      if (remoteComments === null) {
+        commentList.innerHTML = '<p role="status">评论暂时无法加载，请稍后重试。</p>';
+      } else {
+        toast('评论更新失败，仍显示上次内容');
+      }
     }
   }
 
-  function likeComment(index) {
-    const comments = remoteComments ?? getLocalComments();
-    if (!comments[index]) return;
-
-    comments[index].likes =
-      Number(comments[index].likes || 0) + 1;
-
-    if (remoteComments === null) {
-      setLocalComments(comments);
-    }
-
-    renderComments();
-
-    if (cfg.commentsEndpoint && comments[index].id) {
-      fetch(
-        cfg.commentsEndpoint,
-        {
+  async function likeComment(index) {
+    const comment = visibleComments()[index];
+    if (!comment) return;
+    if (cfg.commentsEndpoint) {
+      try {
+        const result = await fetch(cfg.commentsEndpoint, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ issue: issueKey, action: 'like', id: comments[index].id })
-        }
-      ).catch(() => {});
+          body: JSON.stringify({ issue: issueKey, action: 'like', id: comment.id })
+        });
+        if (!result.ok) throw new Error('Like failed');
+        await loadComments();
+      } catch { toast('点赞失败，请稍后再试'); }
+      return;
     }
+    const local = getLocalComments();
+    local[index].likes = Number(comment.likes || 0) + 1;
+    setLocalComments(local);
+    renderComments();
   }
 
   loadComments();
@@ -803,6 +812,7 @@
       closeOverlay(commentsPanel);
     } else {
       openOverlay(commentsPanel);
+      loadComments();
     }
   });
 
@@ -841,6 +851,7 @@
         }
 
         const created = await response.json();
+        ++commentRequest;
 
         remoteComments = [
           {
@@ -850,7 +861,7 @@
             likes: 0,
             ...created
           },
-          ...(remoteComments || [])
+          ...(remoteComments || []).filter(item => item.id !== created.id)
         ];
 
         toast('评论已发布');
